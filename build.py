@@ -3,7 +3,17 @@
 使い方:
     python3 build.py atsueigo.csv atsueigo "Atsueigo フレーズ集"
 """
-import csv, json, os, sys, subprocess, hashlib
+import csv, json, os, re, sys, subprocess, hashlib
+
+JP = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff66-\uff9f]")
+
+
+def detect_lang(text, given):
+    """CSVの言語指定が空/中身と食い違うときは文字から判定する。"""
+    is_ja = bool(JP.search(text))
+    if given and given.startswith("ja") == is_ja:
+        return given
+    return "ja-JP" if is_ja else "en-US"
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DECKS_DIR = os.path.join(ROOT, "decks")
@@ -58,8 +68,8 @@ def build(csv_path, deck_id, title):
             front = (row.get("FrontText") or "").strip()
             back = (row.get("BackText") or "").strip()
             comment = (row.get("Comment") or "").strip()
-            flang = (row.get("FrontTextLanguage") or "en-US").strip()
-            blang = (row.get("BackTextLanguage") or "ja-JP").strip()
+            flang = detect_lang(front, (row.get("FrontTextLanguage") or "").strip())
+            blang = detect_lang(back, (row.get("BackTextLanguage") or "").strip())
             cid = f"{i:03d}"
             fa = make_audio(front, flang, os.path.join(audio_dir, f"{cid}_f.m4a"))
             ba = make_audio(back, blang, os.path.join(audio_dir, f"{cid}_b.m4a"))

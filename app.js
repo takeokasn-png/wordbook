@@ -1,22 +1,72 @@
 'use strict';
 
 const $ = (id) => document.getElementById(id);
-const au = $('au');
+const au = $('au');      // 連続再生用
+const au2 = $('au2');    // 単語帳タブの単発再生用
+const JP = /[぀-ヿ㐀-鿿ｦ-ﾟ]/;
 
 let decks = [];        // [{id,title,count}]
 let deck = null;       // 現在のdeck.json
-let tracks = [];       // 再生用フラット配列 [{cardIdx, side, text, lang, audio}]
+let tracks = [];       // 再生用 [{cardIdx, side}]
 let cur = 0;           // 現在のtrackインデックス
+let ci = 0;            // 現在のカード
 let playing = false;
 let gapTimer = null;
+let revealed = false;
+let tab = 'study';
 
-const opt = {
-  order: 'fb',   // fb / bf / f / b
-  gap: 0.8,
-  rep: 1,
+/* ---------- 設定（端末に保存） ---------- */
+const opt = Object.assign({
+  first: 'ja',   // 先に読む言語 ja / en
+  ja: 1,         // 日本語の読み上げ回数
+  en: 1,         // 英語の読み上げ回数
+  gap: 0.8,      // カード間の間隔(秒)
   loop: 0,
   hide: 0,
-};
+  q: 'ja',       // 単語帳タブで問題として出す言語
+}, load('wb:opt', {}));
+function saveOpt() { save('wb:opt', opt); }
+
+/* ---------- 編集データ（端末に保存） ---------- */
+// edits = { <deckId>: { title?: string, cards: { <cardId>: {front, back, comment} } } }
+let edits = load('wb:edits', {});
+function deckEdits(id) { return edits[id] || (edits[id] = { cards: {} }); }
+function saveEdits() { save('wb:edits', edits); renderExportBtn(); }
+function deckTitle(d) { return (edits[d.id] && edits[d.id].title) || d.title; }
+
+function load(k, def) { try { return JSON.parse(localStorage.getItem(k)) || def; } catch (e) { return def; } }
+function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+function langOf(text, fallback) {
+  if (!text) return fallback || 'en';
+  return JP.test(text) ? 'ja' : 'en';
+}
+
+// 編集を反映したカード
+function card(i) {
+  const c = deck.cards[i];
+  const e = (edits[deck.id] && edits[deck.id].cards[c.id]) || null;
+  const front = e ? e.front : c.front;
+  const back = e ? e.back : c.back;
+  return {
+    id: c.id, front, back,
+    comment: e ? e.comment : c.comment,
+    edited: !!e,
+    frontAudio: front === c.front ? c.frontAudio : null,  // 文を変えた面は端末の読み上げ
+    backAudio: back === c.back ? c.backAudio : null,
+    frontLang: langOf(front), backLang: langOf(back),
+  };
+}
+function sideText(c, s) { return s === 'f' ? c.front : c.back; }
+function sideLang(c, s) { return s === 'f' ? c.frontLang : c.backLang; }
+function sideAudio(c, s) { return s === 'f' ? c.frontAudio : c.backAudio; }
+// 日本語の面・英語の面を決める（両面が同じ言語なら表を先として扱う）
+function sidesByLang(c) {
+  let ja = c.frontLang === 'ja' ? 'f' : (c.backLang === 'ja' ? 'b' : null);
+  let en = c.frontLang === 'en' ? 'f' : (c.backLang === 'en' ? 'b' : null);
+  if (ja === en || !ja || !en) { ja = ja || 'b'; en = en || 'f'; if (ja === en) { ja = 'b'; en = 'f'; } }
+  return { ja, en };
+}
 
 /* ---------- 教材一覧 ---------- */
 async function loadDecks() {
@@ -27,197 +77,375 @@ async function loadDecks() {
     $('deckList').innerHTML = '<div class="loading">教材が読み込めませんでした</div>';
     return;
   }
-  const html = decks.map(d => `
+  renderDecks();
+}
+
+function renderDecks() {
+  $('deckList').innerHTML = decks.map(d => `
     <div class="deck" data-id="${d.id}">
       <div class="ic">📘</div>
-      <div><div class="t">${esc(d.title)}</div><div class="s">${d.count}語</div></div>
-    </div>`).join('');
-  $('deckList').innerHTML = html || '<div class="loading">教材がありません</div>';
+      <div class="dt"><div class="t">${esc(deckTitle(d))}</div><div class="s">${d.count}語</div></div>
+      <button class="ren" data-id="${d.id}" aria-label="名前を変更">✏️</button>
+    </div>`).join('') || '<div class="loading">教材がありません</div>';
   document.querySelectorAll('.deck').forEach(el =>
     el.addEventListener('click', () => openDeck(el.dataset.id)));
+  document.querySelectorAll('.ren').forEach(el =>
+    el.addEventListener('click', (ev) => { ev.stopPropagation(); renameDeck(el.dataset.id); }));
+  renderExportBtn();
+}
+
+/* ⑴ フォルダ名の編集 */
+function renameDeck(id) {
+  const d = decks.find(x => x.id === id);
+  openSheet(`
+    <h3>フォルダ名を変更</h3>
+    <input id="fTitle" value="${esc(deckTitle(d))}">
+    <div class="sbtns">
+      ${edits[id] && edits[id].title ? '<button id="sReset" class="ghost">元に戻す</button>' : ''}
+      <button id="sCancel" class="ghost">キャンセル</button>
+      <button id="sSave" class="pri">保存</button>
+    </div>`);
+  $('fTitle').focus();
+  $('sSave').onclick = () => {
+    const v = $('fTitle').value.trim();
+    const e = deckEdits(id);
+    if (v && v !== d.title) e.title = v; else delete e.title;
+    saveEdits(); closeSheet(); renderDecks();
+    if (deck && deck.id === id) $('title').textContent = deckTitle(d);
+  };
+  if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(id).title; saveEdits(); closeSheet(); renderDecks(); };
+  $('sCancel').onclick = closeSheet;
 }
 
 /* ---------- deckを開く ---------- */
 async function openDeck(id) {
   const res = await fetch(`decks/${id}/deck.json`, { cache: 'no-store' });
   deck = await res.json();
-  cur = 0;
+  ci = 0; cur = 0; revealed = false;
   buildTracks();
   $('home').style.display = 'none';
-  $('player').style.display = 'flex';
+  $('deckView').style.display = 'flex';
   $('backBtn').style.display = 'block';
-  $('title').textContent = deck.title;
+  $('title').textContent = deckTitle(deck);
   renderList();
+  setTab(tab);
   showCard();
 }
 
 function backHome() {
   stop();
   deck = null;
-  $('player').style.display = 'none';
+  $('deckView').style.display = 'none';
   $('home').style.display = 'block';
   $('backBtn').style.display = 'none';
   $('title').textContent = '単語帳';
+  renderDecks();
 }
 
-/* ---------- 再生トラック生成（順番・繰り返しを展開） ---------- */
+/* ⑵ タブ切り替え */
+function setTab(t) {
+  tab = t;
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  ['study', 'audio', 'list'].forEach(k => $('tab-' + k).style.display = k === t ? 'block' : 'none');
+  if (t === 'list') highlightList(ci, true);
+}
+
+/* ---------- 再生トラック生成 ⑶ 日本語○回・英語○回 ---------- */
 function buildTracks() {
-  const keepCard = tracks[cur] ? tracks[cur].cardIdx : 0;
   tracks = [];
-  const sideOrder = { fb: ['f', 'b'], bf: ['b', 'f'], f: ['f'], b: ['b'] }[opt.order];
-  deck.cards.forEach((c, idx) => {
-    for (let r = 0; r < opt.rep; r++) {
-      sideOrder.forEach(side => {
-        const audio = side === 'f' ? c.frontAudio : c.backAudio;
-        const text = side === 'f' ? c.front : c.back;
-        const lang = side === 'f' ? c.frontLang : c.backLang;
-        if (audio) tracks.push({ cardIdx: idx, side, text, lang, audio });
-      });
-    }
+  const order = opt.first === 'ja' ? ['ja', 'en'] : ['en', 'ja'];
+  deck.cards.forEach((_, idx) => {
+    const c = card(idx);
+    const sides = sidesByLang(c);
+    order.forEach(lang => {
+      const s = sides[lang];
+      if (!sideText(c, s)) return;
+      for (let r = 0; r < opt[lang]; r++) tracks.push({ cardIdx: idx, side: s });
+    });
   });
-  // 同じカードを指し続ける
-  const ti = tracks.findIndex(t => t.cardIdx === keepCard);
+  const ti = tracks.findIndex(t => t.cardIdx === ci);
   cur = ti >= 0 ? ti : 0;
-}
-
-function curCardIdx() {
-  return tracks[cur] ? tracks[cur].cardIdx : 0;
 }
 
 /* ---------- 表示 ---------- */
 function showCard() {
-  const ci = curCardIdx();
-  const c = deck.cards[ci];
-  $('cLang').textContent = `${c.frontLang} / ${c.backLang}`;
+  if (!deck) return;
+  const c = card(ci);
+  const n = deck.cards.length;
+  // 音声タブ
   $('cFront').textContent = c.front;
   $('cBack').textContent = c.back;
   $('cBack').className = 'back' + (opt.hide ? ' hidden' : '');
   $('cCmt').textContent = c.comment || '';
-  $('pos').textContent = `${ci + 1} / ${deck.cards.length}`;
-  highlightList(ci);
+  $('cEd').style.display = c.edited ? 'inline' : 'none';
+  $('pos').textContent = `${ci + 1} / ${n}`;
+  // 単語帳タブ
+  const sides = sidesByLang(c);
+  const qs = opt.q === 'ja' ? sides.ja : sides.en;
+  const as = qs === 'f' ? 'b' : 'f';
+  $('sQ').textContent = sideText(c, qs);
+  $('sA').textContent = sideText(c, as);
+  $('sA').dataset.side = as; $('sQ').dataset.side = qs;
+  $('sAwrap').style.display = revealed ? 'block' : 'none';
+  $('reveal').style.display = revealed ? 'none' : 'block';
+  $('sCmt').textContent = c.comment || '';
+  $('sEd').style.display = c.edited ? 'inline' : 'none';
+  $('sPos').textContent = `${ci + 1} / ${n}`;
+  highlightList(ci, false);
   updateMediaSession(c);
 }
 
 function renderList() {
-  $('cardList').innerHTML = deck.cards.map((c, i) => `
-    <div class="item" data-i="${i}">
+  $('cardList').innerHTML = deck.cards.map((_, i) => {
+    const c = card(i);
+    return `<div class="item" data-i="${i}">
       <div class="n">${i + 1}</div>
       <div class="tx"><div class="f">${esc(c.front)}</div><div class="b">${esc(c.back)}</div></div>
-    </div>`).join('');
+      ${c.edited ? '<span class="tag">編集済</span>' : ''}
+      <button class="edb" data-i="${i}" aria-label="編集">✏️</button>
+    </div>`;
+  }).join('');
   document.querySelectorAll('.item').forEach(el =>
-    el.addEventListener('click', () => jumpToCard(+el.dataset.i)));
+    el.addEventListener('click', () => { jumpToCard(+el.dataset.i); }));
+  document.querySelectorAll('.edb').forEach(el =>
+    el.addEventListener('click', (ev) => { ev.stopPropagation(); editCard(+el.dataset.i); }));
 }
 
-function highlightList(ci) {
+function highlightList(i, scroll) {
   document.querySelectorAll('.item').forEach(el =>
-    el.classList.toggle('cur', +el.dataset.i === ci));
+    el.classList.toggle('cur', +el.dataset.i === i));
   const el = document.querySelector('.item.cur');
-  if (el) el.scrollIntoView({ block: 'nearest' });
+  if (el && (scroll || tab === 'list')) el.scrollIntoView({ block: scroll ? 'center' : 'nearest' });
 }
 
-function jumpToCard(ci) {
+function jumpToCard(i) {
+  ci = Math.max(0, Math.min(deck.cards.length - 1, i));
+  revealed = false;
   const ti = tracks.findIndex(t => t.cardIdx === ci);
-  if (ti < 0) return;
-  cur = ti;
-  if (playing) playCur(); else showCard();
+  if (ti >= 0) cur = ti;
+  if (playing && ti >= 0) playCur(); else showCard();
+}
+
+/* ⑷ カードの編集 */
+function editCard(i) {
+  const c = card(i);
+  const orig = deck.cards[i];
+  openSheet(`
+    <h3>カード ${i + 1} を編集</h3>
+    <label>表</label><textarea id="eF" rows="3">${esc(c.front)}</textarea>
+    <label>裏</label><textarea id="eB" rows="3">${esc(c.back)}</textarea>
+    <label>メモ</label><textarea id="eC" rows="2">${esc(c.comment)}</textarea>
+    <p class="note">文を変えた面は、スマホの読み上げ声で再生されます（このスマホにだけ保存）。</p>
+    <div class="sbtns">
+      ${c.edited ? '<button id="sReset" class="ghost">元に戻す</button>' : ''}
+      <button id="sCancel" class="ghost">キャンセル</button>
+      <button id="sSave" class="pri">保存</button>
+    </div>`);
+  $('sSave').onclick = () => {
+    const v = { front: $('eF').value.trim(), back: $('eB').value.trim(), comment: $('eC').value.trim() };
+    const e = deckEdits(deck.id);
+    if (v.front === orig.front && v.back === orig.back && v.comment === (orig.comment || '')) delete e.cards[orig.id];
+    else e.cards[orig.id] = v;
+    afterEdit();
+  };
+  if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(deck.id).cards[orig.id]; afterEdit(); };
+  $('sCancel').onclick = closeSheet;
+}
+function afterEdit() {
+  saveEdits(); closeSheet();
+  const wasPlaying = playing; if (wasPlaying) pause();
+  buildTracks(); renderList(); showCard();
+}
+
+/* ---------- 書き出し（Macで音声を作り直す用） ---------- */
+function hasEdits() {
+  return Object.values(edits).some(e => e.title || Object.keys(e.cards || {}).length);
+}
+function renderExportBtn() { $('exportBox').style.display = hasEdits() ? 'block' : 'none'; }
+async function exportEdits() {
+  const text = JSON.stringify({ type: 'wordbook-edits', edits }, null, 1);
+  try {
+    if (navigator.share) {
+      const file = new File([text], 'wordbook-edits.json', { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: '単語帳の編集内容' }); return; }
+      await navigator.share({ title: '単語帳の編集内容', text }); return;
+    }
+  } catch (e) { if (e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); alert('編集内容をコピーしました。メールなどに貼り付けて送ってください。'); }
+  catch (e) { alert('書き出しできませんでした'); }
+}
+
+/* ---------- シート（編集画面） ---------- */
+function openSheet(html) { $('sheetBody').innerHTML = html; $('sheet').style.display = 'flex'; }
+function closeSheet() { $('sheet').style.display = 'none'; $('sheetBody').innerHTML = ''; }
+
+/* ---------- 読み上げ（音声ファイル or 端末の読み上げ） ---------- */
+function speak(text, lang, onend) {
+  if (!('speechSynthesis' in window)) { if (onend) onend(); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang === 'ja' ? 'ja-JP' : 'en-US';
+  const v = speechSynthesis.getVoices().find(x => x.lang.replace('_', '-').startsWith(u.lang));
+  if (v) u.voice = v;
+  u.onend = () => onend && onend();
+  u.onerror = () => onend && onend();
+  speechSynthesis.speak(u);
+}
+
+// 単語帳タブ：その面を1回だけ読む
+function sayOnce(side) {
+  const c = card(ci);
+  const a = sideAudio(c, side);
+  if (a) { au2.src = a; au2.play().catch(() => {}); }
+  else speak(sideText(c, side), sideLang(c, side));
 }
 
 /* ---------- 再生制御 ---------- */
+function setPlayIcon() { $('playBtn').textContent = playing ? '❚❚' : '▶'; }
+
 function playCur() {
   const t = tracks[cur];
   if (!t) return;
-  au.src = t.audio;
-  au.play().then(() => { playing = true; $('playBtn').textContent = '❚❚'; }).catch(() => {});
+  ci = t.cardIdx;
+  const c = card(ci);
+  const a = sideAudio(c, t.side);
+  playing = true; setPlayIcon();
+  if (a) {
+    au.src = a;
+    au.play().catch(() => { playing = false; setPlayIcon(); });
+  } else {
+    au.pause();
+    const myCur = cur;
+    speak(sideText(c, t.side), sideLang(c, t.side), () => { if (playing && cur === myCur) onTrackEnd(); });
+  }
   showCard();
 }
 
 function play() {
   if (!tracks.length) return;
-  if (au.getAttribute('src') && au.paused && au.currentTime > 0) {
-    au.play(); playing = true; $('playBtn').textContent = '❚❚';
+  if (au.getAttribute('src') && au.paused && au.currentTime > 0 && au.currentTime < au.duration) {
+    au.play(); playing = true; setPlayIcon();
   } else {
     playCur();
   }
 }
 
 function pause() {
-  au.pause(); playing = false; $('playBtn').textContent = '▶';
+  au.pause(); playing = false; setPlayIcon();
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
   if (gapTimer) { clearTimeout(gapTimer); gapTimer = null; }
 }
 
 function togglePlay() { playing ? pause() : play(); }
 
-function stop() {
-  pause(); au.removeAttribute('src'); cur = 0;
-}
+function stop() { pause(); au.removeAttribute('src'); cur = 0; }
 
-function next(user) {
+function next() {
   if (gapTimer) { clearTimeout(gapTimer); gapTimer = null; }
   if (cur + 1 >= tracks.length) {
     if (opt.loop) cur = 0;
     else { pause(); showCard(); return; }
-  } else {
-    cur++;
-  }
+  } else cur++;
+  ci = tracks[cur].cardIdx;
   if (playing) playCur(); else showCard();
 }
 
 function prev() {
   if (gapTimer) { clearTimeout(gapTimer); gapTimer = null; }
   cur = Math.max(0, cur - 1);
+  ci = tracks[cur] ? tracks[cur].cardIdx : 0;
   if (playing) playCur(); else showCard();
 }
 
-// 1トラック終了 -> 間をあけて次へ
-au.addEventListener('ended', () => {
+// カード単位で前後（音声タブのボタン）
+function nextCard() {
+  const ti = tracks.findIndex((t, k) => k > cur && t.cardIdx !== ci);
+  if (ti >= 0) { cur = ti; ci = tracks[ti].cardIdx; if (playing) playCur(); else showCard(); }
+  else if (opt.loop) { cur = 0; ci = tracks[0].cardIdx; if (playing) playCur(); else showCard(); }
+}
+function prevCard() {
+  const first = tracks.findIndex(t => t.cardIdx === ci);
+  let ti = first;
+  if (first === cur || !playing) {
+    const prevIdx = tracks.slice(0, first).reverse().find(t => t.cardIdx !== ci);
+    if (prevIdx) ti = tracks.findIndex(t => t.cardIdx === prevIdx.cardIdx);
+  }
+  if (ti < 0) ti = 0;
+  cur = ti; ci = tracks[ti].cardIdx;
+  if (playing) playCur(); else showCard();
+}
+
+// 1トラック終了 -> 同じカード内は短く、カードが変わるときは設定の間隔
+function onTrackEnd() {
   if (!playing) return;
-  const g = Math.max(0, opt.gap) * 1000;
-  if (g > 0) gapTimer = setTimeout(() => { gapTimer = null; next(false); }, g);
-  else next(false);
-});
+  const nt = tracks[cur + 1];
+  const sameCard = nt && nt.cardIdx === tracks[cur].cardIdx;
+  const g = sameCard ? 400 : Math.max(0, opt.gap) * 1000;
+  gapTimer = setTimeout(() => { gapTimer = null; next(); }, g);
+}
+au.addEventListener('ended', onTrackEnd);
 
 /* ---------- Media Session（ロック画面・バックグラウンド） ---------- */
 function updateMediaSession(c) {
   if (!('mediaSession' in navigator)) return;
   try {
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: c.front, artist: c.back, album: deck ? deck.title : '単語帳',
+      title: c.front, artist: c.back, album: deck ? deckTitle(deck) : '単語帳',
     });
     navigator.mediaSession.setActionHandler('play', () => play());
     navigator.mediaSession.setActionHandler('pause', () => pause());
-    navigator.mediaSession.setActionHandler('nexttrack', () => next(true));
-    navigator.mediaSession.setActionHandler('previoustrack', () => prev());
+    navigator.mediaSession.setActionHandler('nexttrack', () => nextCard());
+    navigator.mediaSession.setActionHandler('previoustrack', () => prevCard());
   } catch (e) {}
 }
 
 /* ---------- 設定UI ---------- */
 function bindSeg(id, key, after) {
   const seg = $(id);
-  seg.querySelectorAll('button').forEach(b =>
+  seg.querySelectorAll('button').forEach(b => {
+    b.classList.toggle('on', String(opt[key]) === b.dataset.v);
     b.addEventListener('click', () => {
       seg.querySelectorAll('button').forEach(x => x.classList.remove('on'));
       b.classList.add('on');
       opt[key] = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v;
+      saveOpt();
       if (after) after();
-    }));
+    });
+  });
 }
-bindSeg('orderSeg', 'order', () => { if (deck) { buildTracks(); showCard(); } });
+const rebuild = () => { if (deck) { const p = playing; if (p) pause(); buildTracks(); showCard(); } };
+bindSeg('firstSeg', 'first', rebuild);
+bindSeg('jaSeg', 'ja', rebuild);
+bindSeg('enSeg', 'en', rebuild);
 bindSeg('loopSeg', 'loop');
 bindSeg('hideSeg', 'hide', () => showCard());
-$('gap').addEventListener('change', e => opt.gap = parseFloat(e.target.value) || 0);
-$('rep').addEventListener('change', e => { opt.rep = parseInt(e.target.value) || 1; if (deck) { buildTracks(); showCard(); } });
+bindSeg('qSeg', 'q', () => { revealed = false; showCard(); });
+$('gap').value = opt.gap;
+$('gap').addEventListener('change', e => { opt.gap = parseFloat(e.target.value) || 0; saveOpt(); });
 
 /* ---------- ボタン ---------- */
 $('playBtn').addEventListener('click', togglePlay);
-$('nextBtn').addEventListener('click', () => next(true));
-$('prevBtn').addEventListener('click', prev);
+$('nextBtn').addEventListener('click', nextCard);
+$('prevBtn').addEventListener('click', prevCard);
 $('backBtn').addEventListener('click', backHome);
 $('cBack').addEventListener('click', () => { if (opt.hide) $('cBack').classList.toggle('hidden'); });
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => setTab(b.dataset.t)));
+$('reveal').addEventListener('click', () => { revealed = true; showCard(); sayOnce($('sA').dataset.side); });
+$('sCardBox').addEventListener('click', (e) => { if (e.target.closest('button')) return; if (!revealed) { revealed = true; showCard(); } });
+$('sNext').addEventListener('click', () => jumpToCard(ci + 1));
+$('sPrev').addEventListener('click', () => jumpToCard(ci - 1));
+$('sSayQ').addEventListener('click', () => sayOnce($('sQ').dataset.side));
+$('sSayA').addEventListener('click', () => sayOnce($('sA').dataset.side));
+$('sEdit').addEventListener('click', () => editCard(ci));
+$('cEdit').addEventListener('click', () => editCard(ci));
+$('exportBtn').addEventListener('click', exportEdits);
+$('sheet').addEventListener('click', (e) => { if (e.target.id === 'sheet') closeSheet(); });
 
 /* ---------- util ---------- */
 function esc(s) { return (s || '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])); }
 
 /* ---------- 起動 ---------- */
+if ('speechSynthesis' in window) speechSynthesis.getVoices();
 loadDecks();
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});

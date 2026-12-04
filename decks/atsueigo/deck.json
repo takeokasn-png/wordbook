@@ -89,7 +89,7 @@
    "back": "It was so expensive that I didn't buy it.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/009_f.m4a",
    "backAudio": "decks/atsueigo/audio/009_b.m4a"
   },
@@ -149,7 +149,7 @@
    "back": "This pizza is big enough to fill me up.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/015_f.m4a",
    "backAudio": "decks/atsueigo/audio/015_b.m4a"
   },
@@ -1208,7 +1208,7 @@
    "front": "It's (adjective) how 文",
    "back": "文は形容詞だ",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/121_f.m4a",
    "backAudio": "decks/atsueigo/audio/121_b.m4a"
@@ -1289,7 +1289,7 @@
    "back": "The reason I study English is that I want my son to be interested in it.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/129_f.m4a",
    "backAudio": "decks/atsueigo/audio/129_b.m4a"
   },
@@ -1338,7 +1338,7 @@
    "front": "It's just that 文",
    "back": "ただ文なだけ",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/134_f.m4a",
    "backAudio": "decks/atsueigo/audio/134_b.m4a"
@@ -1408,7 +1408,7 @@
    "front": "it's not that 文.",
    "back": "文という訳ではない。",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/141_f.m4a",
    "backAudio": "decks/atsueigo/audio/141_b.m4a"
@@ -1488,7 +1488,7 @@
    "front": "It's said that 文",
    "back": "と言われる",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/149_f.m4a",
    "backAudio": "decks/atsueigo/audio/149_b.m4a"
@@ -1518,8 +1518,8 @@
    "front": "If I were to do, I would do.",
    "back": "仮に～するとしたら、～するだろう",
    "comment": "",
-   "frontLang": "ja-JP",
-   "backLang": "en-US",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/152_f.m4a",
    "backAudio": "decks/atsueigo/audio/152_b.m4a"
   },
@@ -1529,7 +1529,7 @@
    "back": "If I were to travel this year, I would go to Paris.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/153_f.m4a",
    "backAudio": "decks/atsueigo/audio/153_b.m4a"
   },
@@ -1548,7 +1548,7 @@
    "front": "It's such a 形容詞名詞 that 文",
    "back": "ものすごく形容詞な名詞だったので文だった",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/155_f.m4a",
    "backAudio": "decks/atsueigo/audio/155_b.m4a"
@@ -1718,7 +1718,7 @@
    "front": "in which case 文",
    "back": "もしそうなったら文",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/172_f.m4a",
    "backAudio": "decks/atsueigo/audio/172_b.m4a"
@@ -1748,7 +1748,7 @@
    "front": "when it comes to 名詞/動名詞",
    "back": "名詞/動名詞のことになると",
    "comment": "",
-   "frontLang": "en-US",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/175_f.m4a",
    "backAudio": "decks/atsueigo/audio/175_b.m4a"
@@ -1779,7 +1779,7 @@
    "back": "When it comes to studying, consistency is the key.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/178_f.m4a",
    "backAudio": "decks/atsueigo/audio/178_b.m4a"
   },
@@ -1828,7 +1828,7 @@
    "front": "動詞 how 形容詞名詞 is",
    "back": "名詞がどれだけ形容詞なのか動詞",
    "comment": "",
-   "frontLang": "zh-TW",
+   "frontLang": "ja-JP",
    "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/183_f.m4a",
    "backAudio": "decks/atsueigo/audio/183_b.m4a"
@@ -1929,7 +1929,7 @@
    "back": "Yeah, probably, you're going to have to pay for it.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/193_f.m4a",
    "backAudio": "decks/atsueigo/audio/193_b.m4a"
   },
@@ -1999,7 +1999,7 @@
    "back": "I'm in the process of learning English.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/200_f.m4a",
    "backAudio": "decks/atsueigo/audio/200_b.m4a"
   },
@@ -2029,7 +2029,7 @@
    "back": "It's not exactly a party.\nit's more like a social gathering.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/203_f.m4a",
    "backAudio": "decks/atsueigo/audio/203_b.m4a"
   },
@@ -2059,7 +2059,7 @@
    "back": "I don't think I made the right decision from that point of view.",
    "comment": "",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/atsueigo/audio/206_f.m4a",
    "backAudio": "decks/atsueigo/audio/206_b.m4a"
   },
@@ -2068,8 +2068,8 @@
    "front": "if that works for you",
    "back": "それが都合がいいなら",
    "comment": "",
-   "frontLang": "ja-JP",
-   "backLang": "en-US",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
    "frontAudio": "decks/atsueigo/audio/207_f.m4a",
    "backAudio": "decks/atsueigo/audio/207_b.m4a"
   },
