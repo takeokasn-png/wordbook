@@ -1,0 +1,2097 @@
+{
+ "id": "atsueigo",
+ "title": "Atsueigo フレーズ集",
+ "count": 209,
+ "cards": [
+  {
+   "id": "001",
+   "front": "It's (adjective) to do",
+   "back": "〜するのは形容詞だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/001_f.m4a",
+   "backAudio": "decks/atsueigo/audio/001_b.m4a"
+  },
+  {
+   "id": "002",
+   "front": "英語を勉強することは楽しい。",
+   "back": "It’s fun to study English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/002_f.m4a",
+   "backAudio": "decks/atsueigo/audio/002_b.m4a"
+  },
+  {
+   "id": "003",
+   "front": "毎日運動することは大切だ。",
+   "back": "It’s important to exercise every day.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/003_f.m4a",
+   "backAudio": "decks/atsueigo/audio/003_b.m4a"
+  },
+  {
+   "id": "004",
+   "front": "It’s (adjective) that (sentence)",
+   "back": "文は形容詞だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/004_f.m4a",
+   "backAudio": "decks/atsueigo/audio/004_b.m4a"
+  },
+  {
+   "id": "005",
+   "front": "そんなに英語を話せるなんて感心します。",
+   "back": "It’s impressive that you speak English so well.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/005_f.m4a",
+   "backAudio": "decks/atsueigo/audio/005_b.m4a"
+  },
+  {
+   "id": "006",
+   "front": "そんなに稼いでるなんてすごいね。",
+   "back": "It’s amazing that you earn so much money.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/006_f.m4a",
+   "backAudio": "decks/atsueigo/audio/006_b.m4a"
+  },
+  {
+   "id": "007",
+   "front": "(Subject) be so (adjective) that (sentence)",
+   "back": "主語はとても形容詞だから文だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/007_f.m4a",
+   "backAudio": "decks/atsueigo/audio/007_b.m4a"
+  },
+  {
+   "id": "008",
+   "front": "美味しすぎて止まらなかった。",
+   "back": "It was so good that I couldn't stop eating.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/008_f.m4a",
+   "backAudio": "decks/atsueigo/audio/008_b.m4a"
+  },
+  {
+   "id": "009",
+   "front": "めっちゃ高かったから買わなかった。",
+   "back": "It was so expensive that I didn't buy it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/009_f.m4a",
+   "backAudio": "decks/atsueigo/audio/009_b.m4a"
+  },
+  {
+   "id": "010",
+   "front": "(Subject) be too (adjective) that to do.",
+   "back": "主語が〜するには、形容詞すぎる。\n→\n主語は形容詞過ぎで〜できない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/010_f.m4a",
+   "backAudio": "decks/atsueigo/audio/010_b.m4a"
+  },
+  {
+   "id": "011",
+   "front": "疲れすぎて出掛けられない。",
+   "back": "I'm too tired to go out.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/011_f.m4a",
+   "backAudio": "decks/atsueigo/audio/011_b.m4a"
+  },
+  {
+   "id": "012",
+   "front": "眠すぎて勉強できない。\n頭が働いていない。",
+   "back": "I’m too sleep to study. \nMy brain not working.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/012_f.m4a",
+   "backAudio": "decks/atsueigo/audio/012_b.m4a"
+  },
+  {
+   "id": "013",
+   "front": "(Subject) be (adjective) enough to do",
+   "back": "〜するには主語は十分形容詞だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/013_f.m4a",
+   "backAudio": "decks/atsueigo/audio/013_b.m4a"
+  },
+  {
+   "id": "014",
+   "front": "この考えは人に言うほど自信はない。",
+   "back": "I don't have enough confidence in this idea to tell others.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/014_f.m4a",
+   "backAudio": "decks/atsueigo/audio/014_b.m4a"
+  },
+  {
+   "id": "015",
+   "front": "このピザは私がお腹いっぱいになるには十分な大きさだ。",
+   "back": "This pizza is big enough to fill me up.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/015_f.m4a",
+   "backAudio": "decks/atsueigo/audio/015_b.m4a"
+  },
+  {
+   "id": "016",
+   "front": "find it (adjective) to do",
+   "back": "～することは形容詞だと思う。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/016_f.m4a",
+   "backAudio": "decks/atsueigo/audio/016_b.m4a"
+  },
+  {
+   "id": "017",
+   "front": "英語を勉強するのはすごく面白いと思う。",
+   "back": "I find it really interesting to study English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/017_f.m4a",
+   "backAudio": "decks/atsueigo/audio/017_b.m4a"
+  },
+  {
+   "id": "018",
+   "front": "人前で話すのはすごく難しいと思う。",
+   "back": "I find it very difficult to speak in public.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/018_f.m4a",
+   "backAudio": "decks/atsueigo/audio/018_b.m4a"
+  },
+  {
+   "id": "019",
+   "front": "(Sentence A) so that (Sentence B)",
+   "back": "文Bの為に文Aする。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/019_f.m4a",
+   "backAudio": "decks/atsueigo/audio/019_b.m4a"
+  },
+  {
+   "id": "020",
+   "front": "海外旅行できるように節約してる。",
+   "back": "I'm trying to save money so that I can travel abroad.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/020_f.m4a",
+   "backAudio": "decks/atsueigo/audio/020_b.m4a"
+  },
+  {
+   "id": "021",
+   "front": "外国人の友達を作れるように英語を勉強したい。",
+   "back": "I want to study English so that I can make foreign friends.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/021_f.m4a",
+   "backAudio": "decks/atsueigo/audio/021_b.m4a"
+  },
+  {
+   "id": "022",
+   "front": "Just because (Sentence A) doesn't mean (Sentence B).",
+   "back": "文Aだからといって文Bだとは限らない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/022_f.m4a",
+   "backAudio": "decks/atsueigo/audio/022_b.m4a"
+  },
+  {
+   "id": "023",
+   "front": "見た目が良いからといって美味しいとは限りません。",
+   "back": "Just because it looks good doesn't mean it's delicious.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/023_f.m4a",
+   "backAudio": "decks/atsueigo/audio/023_b.m4a"
+  },
+  {
+   "id": "024",
+   "front": "人はカッコいいからと言ってモテるわけではありません。",
+   "back": "Just because people are cool doesn't mean they're popular.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/024_f.m4a",
+   "backAudio": "decks/atsueigo/audio/024_b.m4a"
+  },
+  {
+   "id": "025",
+   "front": "人は大学を卒業したからといって、仕事の効率がいいとは限らない。",
+   "back": "Just because people graduates from college doesn't mean they're going to be efficient at their job.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/025_f.m4a",
+   "backAudio": "decks/atsueigo/audio/025_b.m4a"
+  },
+  {
+   "id": "026",
+   "front": "平日だからといって、人が少ないとは限らない。",
+   "back": "Just because it's a weekday doesn't mean there won't be many people.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/026_f.m4a",
+   "backAudio": "decks/atsueigo/audio/026_b.m4a"
+  },
+  {
+   "id": "027",
+   "front": "(Subject) be not necessarily (adjective)",
+   "back": "主語は必ずしも形容詞ではない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/027_f.m4a",
+   "backAudio": "decks/atsueigo/audio/027_b.m4a"
+  },
+  {
+   "id": "028",
+   "front": "高い服が必ずしもオシャレとは限らない。",
+   "back": "Expensive clothes are not necessarily fashionable.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/028_f.m4a",
+   "backAudio": "decks/atsueigo/audio/028_b.m4a"
+  },
+  {
+   "id": "029",
+   "front": "英語が喋れるからといって必ずしも賢いわけではない。",
+   "back": "Being able to speak English doesn't necessarily mean they are smart.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/029_f.m4a",
+   "backAudio": "decks/atsueigo/audio/029_b.m4a"
+  },
+  {
+   "id": "030",
+   "front": "(Subject) used to do",
+   "back": "主語はよく～していた。\n(昔していて今はもうしていない。)",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/030_f.m4a",
+   "backAudio": "decks/atsueigo/audio/030_b.m4a"
+  },
+  {
+   "id": "031",
+   "front": "私は子供の頃サッカーをしていた。",
+   "back": "When I was a child,\nl used to play soccer.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/031_f.m4a",
+   "backAudio": "decks/atsueigo/audio/031_b.m4a"
+  },
+  {
+   "id": "032",
+   "front": "新しい道路ができるまで、昔は20分かかっていた。",
+   "back": "It used to take 20 minutes for a new road to be built.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/032_f.m4a",
+   "backAudio": "decks/atsueigo/audio/032_b.m4a"
+  },
+  {
+   "id": "033",
+   "front": "(Subject) be used to (noun/gerund)",
+   "back": "主語は名詞/動名詞に慣れている。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/033_f.m4a",
+   "backAudio": "decks/atsueigo/audio/033_b.m4a"
+  },
+  {
+   "id": "034",
+   "front": "もう英語を話すのには慣れている。",
+   "back": "I'm already used to speaking English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/034_f.m4a",
+   "backAudio": "decks/atsueigo/audio/034_b.m4a"
+  },
+  {
+   "id": "035",
+   "front": "海外に住むのは昔は不安だったけど、もう慣れてるよ。",
+   "back": "I used to be nervous about living abroad, but now I'm used to it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/035_f.m4a",
+   "backAudio": "decks/atsueigo/audio/035_b.m4a"
+  },
+  {
+   "id": "036",
+   "front": "(Subject) be tired of （noun/gerund)",
+   "back": "主語は名詞、動名詞に飽きた。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/036_f.m4a",
+   "backAudio": "decks/atsueigo/audio/036_b.m4a"
+  },
+  {
+   "id": "037",
+   "front": "私は仕事に飽きている。",
+   "back": "I’m tired of work.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/037_f.m4a",
+   "backAudio": "decks/atsueigo/audio/037_b.m4a"
+  },
+  {
+   "id": "038",
+   "front": "私は彼女が作る料理に飽きることはありません。",
+   "back": "I never get tired of the food her cooks.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/038_f.m4a",
+   "backAudio": "decks/atsueigo/audio/038_b.m4a"
+  },
+  {
+   "id": "039",
+   "front": "(Subject) be not as\n(adjective) as expected.",
+   "back": "主語は思ったほど形容詞じゃない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/039_f.m4a",
+   "backAudio": "decks/atsueigo/audio/039_b.m4a"
+  },
+  {
+   "id": "040",
+   "front": "この店の料理は期待していたほど美味しくなかった。",
+   "back": "The food at this restaurant was not as delicious as I expected.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/040_f.m4a",
+   "backAudio": "decks/atsueigo/audio/040_b.m4a"
+  },
+  {
+   "id": "041",
+   "front": "期待してたほど彼は英語を流暢に話さなかった。",
+   "back": "He didn't speak English fluently as I expected.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/041_f.m4a",
+   "backAudio": "decks/atsueigo/audio/041_b.m4a"
+  },
+  {
+   "id": "042",
+   "front": "spend (time) doing",
+   "back": "〜することに時間を費やす",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/042_f.m4a",
+   "backAudio": "decks/atsueigo/audio/042_b.m4a"
+  },
+  {
+   "id": "043",
+   "front": "私は通常、1 日約 2 時間を英語の勉強に費やします。",
+   "back": "I usually spend about 2 hours a day studying English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/043_f.m4a",
+   "backAudio": "decks/atsueigo/audio/043_b.m4a"
+  },
+  {
+   "id": "044",
+   "front": "私は昨日、2時間ギターの練習をした。",
+   "back": "I spent 2 hours practicing the guitar yesterday.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/044_f.m4a",
+   "backAudio": "decks/atsueigo/audio/044_b.m4a"
+  },
+  {
+   "id": "045",
+   "front": "feel like doing",
+   "back": "～したい気分だ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/045_f.m4a",
+   "backAudio": "decks/atsueigo/audio/045_b.m4a"
+  },
+  {
+   "id": "046",
+   "front": "今日は何か甘いものが食べたい気分だ。",
+   "back": "I feel like eating something sweet today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/046_f.m4a",
+   "backAudio": "decks/atsueigo/audio/046_b.m4a"
+  },
+  {
+   "id": "047",
+   "front": "疲れているし、今日は何もする気がない。",
+   "back": "I'm tired and don't feel like doing anything today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/047_f.m4a",
+   "backAudio": "decks/atsueigo/audio/047_b.m4a"
+  },
+  {
+   "id": "048",
+   "front": "(Sentence A) as soon as (Sentence B)",
+   "back": "文Bするとすぐに文A",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/048_f.m4a",
+   "backAudio": "decks/atsueigo/audio/048_b.m4a"
+  },
+  {
+   "id": "049",
+   "front": "ここに着いたらすぐに電話して。",
+   "back": "Give me a call as soon as you get here.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/049_f.m4a",
+   "backAudio": "decks/atsueigo/audio/049_b.m4a"
+  },
+  {
+   "id": "050",
+   "front": "ミーティングが終わったら、資料をすぐに送るよ。",
+   "back": "I'Il send the document to you as soon as I finish the meeting.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/050_f.m4a",
+   "backAudio": "decks/atsueigo/audio/050_b.m4a"
+  },
+  {
+   "id": "051",
+   "front": "I don't know if (Sentence)",
+   "back": "文かどうかわからない",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/051_f.m4a",
+   "backAudio": "decks/atsueigo/audio/051_b.m4a"
+  },
+  {
+   "id": "052",
+   "front": "彼が来るかどうかわからない。",
+   "back": "I don't know if he's coming.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/052_f.m4a",
+   "backAudio": "decks/atsueigo/audio/052_b.m4a"
+  },
+  {
+   "id": "053",
+   "front": "あの店にWi-Fiがあるかどうかわからない。",
+   "back": "I don't know if they have Wi-Fi.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/053_f.m4a",
+   "backAudio": "decks/atsueigo/audio/053_b.m4a"
+  },
+  {
+   "id": "054",
+   "front": "I wonder if (Sentence)",
+   "back": "文かどうかな〜？と思う",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/054_f.m4a",
+   "backAudio": "decks/atsueigo/audio/054_b.m4a"
+  },
+  {
+   "id": "055",
+   "front": "彼は来るのかな。",
+   "back": "I wonder if he's coming.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/055_f.m4a",
+   "backAudio": "decks/atsueigo/audio/055_b.m4a"
+  },
+  {
+   "id": "056",
+   "front": "あの店にWi-Fiあるのかな。",
+   "back": "I wonder if they have Wi-Fi.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/056_f.m4a",
+   "backAudio": "decks/atsueigo/audio/056_b.m4a"
+  },
+  {
+   "id": "057",
+   "front": "明日は晴れるのかな。",
+   "back": "I wonder if it will be sunny tomorrow?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/057_f.m4a",
+   "backAudio": "decks/atsueigo/audio/057_b.m4a"
+  },
+  {
+   "id": "058",
+   "front": "It's been (time) since (sentence)",
+   "back": "文してから時間が経っている",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/058_f.m4a",
+   "backAudio": "decks/atsueigo/audio/058_b.m4a"
+  },
+  {
+   "id": "059",
+   "front": "彼と最後に会って5年経ちました。",
+   "back": "It's been five years since I last saw him.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/059_f.m4a",
+   "backAudio": "decks/atsueigo/audio/059_b.m4a"
+  },
+  {
+   "id": "060",
+   "front": "彼と最後に会ったのは5年前です。",
+   "back": "The last time I met him was five years ago.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/060_f.m4a",
+   "backAudio": "decks/atsueigo/audio/060_b.m4a"
+  },
+  {
+   "id": "061",
+   "front": "久しぶりだね。",
+   "back": "It's been a while (a long time).",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/061_f.m4a",
+   "backAudio": "decks/atsueigo/audio/061_b.m4a"
+  },
+  {
+   "id": "062",
+   "front": "It takes (time) to do",
+   "back": "～するのに時間がかかる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/062_f.m4a",
+   "backAudio": "decks/atsueigo/audio/062_b.m4a"
+  },
+  {
+   "id": "063",
+   "front": "あそこに着くのに大体40分かかる。",
+   "back": "It takes about 40 minutes to get there.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/063_f.m4a",
+   "backAudio": "decks/atsueigo/audio/063_b.m4a"
+  },
+  {
+   "id": "064",
+   "front": "(本を読み終えるまで)(そこに着くまで)どのくらい時間かかったの？",
+   "back": "How long did it take\n(you to finish reading the book)\n(you to get there)\n?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/064_f.m4a",
+   "backAudio": "decks/atsueigo/audio/064_b.m4a"
+  },
+  {
+   "id": "065",
+   "front": "私がそれをやるのには大体40分くらいかかった。",
+   "back": "It took about 40 minutes.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/065_f.m4a",
+   "backAudio": "decks/atsueigo/audio/065_b.m4a"
+  },
+  {
+   "id": "066",
+   "front": "have (man/thing) do",
+   "back": "人物に～（どうにかして）させる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/066_f.m4a",
+   "backAudio": "decks/atsueigo/audio/066_b.m4a"
+  },
+  {
+   "id": "067",
+   "front": "それはたかにやってもらうよ。",
+   "back": "I'll have Taka do it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/067_f.m4a",
+   "backAudio": "decks/atsueigo/audio/067_b.m4a"
+  },
+  {
+   "id": "068",
+   "front": "get (man/thing) to do",
+   "back": "人物に～（どうにかして）させる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/068_f.m4a",
+   "backAudio": "decks/atsueigo/audio/068_b.m4a"
+  },
+  {
+   "id": "069",
+   "front": "それはたかにやってもらうよ。",
+   "back": "I'll get Taka to do it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/069_f.m4a",
+   "backAudio": "decks/atsueigo/audio/069_b.m4a"
+  },
+  {
+   "id": "070",
+   "front": "make (man/thing) do",
+   "back": "X人物に～（強制的に）させる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/070_f.m4a",
+   "backAudio": "decks/atsueigo/audio/070_b.m4a"
+  },
+  {
+   "id": "071",
+   "front": "それはたかにやらせるよ。",
+   "back": "I'll make Taka do it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/071_f.m4a",
+   "backAudio": "decks/atsueigo/audio/071_b.m4a"
+  },
+  {
+   "id": "072",
+   "front": "考えさせられた。",
+   "back": "It made me think.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/072_f.m4a",
+   "backAudio": "decks/atsueigo/audio/072_b.m4a"
+  },
+  {
+   "id": "073",
+   "front": "なぜ日本に来たんですか？\n(何があなたを日本に来させようとさせた？)",
+   "back": "What made you come to Japan?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/073_f.m4a",
+   "backAudio": "decks/atsueigo/audio/073_b.m4a"
+  },
+  {
+   "id": "074",
+   "front": "let (man/thing) do",
+   "back": "人物に〜させてあげる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/074_f.m4a",
+   "backAudio": "decks/atsueigo/audio/074_b.m4a"
+  },
+  {
+   "id": "075",
+   "front": "それは彼にやらせてあげるよ。",
+   "back": "I'll let him do it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/075_f.m4a",
+   "backAudio": "decks/atsueigo/audio/075_b.m4a"
+  },
+  {
+   "id": "076",
+   "front": "わかったら教えてあげるね。",
+   "back": "I'll let you know when I figure out.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/076_f.m4a",
+   "backAudio": "decks/atsueigo/audio/076_b.m4a"
+  },
+  {
+   "id": "077",
+   "front": "手伝わせて。",
+   "back": "Let me help you.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/077_f.m4a",
+   "backAudio": "decks/atsueigo/audio/077_b.m4a"
+  },
+  {
+   "id": "078",
+   "front": "make (man/thing) (adjective)",
+   "back": "人、物を形容詞にさせる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/078_f.m4a",
+   "backAudio": "decks/atsueigo/audio/078_b.m4a"
+  },
+  {
+   "id": "079",
+   "front": "息子はいつも私を幸せにしてくれます。",
+   "back": "My son makes me happy everytime.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/079_f.m4a",
+   "backAudio": "decks/atsueigo/audio/079_b.m4a"
+  },
+  {
+   "id": "080",
+   "front": "この会社をもっと良くしたい。",
+   "back": "I want to make the company a better place.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/080_f.m4a",
+   "backAudio": "decks/atsueigo/audio/080_b.m4a"
+  },
+  {
+   "id": "081",
+   "front": "人生が楽になるわ。",
+   "back": "That makes my life easier.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/081_f.m4a",
+   "backAudio": "decks/atsueigo/audio/081_b.m4a"
+  },
+  {
+   "id": "082",
+   "front": "what (subject) (verb)",
+   "back": "主語が動詞すること",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/082_f.m4a",
+   "backAudio": "decks/atsueigo/audio/082_b.m4a"
+  },
+  {
+   "id": "083",
+   "front": "私が好きなのはこれです。",
+   "back": "What I like about it is this.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/083_f.m4a",
+   "backAudio": "decks/atsueigo/audio/083_b.m4a"
+  },
+  {
+   "id": "084",
+   "front": "そういう意味じゃないよ。",
+   "back": "That's not what I mean.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/084_f.m4a",
+   "backAudio": "decks/atsueigo/audio/084_b.m4a"
+  },
+  {
+   "id": "085",
+   "front": "あなたが言いたいことがわかりません。",
+   "back": "I don't understand what you mean.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/085_f.m4a",
+   "backAudio": "decks/atsueigo/audio/085_b.m4a"
+  },
+  {
+   "id": "086",
+   "front": "私が何が言いたいかわかりますか？",
+   "back": "You know what I mean?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/086_f.m4a",
+   "backAudio": "decks/atsueigo/audio/086_b.m4a"
+  },
+  {
+   "id": "087",
+   "front": "you know how (sntence)",
+   "back": "ほら、文じゃん？",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/087_f.m4a",
+   "backAudio": "decks/atsueigo/audio/087_b.m4a"
+  },
+  {
+   "id": "088",
+   "front": "ほら、彼っていつも幸せそうじゃん？",
+   "back": "You know how he seems really happy ?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/088_f.m4a",
+   "backAudio": "decks/atsueigo/audio/088_b.m4a"
+  },
+  {
+   "id": "089",
+   "front": "ほら、私ずっと新しいジャケットを探してるって言ってたじゃん？",
+   "back": "You know how I've been looking for a new jacket ?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/089_f.m4a",
+   "backAudio": "decks/atsueigo/audio/089_b.m4a"
+  },
+  {
+   "id": "090",
+   "front": "If you could do, that would be (adjective)",
+   "back": "もし～してくれたら、形容詞だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/090_f.m4a",
+   "backAudio": "decks/atsueigo/audio/090_b.m4a"
+  },
+  {
+   "id": "091",
+   "front": "もし、そのレポートを今日中に書き終えてくれたら、最高だよ。",
+   "back": "If you could finish writing that report by the end of today, that would be great.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/091_f.m4a",
+   "backAudio": "decks/atsueigo/audio/091_b.m4a"
+  },
+  {
+   "id": "092",
+   "front": "もし来れるなら、めちゃくちゃ嬉しい。",
+   "back": "If you could come, that would be awesome.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/092_f.m4a",
+   "backAudio": "decks/atsueigo/audio/092_b.m4a"
+  },
+  {
+   "id": "093",
+   "front": "もしそれできるならめちゃくちゃすごいよ。",
+   "back": "If you could do that, that would be impressive.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/093_f.m4a",
+   "backAudio": "decks/atsueigo/audio/093_b.m4a"
+  },
+  {
+   "id": "094",
+   "front": "for the first time in (time)",
+   "back": "時間ぶりに",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/094_f.m4a",
+   "backAudio": "decks/atsueigo/audio/094_b.m4a"
+  },
+  {
+   "id": "095",
+   "front": "5年ぶりにテニスをした。",
+   "back": "I played tennis for the first time in 5 years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/095_f.m4a",
+   "backAudio": "decks/atsueigo/audio/095_b.m4a"
+  },
+  {
+   "id": "096",
+   "front": "10年ぶりに大阪に来た。",
+   "back": "I came to Osaka for the first time in 10 years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/096_f.m4a",
+   "backAudio": "decks/atsueigo/audio/096_b.m4a"
+  },
+  {
+   "id": "097",
+   "front": "久しぶりに新しいジャケットを買った。",
+   "back": "I bought a new jacket for the first time in ages.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/097_f.m4a",
+   "backAudio": "decks/atsueigo/audio/097_b.m4a"
+  },
+  {
+   "id": "098",
+   "front": "what if (sentence)",
+   "back": "もし文ならどうする？",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/098_f.m4a",
+   "backAudio": "decks/atsueigo/audio/098_b.m4a"
+  },
+  {
+   "id": "099",
+   "front": "明日、雨降ったらどうする？",
+   "back": "What if it rains tomorrow ？",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/099_f.m4a",
+   "backAudio": "decks/atsueigo/audio/099_b.m4a"
+  },
+  {
+   "id": "100",
+   "front": "もし彼らが好きじゃなかったらどうする？",
+   "back": "What if they don't like it ?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/100_f.m4a",
+   "backAudio": "decks/atsueigo/audio/100_b.m4a"
+  },
+  {
+   "id": "101",
+   "front": "もし利益がゼロだったらどうする？",
+   "back": "What if the profit was zero ?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/101_f.m4a",
+   "backAudio": "decks/atsueigo/audio/101_b.m4a"
+  },
+  {
+   "id": "102",
+   "front": "That's why (sentence)",
+   "back": "だから、文だ。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/102_f.m4a",
+   "backAudio": "decks/atsueigo/audio/102_b.m4a"
+  },
+  {
+   "id": "103",
+   "front": "だからそれ嫌いなんだよ。",
+   "back": "That's why I don't like it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/103_f.m4a",
+   "backAudio": "decks/atsueigo/audio/103_b.m4a"
+  },
+  {
+   "id": "104",
+   "front": "だからそのカフェめっちゃ嫌いなんだよ。",
+   "back": "That's why I really hate the cafe.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/104_f.m4a",
+   "backAudio": "decks/atsueigo/audio/104_b.m4a"
+  },
+  {
+   "id": "105",
+   "front": "だから今英語の勉強をするのはすごく大事なんだよ。",
+   "back": "That's why it's very important to study English now.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/105_f.m4a",
+   "backAudio": "decks/atsueigo/audio/105_b.m4a"
+  },
+  {
+   "id": "106",
+   "front": "It feels like (sentence)",
+   "back": "文な気がする。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/106_f.m4a",
+   "backAudio": "decks/atsueigo/audio/106_b.m4a"
+  },
+  {
+   "id": "107",
+   "front": "何か起こりそうな気がする。",
+   "back": "It feels like something's going to happen.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/107_f.m4a",
+   "backAudio": "decks/atsueigo/audio/107_b.m4a"
+  },
+  {
+   "id": "108",
+   "front": "雨が降りそうな気がする。",
+   "back": "It feels like it's going to rain.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/108_f.m4a",
+   "backAudio": "decks/atsueigo/audio/108_b.m4a"
+  },
+  {
+   "id": "109",
+   "front": "彼はダラダラしてる気がする。",
+   "back": "It feels like he's been just slacking off.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/109_f.m4a",
+   "backAudio": "decks/atsueigo/audio/109_b.m4a"
+  },
+  {
+   "id": "110",
+   "front": "There's no way (sentence)",
+   "back": "文なんてありえない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/110_f.m4a",
+   "backAudio": "decks/atsueigo/audio/110_b.m4a"
+  },
+  {
+   "id": "111",
+   "front": "彼女が50歳なんてありえない。\nめちゃくちゃ若く見える。",
+   "back": "There's no way she's 50. \nShe looks so young.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/111_f.m4a",
+   "backAudio": "decks/atsueigo/audio/111_b.m4a"
+  },
+  {
+   "id": "112",
+   "front": "彼がそんなこと言ったなんてありえない。",
+   "back": "There's no way he said that.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/112_f.m4a",
+   "backAudio": "decks/atsueigo/audio/112_b.m4a"
+  },
+  {
+   "id": "113",
+   "front": "もう2時なんてありえない。やばい。",
+   "back": "There's no way it's already 2 am.Crazy.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/113_f.m4a",
+   "backAudio": "decks/atsueigo/audio/113_b.m4a"
+  },
+  {
+   "id": "114",
+   "front": "I'm not sure if (sentence)",
+   "back": "文かどうか分からない",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/114_f.m4a",
+   "backAudio": "decks/atsueigo/audio/114_b.m4a"
+  },
+  {
+   "id": "115",
+   "front": "彼が来るかどうか分からない。",
+   "back": "I'm not sure if he is coming.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/115_f.m4a",
+   "backAudio": "decks/atsueigo/audio/115_b.m4a"
+  },
+  {
+   "id": "116",
+   "front": "それが本当かどうか分からない。",
+   "back": "I'm not sure if it's true.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/116_f.m4a",
+   "backAudio": "decks/atsueigo/audio/116_b.m4a"
+  },
+  {
+   "id": "117",
+   "front": "ごめん、間に合うかどうか分からない、",
+   "back": "Sorry, I'm not sure if I can make it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/117_f.m4a",
+   "backAudio": "decks/atsueigo/audio/117_b.m4a"
+  },
+  {
+   "id": "118",
+   "front": "What's the point of doing",
+   "back": "～することに何の意味があるの？",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/118_f.m4a",
+   "backAudio": "decks/atsueigo/audio/118_b.m4a"
+  },
+  {
+   "id": "119",
+   "front": "筋トレすることに何の意味があるの？",
+   "back": "What's the point of working out ?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/119_f.m4a",
+   "backAudio": "decks/atsueigo/audio/119_b.m4a"
+  },
+  {
+   "id": "120",
+   "front": "英語の勉強することに何の意味があるの？",
+   "back": "What's the point of studying English?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/120_f.m4a",
+   "backAudio": "decks/atsueigo/audio/120_b.m4a"
+  },
+  {
+   "id": "121",
+   "front": "It's (adjective) how 文",
+   "back": "文は形容詞だ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/121_f.m4a",
+   "backAudio": "decks/atsueigo/audio/121_b.m4a"
+  },
+  {
+   "id": "122",
+   "front": "人生ってこんなに早く\n変わっていくの面白いね。",
+   "back": "It's interesting how life changes so quickly.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/122_f.m4a",
+   "backAudio": "decks/atsueigo/audio/122_b.m4a"
+  },
+  {
+   "id": "123",
+   "front": "私たち一回も会わなかったなんて\nなんか変な感じだね。",
+   "back": "It's strange how we never met before.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/123_f.m4a",
+   "backAudio": "decks/atsueigo/audio/123_b.m4a"
+  },
+  {
+   "id": "124",
+   "front": "これ一緒にやったことないって面白くない？",
+   "back": "Isn't it interesting how we haven't done this before?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/124_f.m4a",
+   "backAudio": "decks/atsueigo/audio/124_b.m4a"
+  },
+  {
+   "id": "125",
+   "front": "be supposed to do",
+   "back": "本来であれば〜することになっている",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/125_f.m4a",
+   "backAudio": "decks/atsueigo/audio/125_b.m4a"
+  },
+  {
+   "id": "126",
+   "front": "ダイエットしてるはずなんだけどな。",
+   "back": "I'm supposed to be on a diet.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/126_f.m4a",
+   "backAudio": "decks/atsueigo/audio/126_b.m4a"
+  },
+  {
+   "id": "127",
+   "front": "私はここで何をすべきでしょうか？",
+   "back": "What am I supposed to be doing here?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/127_f.m4a",
+   "backAudio": "decks/atsueigo/audio/127_b.m4a"
+  },
+  {
+   "id": "128",
+   "front": "The reason I do sth is...",
+   "back": "〜するのは～だからだ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/128_f.m4a",
+   "backAudio": "decks/atsueigo/audio/128_b.m4a"
+  },
+  {
+   "id": "129",
+   "front": "私が英語を勉強する理由は、息子に英語に興味を持ってもらいたいから。",
+   "back": "The reason I study English is that I want my son to be interested in it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/129_f.m4a",
+   "backAudio": "decks/atsueigo/audio/129_b.m4a"
+  },
+  {
+   "id": "130",
+   "front": "彼女のことが好きな理由はとても知的だからです。",
+   "back": "The reason I like her is that she is very intelligent.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/130_f.m4a",
+   "backAudio": "decks/atsueigo/audio/130_b.m4a"
+  },
+  {
+   "id": "131",
+   "front": "the more X the more X",
+   "back": "文すればするほど文になる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/131_f.m4a",
+   "backAudio": "decks/atsueigo/audio/131_b.m4a"
+  },
+  {
+   "id": "132",
+   "front": "聞けば聞くほど、勉強になる。",
+   "back": "The more you listen, the more you learn.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/132_f.m4a",
+   "backAudio": "decks/atsueigo/audio/132_b.m4a"
+  },
+  {
+   "id": "133",
+   "front": "練習すればするほど、上手くなる。",
+   "back": "The more you practice, the better you get.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/133_f.m4a",
+   "backAudio": "decks/atsueigo/audio/133_b.m4a"
+  },
+  {
+   "id": "134",
+   "front": "It's just that 文",
+   "back": "ただ文なだけ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/134_f.m4a",
+   "backAudio": "decks/atsueigo/audio/134_b.m4a"
+  },
+  {
+   "id": "135",
+   "front": "今朝ジム行かなかったの？\nなんかあった？\nああ、ただ疲れてるだけだよ。",
+   "back": "Hey, you didn't go to the gym this morning? \nWhat happened?\nOh, it's just that I'm tired.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/135_f.m4a",
+   "backAudio": "decks/atsueigo/audio/135_b.m4a"
+  },
+  {
+   "id": "136",
+   "front": "昨日なんでパーティー来なかったの？\nただ忙しかっただけだよ。",
+   "back": "Hey, why didn't you come to the party yesterday?\nIt's just that I was busy.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/136_f.m4a",
+   "backAudio": "decks/atsueigo/audio/136_b.m4a"
+  },
+  {
+   "id": "137",
+   "front": "I'll probably do.",
+   "back": "きっと～するだろう。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/137_f.m4a",
+   "backAudio": "decks/atsueigo/audio/137_b.m4a"
+  },
+  {
+   "id": "138",
+   "front": "きっと間に合うと思う。",
+   "back": "I'll probably be able to make it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/138_f.m4a",
+   "backAudio": "decks/atsueigo/audio/138_b.m4a"
+  },
+  {
+   "id": "139",
+   "front": "多分家でゆっくりする。",
+   "back": "I'll probably just stay at home and chill.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/139_f.m4a",
+   "backAudio": "decks/atsueigo/audio/139_b.m4a"
+  },
+  {
+   "id": "140",
+   "front": "多分ただスーパーに行くくらいで他には特に予定ないよ。",
+   "back": "I'll probably just go to the supermarket but that's it.\nNothing else planned.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/140_f.m4a",
+   "backAudio": "decks/atsueigo/audio/140_b.m4a"
+  },
+  {
+   "id": "141",
+   "front": "it's not that 文.",
+   "back": "文という訳ではない。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/141_f.m4a",
+   "backAudio": "decks/atsueigo/audio/141_b.m4a"
+  },
+  {
+   "id": "142",
+   "front": "勉強が嫌いという訳ではない。\n今日はただ勉強したくなかっただけ。",
+   "back": "It's not that I hate studying.\nIt's just that I didn't want to study today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/142_f.m4a",
+   "backAudio": "decks/atsueigo/audio/142_b.m4a"
+  },
+  {
+   "id": "143",
+   "front": "コーヒーを飲まない訳ではないんだけど今日はお茶を飲みたかったんだよね。",
+   "back": "It's not that I don't drink coffee.\nI just wanted to drink tea today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/143_f.m4a",
+   "backAudio": "decks/atsueigo/audio/143_b.m4a"
+  },
+  {
+   "id": "144",
+   "front": "アレルギーがある訳ではないんだけど\n匂いが好きじゃないんだよね。",
+   "back": "It's not that I'm allergic to it.\n I just don't like the smell of it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/144_f.m4a",
+   "backAudio": "decks/atsueigo/audio/144_b.m4a"
+  },
+  {
+   "id": "145",
+   "front": "without doing",
+   "back": "～することなしで",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/145_f.m4a",
+   "backAudio": "decks/atsueigo/audio/145_b.m4a"
+  },
+  {
+   "id": "146",
+   "front": "彼って笑わせようとしてなくても面白いよね。",
+   "back": "He's funny without even trying.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/146_f.m4a",
+   "backAudio": "decks/atsueigo/audio/146_b.m4a"
+  },
+  {
+   "id": "147",
+   "front": "コーヒーを飲まずに1日を始めるなんて無理だよ。",
+   "back": "I can't start my day without drinking coffee.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/147_f.m4a",
+   "backAudio": "decks/atsueigo/audio/147_b.m4a"
+  },
+  {
+   "id": "148",
+   "front": "さよならを言わずに彼は行ってしまった。",
+   "back": "He left without saying goodbye.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/148_f.m4a",
+   "backAudio": "decks/atsueigo/audio/148_b.m4a"
+  },
+  {
+   "id": "149",
+   "front": "It's said that 文",
+   "back": "と言われる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/149_f.m4a",
+   "backAudio": "decks/atsueigo/audio/149_b.m4a"
+  },
+  {
+   "id": "150",
+   "front": "全てのことは理由があって起きると言われている。",
+   "back": "It's said that everything happens for a reason.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/150_f.m4a",
+   "backAudio": "decks/atsueigo/audio/150_b.m4a"
+  },
+  {
+   "id": "151",
+   "front": "リベ大はYouTubeの金融ジャンルで最高のチャンネルだと言われています。",
+   "back": "It's said that Libedai  the best channel in the finance genre on YouTube.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/151_f.m4a",
+   "backAudio": "decks/atsueigo/audio/151_b.m4a"
+  },
+  {
+   "id": "152",
+   "front": "If I were to do, I would do.",
+   "back": "仮に～するとしたら、～するだろう",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/152_f.m4a",
+   "backAudio": "decks/atsueigo/audio/152_b.m4a"
+  },
+  {
+   "id": "153",
+   "front": "もし今年旅行するとしたら、パリに行くだろうな。",
+   "back": "If I were to travel this year, I would go to Paris.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/153_f.m4a",
+   "backAudio": "decks/atsueigo/audio/153_b.m4a"
+  },
+  {
+   "id": "154",
+   "front": "もし留学するとしたら、きっと2年間くらいになると思う。",
+   "back": "If I were to study abroad, it would be probably about two years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/154_f.m4a",
+   "backAudio": "decks/atsueigo/audio/154_b.m4a"
+  },
+  {
+   "id": "155",
+   "front": "It's such a 形容詞名詞 that 文",
+   "back": "ものすごく形容詞な名詞だったので文だった",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/155_f.m4a",
+   "backAudio": "decks/atsueigo/audio/155_b.m4a"
+  },
+  {
+   "id": "156",
+   "front": "めちゃくちゃ暑い日だったから外出することができなかった。",
+   "back": "It was such a hot day that we couldn't go outside.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/156_f.m4a",
+   "backAudio": "decks/atsueigo/audio/156_b.m4a"
+  },
+  {
+   "id": "157",
+   "front": "めちゃくちゃ居心地良いカフェだったから、何時間でも過ごせたよ。",
+   "back": "It was such a cozy cafe that I could spend hours there.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/157_f.m4a",
+   "backAudio": "decks/atsueigo/audio/157_b.m4a"
+  },
+  {
+   "id": "158",
+   "front": "I'm at the stage where X",
+   "back": "文の段階にある",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/158_f.m4a",
+   "backAudio": "decks/atsueigo/audio/158_b.m4a"
+  },
+  {
+   "id": "159",
+   "front": "もう少し自分の人生について気をつけて考えないといけない段階にある。",
+   "back": "I'm at the stage where I need to think about my life more carefully.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/159_f.m4a",
+   "backAudio": "decks/atsueigo/audio/159_b.m4a"
+  },
+  {
+   "id": "160",
+   "front": "もっと経験を積まないといけない段階にある。",
+   "back": "I'm at the stage where I need to accumulate more experience.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/160_f.m4a",
+   "backAudio": "decks/atsueigo/audio/160_b.m4a"
+  },
+  {
+   "id": "161",
+   "front": "もっと真面目に英語を学ばないといけない段階にある。",
+   "back": "I'm at the stage where I need to study English more seriously.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/161_f.m4a",
+   "backAudio": "decks/atsueigo/audio/161_b.m4a"
+  },
+  {
+   "id": "162",
+   "front": "X is worth doing",
+   "back": "～は〜する価値がある",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/162_f.m4a",
+   "backAudio": "decks/atsueigo/audio/162_b.m4a"
+  },
+  {
+   "id": "163",
+   "front": "この本は読む価値がある。",
+   "back": "This book is worth reading.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/163_f.m4a",
+   "backAudio": "decks/atsueigo/audio/163_b.m4a"
+  },
+  {
+   "id": "164",
+   "front": "この動画は観る価値がある。",
+   "back": "This video is worth watching.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/164_f.m4a",
+   "backAudio": "decks/atsueigo/audio/164_b.m4a"
+  },
+  {
+   "id": "165",
+   "front": "What I like about X is Y",
+   "back": "Xに関して好きなところはYだ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/165_f.m4a",
+   "backAudio": "decks/atsueigo/audio/165_b.m4a"
+  },
+  {
+   "id": "166",
+   "front": "日本の好きなところは美しい文化だよ。",
+   "back": "What I like about Japan is its beautiful culture.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/166_f.m4a",
+   "backAudio": "decks/atsueigo/audio/166_b.m4a"
+  },
+  {
+   "id": "167",
+   "front": "このチャンネルの好きなところは色々なことについて学べるところだよ。",
+   "back": "What I like about this channel is that I can learn a lot of things.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/167_f.m4a",
+   "backAudio": "decks/atsueigo/audio/167_b.m4a"
+  },
+  {
+   "id": "168",
+   "front": "X is like",
+   "back": "文と言った、思った",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/168_f.m4a",
+   "backAudio": "decks/atsueigo/audio/168_b.m4a"
+  },
+  {
+   "id": "169",
+   "front": "「なんでそんなに文句ばっかり言うの？」って彼は言ってたよ。",
+   "back": "He was like,  Why do you complain so much ?\"\"",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/169_f.m4a",
+   "backAudio": "decks/atsueigo/audio/169_b.m4a"
+  },
+  {
+   "id": "170",
+   "front": "「なんで彼は口を閉じないんだよ」って感じだった。",
+   "back": "I was like,  Why wouldn't he shut his mouth?\"\"",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/170_f.m4a",
+   "backAudio": "decks/atsueigo/audio/170_b.m4a"
+  },
+  {
+   "id": "171",
+   "front": "彼、めちゃくちゃ質問してきたから「もう好きなことやれば？」って感じだった。",
+   "back": "He was asking me so many questions so I was like,\n Just do whatever you want.\"\"",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/171_f.m4a",
+   "backAudio": "decks/atsueigo/audio/171_b.m4a"
+  },
+  {
+   "id": "172",
+   "front": "in which case 文",
+   "back": "もしそうなったら文",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/172_f.m4a",
+   "backAudio": "decks/atsueigo/audio/172_b.m4a"
+  },
+  {
+   "id": "173",
+   "front": "明日遅れるかもしれないからその場合、メッセージを送るね。",
+   "back": "I might be late tomorrow, in which case I'll send you a message.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/173_f.m4a",
+   "backAudio": "decks/atsueigo/audio/173_b.m4a"
+  },
+  {
+   "id": "174",
+   "front": "彼は休暇中かもしれないからもしそうなったらジョンに連絡して。",
+   "back": "He might be on vacation, in which case just contact John.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/174_f.m4a",
+   "backAudio": "decks/atsueigo/audio/174_b.m4a"
+  },
+  {
+   "id": "175",
+   "front": "when it comes to 名詞/動名詞",
+   "back": "名詞/動名詞のことになると",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/175_f.m4a",
+   "backAudio": "decks/atsueigo/audio/175_b.m4a"
+  },
+  {
+   "id": "176",
+   "front": "コーヒーのことになると彼はエキスパートだよ。",
+   "back": "When it comes to coffee, he's an expert.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/176_f.m4a",
+   "backAudio": "decks/atsueigo/audio/176_b.m4a"
+  },
+  {
+   "id": "177",
+   "front": "この街の交通量に関して言えば、悪夢だよ。",
+   "back": "When it comes to traffic in this city, it's a nightmare.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/177_f.m4a",
+   "backAudio": "decks/atsueigo/audio/177_b.m4a"
+  },
+  {
+   "id": "178",
+   "front": "勉強に関して言えば、一貫してやり続けることが重要だよ。",
+   "back": "When it comes to studying, consistency is the key.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/178_f.m4a",
+   "backAudio": "decks/atsueigo/audio/178_b.m4a"
+  },
+  {
+   "id": "179",
+   "front": "with 名詞状態",
+   "back": "名詞が状態の状態で",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/179_f.m4a",
+   "backAudio": "decks/atsueigo/audio/179_b.m4a"
+  },
+  {
+   "id": "180",
+   "front": "目閉じてでもこれできるよ。",
+   "back": "I can even do this with my eyes closed.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/180_f.m4a",
+   "backAudio": "decks/atsueigo/audio/180_b.m4a"
+  },
+  {
+   "id": "181",
+   "front": "私の犬は舌を出した状態で寝ていた。",
+   "back": "My dog was sleeping with his tongue hanging out.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/181_f.m4a",
+   "backAudio": "decks/atsueigo/audio/181_b.m4a"
+  },
+  {
+   "id": "182",
+   "front": "両手が震えた状態でタイピングするのは難しい。",
+   "back": "It's so hard to type with my hands shaking.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/182_f.m4a",
+   "backAudio": "decks/atsueigo/audio/182_b.m4a"
+  },
+  {
+   "id": "183",
+   "front": "動詞 how 形容詞名詞 is",
+   "back": "名詞がどれだけ形容詞なのか動詞",
+   "comment": "",
+   "frontLang": "zh-TW",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/183_f.m4a",
+   "backAudio": "decks/atsueigo/audio/183_b.m4a"
+  },
+  {
+   "id": "184",
+   "front": "この街、どれだけ美しいか見てよ。",
+   "back": "Look how beautiful this city is.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/184_f.m4a",
+   "backAudio": "decks/atsueigo/audio/184_b.m4a"
+  },
+  {
+   "id": "185",
+   "front": "彼女、どれだけ美しいか見てよ。",
+   "back": "Look how beautiful she is.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/185_f.m4a",
+   "backAudio": "decks/atsueigo/audio/185_b.m4a"
+  },
+  {
+   "id": "186",
+   "front": "あのパーティーどれだけやばかったか覚えてる？",
+   "back": "Do you remember how crazy the party was?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/186_f.m4a",
+   "backAudio": "decks/atsueigo/audio/186_b.m4a"
+  },
+  {
+   "id": "187",
+   "front": "get to do",
+   "back": "～する機会がある、～することができる",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/187_f.m4a",
+   "backAudio": "decks/atsueigo/audio/187_b.m4a"
+  },
+  {
+   "id": "188",
+   "front": "今朝、新車を運転できた。",
+   "back": "This morning, I got to drive a new car.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/188_f.m4a",
+   "backAudio": "decks/atsueigo/audio/188_b.m4a"
+  },
+  {
+   "id": "189",
+   "front": "仕事のせいで、昔ほど筋トレできてない。",
+   "back": "Because of work, I don't get to work out as much as I used to.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/189_f.m4a",
+   "backAudio": "decks/atsueigo/audio/189_b.m4a"
+  },
+  {
+   "id": "190",
+   "front": "昨日、あの有名な俳優と話す機会があったんだよ。",
+   "back": "Yesterday, I got to talk with a famous actor.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/190_f.m4a",
+   "backAudio": "decks/atsueigo/audio/190_b.m4a"
+  },
+  {
+   "id": "191",
+   "front": "be going to have to do",
+   "back": "～しないといけないだろうね。",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/191_f.m4a",
+   "backAudio": "decks/atsueigo/audio/191_b.m4a"
+  },
+  {
+   "id": "192",
+   "front": "残念ながら、もう出てもらわないといけない。",
+   "back": "Unfortunately, you're going to have to leave now.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/192_f.m4a",
+   "backAudio": "decks/atsueigo/audio/192_b.m4a"
+  },
+  {
+   "id": "193",
+   "front": "きっとそれ払わないといけないだろうね。",
+   "back": "Yeah, probably, you're going to have to pay for it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/193_f.m4a",
+   "backAudio": "decks/atsueigo/audio/193_b.m4a"
+  },
+  {
+   "id": "194",
+   "front": "そろそろ本気出して勉強しないといけないんだろうな。",
+   "back": "Probably, I'm going to have to knuckle down and study.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/194_f.m4a",
+   "backAudio": "decks/atsueigo/audio/194_b.m4a"
+  },
+  {
+   "id": "195",
+   "front": "I'd say",
+   "back": "私の意見では",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/195_f.m4a",
+   "backAudio": "decks/atsueigo/audio/195_b.m4a"
+  },
+  {
+   "id": "196",
+   "front": "価格はかなり妥当だと思います。",
+   "back": "I'd say the price is pretty fair.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/196_f.m4a",
+   "backAudio": "decks/atsueigo/audio/196_b.m4a"
+  },
+  {
+   "id": "197",
+   "front": "それは素晴らしい経験だったと思います。\nみんなが同感するかは分かりません。",
+   "back": "I'd say it was a great experience.\nI'm not sure everyone would feel the same way.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/197_f.m4a",
+   "backAudio": "decks/atsueigo/audio/197_b.m4a"
+  },
+  {
+   "id": "198",
+   "front": "in the process of",
+   "back": "～の過程にある",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/198_f.m4a",
+   "backAudio": "decks/atsueigo/audio/198_b.m4a"
+  },
+  {
+   "id": "199",
+   "front": "私たちは問題の原因を解明しようとしています。",
+   "back": "We're in the process of trying to figure out what caused the issue.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/199_f.m4a",
+   "backAudio": "decks/atsueigo/audio/199_b.m4a"
+  },
+  {
+   "id": "200",
+   "front": "英語学習の過程にあります。",
+   "back": "I'm in the process of learning English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/200_f.m4a",
+   "backAudio": "decks/atsueigo/audio/200_b.m4a"
+  },
+  {
+   "id": "201",
+   "front": "it's more like",
+   "back": "むしろ〜のようだ",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/201_f.m4a",
+   "backAudio": "decks/atsueigo/audio/201_b.m4a"
+  },
+  {
+   "id": "202",
+   "front": "それは仕事というよりは、趣味のようなものです。",
+   "back": "I wouldn't say it's work. \nIt's more like my hobby, if that makes sense.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/202_f.m4a",
+   "backAudio": "decks/atsueigo/audio/202_b.m4a"
+  },
+  {
+   "id": "203",
+   "front": "正確にはパーティーというわけではなく、むしろ社交的な集まりです。",
+   "back": "It's not exactly a party.\nit's more like a social gathering.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/203_f.m4a",
+   "backAudio": "decks/atsueigo/audio/203_b.m4a"
+  },
+  {
+   "id": "204",
+   "front": "from that point of view",
+   "back": "その観点から見ると",
+   "comment": "",
+   "frontLang": "en-US",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/204_f.m4a",
+   "backAudio": "decks/atsueigo/audio/204_b.m4a"
+  },
+  {
+   "id": "205",
+   "front": "その観点からはそれは理解できると思います。",
+   "back": "I think it makes sense from that point of view.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/205_f.m4a",
+   "backAudio": "decks/atsueigo/audio/205_b.m4a"
+  },
+  {
+   "id": "206",
+   "front": "その観点から見ると、正しい判断ではなかったと思います。",
+   "back": "I don't think I made the right decision from that point of view.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/atsueigo/audio/206_f.m4a",
+   "backAudio": "decks/atsueigo/audio/206_b.m4a"
+  },
+  {
+   "id": "207",
+   "front": "if that works for you",
+   "back": "それが都合がいいなら",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/207_f.m4a",
+   "backAudio": "decks/atsueigo/audio/207_b.m4a"
+  },
+  {
+   "id": "208",
+   "front": "ご都合が良ければ、水曜日にZoomで会議できますか？",
+   "back": "Can we do a zoom call on Wednesday, if that works for you?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/208_f.m4a",
+   "backAudio": "decks/atsueigo/audio/208_b.m4a"
+  },
+  {
+   "id": "209",
+   "front": "ご都合が良ければ、明日それを送ることができます。",
+   "back": "I can send it tomorrow, \nif that works for you.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/atsueigo/audio/209_f.m4a",
+   "backAudio": "decks/atsueigo/audio/209_b.m4a"
+  }
+ ]
+}

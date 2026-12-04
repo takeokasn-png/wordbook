@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>単語帳</title>
+<style>
+:root{
+  --bg:#0f172a; --panel:#1e293b; --panel2:#273449; --line:#334155;
+  --text:#e2e8f0; --sub:#94a3b8; --accent:#38bdf8; --accent2:#0ea5e9;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",sans-serif;
+  display:flex;flex-direction:column;height:100dvh;overflow:hidden;
+}
+header{
+  padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 12px;
+  display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);
+}
+header h1{font-size:17px;margin:0;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.back-btn{background:none;border:none;color:var(--accent);font-size:16px;cursor:pointer;padding:6px}
+main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+
+/* deck list */
+.deck{display:flex;align-items:center;gap:12px;padding:16px;margin:12px;border-radius:14px;
+  background:var(--panel);border:1px solid var(--line);cursor:pointer}
+.deck:active{background:var(--panel2)}
+.deck .ic{width:44px;height:44px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.deck .t{font-weight:700;font-size:16px}
+.deck .s{color:var(--sub);font-size:13px;margin-top:2px}
+
+/* player */
+#player{display:none;flex-direction:column;height:100%}
+.card{
+  margin:16px;border-radius:18px;background:var(--panel);border:1px solid var(--line);
+  padding:24px;min-height:200px;display:flex;flex-direction:column;justify-content:center;
+  gap:14px;position:relative
+}
+.card .lang{position:absolute;top:12px;right:14px;font-size:11px;color:var(--sub)}
+.card .front{font-size:22px;font-weight:700;line-height:1.4}
+.card .div{height:1px;background:var(--line)}
+.card .back{font-size:19px;color:#cbd5e1;line-height:1.45}
+.card .back.hidden{filter:blur(8px)}
+.card .cmt{font-size:13px;color:var(--sub)}
+.pos{text-align:center;color:var(--sub);font-size:13px}
+
+.controls{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px}
+.controls button{background:var(--panel2);border:1px solid var(--line);color:var(--text);
+  width:54px;height:54px;border-radius:50%;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.controls button:active{background:var(--line)}
+.controls .play{width:68px;height:68px;font-size:28px;background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;color:#06283d}
+
+.settings{padding:8px 16px 4px}
+.settings .row{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.settings .row:last-child{border-bottom:none}
+.seg{display:flex;background:var(--panel2);border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.seg button{background:none;border:none;color:var(--sub);padding:6px 11px;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--accent);color:#06283d;font-weight:700}
+.settings select,.settings input[type=number]{background:var(--panel2);color:var(--text);
+  border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:14px}
+details summary{cursor:pointer;color:var(--accent);font-size:14px;padding:8px 16px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+
+/* list */
+.list{padding:4px 12px 24px}
+.item{display:flex;gap:10px;padding:11px 12px;border-radius:10px;cursor:pointer;align-items:center}
+.item:active{background:var(--panel2)}
+.item.cur{background:var(--panel2);border:1px solid var(--accent)}
+.item .n{color:var(--sub);font-size:12px;width:34px;flex-shrink:0}
+.item .tx .f{font-size:14px;font-weight:600}
+.item .tx .b{font-size:13px;color:var(--sub);margin-top:1px}
+.section-h{color:var(--sub);font-size:12px;padding:14px 16px 4px;font-weight:700;letter-spacing:.04em}
+.loading{text-align:center;color:var(--sub);padding:40px}
+</style>
+</head>
+<body>
+<header>
+  <button class="back-btn" id="backBtn" style="display:none">‹ 戻る</button>
+  <h1 id="title">単語帳</h1>
+</header>
+<main>
+  <div id="home">
+    <div class="section-h">教材</div>
+    <div id="deckList"><div class="loading">読み込み中…</div></div>
+  </div>
+
+  <div id="player">
+    <div class="card">
+      <span class="lang" id="cLang"></span>
+      <div class="front" id="cFront"></div>
+      <div class="div"></div>
+      <div class="back" id="cBack"></div>
+      <div class="cmt" id="cCmt"></div>
+    </div>
+    <div class="pos" id="pos"></div>
+    <div class="controls">
+      <button id="prevBtn">⏮</button>
+      <button class="play" id="playBtn">▶</button>
+      <button id="nextBtn">⏭</button>
+    </div>
+    <details>
+      <summary>⚙️ 再生設定</summary>
+      <div class="settings">
+        <div class="row"><span>読み上げ順</span>
+          <div class="seg" id="orderSeg">
+            <button data-v="fb" class="on">表→裏</button>
+            <button data-v="bf">裏→表</button>
+            <button data-v="f">表のみ</button>
+            <button data-v="b">裏のみ</button>
+          </div></div>
+        <div class="row"><span>カード間の間隔</span>
+          <span><input type="number" id="gap" value="0.8" min="0" max="10" step="0.1" style="width:64px"> 秒</span></div>
+        <div class="row"><span>各カードの繰り返し</span>
+          <select id="rep"><option value="1">1回</option><option value="2">2回</option><option value="3">3回</option></select></div>
+        <div class="row"><span>全体ループ</span>
+          <div class="seg" id="loopSeg"><button data-v="0" class="on">オフ</button><button data-v="1">オン</button></div></div>
+        <div class="row"><span>裏を隠す（めくり練習）</span>
+          <div class="seg" id="hideSeg"><button data-v="0" class="on">表示</button><button data-v="1">隠す</button></div></div>
+      </div>
+    </details>
+    <div class="section-h">一覧（タップでジャンプ）</div>
+    <div class="list" id="cardList"></div>
+  </div>
+</main>
+<audio id="au" playsinline></audio>
+<script src="app.js"></script>
+</body>
+</html>

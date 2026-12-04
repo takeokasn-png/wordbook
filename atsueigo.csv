@@ -1,0 +1,245 @@
+FrontText,BackText,Comment,FrontTextLanguage,BackTextLanguage
+"It's (adjective) to do","〜するのは形容詞だ。","",en-US,ja-JP
+"英語を勉強することは楽しい。","It’s fun to study English.","",ja-JP,en-US
+"毎日運動することは大切だ。","It’s important to exercise every day.","",ja-JP,en-US
+"It’s (adjective) that (sentence)","文は形容詞だ。","",en-US,ja-JP
+"そんなに英語を話せるなんて感心します。","It’s impressive that you speak English so well.","",ja-JP,en-US
+"そんなに稼いでるなんてすごいね。","It’s amazing that you earn so much money.","",ja-JP,en-US
+"(Subject) be so (adjective) that (sentence)","主語はとても形容詞だから文だ。","",en-US,ja-JP
+"美味しすぎて止まらなかった。","It was so good that I couldn't stop eating.","",ja-JP,en-US
+"めっちゃ高かったから買わなかった。","It was so expensive that I didn't buy it.","",ja-JP,
+"(Subject) be too (adjective) that to do.","主語が〜するには、形容詞すぎる。
+→
+主語は形容詞過ぎで〜できない。","",en-US,ja-JP
+"疲れすぎて出掛けられない。","I'm too tired to go out.","",ja-JP,en-US
+"眠すぎて勉強できない。
+頭が働いていない。","I’m too sleep to study. 
+My brain not working.","",ja-JP,en-US
+"(Subject) be (adjective) enough to do","〜するには主語は十分形容詞だ。","",en-US,ja-JP
+"この考えは人に言うほど自信はない。","I don't have enough confidence in this idea to tell others.","",ja-JP,en-US
+"このピザは私がお腹いっぱいになるには十分な大きさだ。","This pizza is big enough to fill me up.","",ja-JP,
+"find it (adjective) to do","～することは形容詞だと思う。","",en-US,ja-JP
+"英語を勉強するのはすごく面白いと思う。","I find it really interesting to study English.","",ja-JP,en-US
+"人前で話すのはすごく難しいと思う。","I find it very difficult to speak in public.","",ja-JP,en-US
+"(Sentence A) so that (Sentence B)","文Bの為に文Aする。","",en-US,ja-JP
+"海外旅行できるように節約してる。","I'm trying to save money so that I can travel abroad.","",ja-JP,en-US
+"外国人の友達を作れるように英語を勉強したい。","I want to study English so that I can make foreign friends.","",ja-JP,en-US
+"Just because (Sentence A) doesn't mean (Sentence B).","文Aだからといって文Bだとは限らない。","",en-US,ja-JP
+"見た目が良いからといって美味しいとは限りません。","Just because it looks good doesn't mean it's delicious.","",ja-JP,en-US
+"人はカッコいいからと言ってモテるわけではありません。","Just because people are cool doesn't mean they're popular.","",ja-JP,en-US
+"人は大学を卒業したからといって、仕事の効率がいいとは限らない。","Just because people graduates from college doesn't mean they're going to be efficient at their job.","",ja-JP,en-US
+"平日だからといって、人が少ないとは限らない。","Just because it's a weekday doesn't mean there won't be many people.","",ja-JP,en-US
+"(Subject) be not necessarily (adjective)","主語は必ずしも形容詞ではない。","",en-US,ja-JP
+"高い服が必ずしもオシャレとは限らない。","Expensive clothes are not necessarily fashionable.","",ja-JP,en-US
+"英語が喋れるからといって必ずしも賢いわけではない。","Being able to speak English doesn't necessarily mean they are smart.","",ja-JP,en-US
+"(Subject) used to do","主語はよく～していた。
+(昔していて今はもうしていない。)","",en-US,ja-JP
+"私は子供の頃サッカーをしていた。","When I was a child,
+l used to play soccer.","",ja-JP,en-US
+"新しい道路ができるまで、昔は20分かかっていた。","It used to take 20 minutes for a new road to be built.","",ja-JP,en-US
+"(Subject) be used to (noun/gerund)","主語は名詞/動名詞に慣れている。","",en-US,ja-JP
+"もう英語を話すのには慣れている。","I'm already used to speaking English.","",ja-JP,en-US
+"海外に住むのは昔は不安だったけど、もう慣れてるよ。","I used to be nervous about living abroad, but now I'm used to it.","",ja-JP,en-US
+"(Subject) be tired of （noun/gerund)","主語は名詞、動名詞に飽きた。","",en-US,ja-JP
+"私は仕事に飽きている。","I’m tired of work.","",ja-JP,en-US
+"私は彼女が作る料理に飽きることはありません。","I never get tired of the food her cooks.","",ja-JP,en-US
+"(Subject) be not as
+(adjective) as expected.","主語は思ったほど形容詞じゃない。","",en-US,ja-JP
+"この店の料理は期待していたほど美味しくなかった。","The food at this restaurant was not as delicious as I expected.","",ja-JP,en-US
+"期待してたほど彼は英語を流暢に話さなかった。","He didn't speak English fluently as I expected.","",ja-JP,en-US
+"spend (time) doing","〜することに時間を費やす","",en-US,ja-JP
+"私は通常、1 日約 2 時間を英語の勉強に費やします。","I usually spend about 2 hours a day studying English.","",ja-JP,en-US
+"私は昨日、2時間ギターの練習をした。","I spent 2 hours practicing the guitar yesterday.","",ja-JP,en-US
+"feel like doing","～したい気分だ","",en-US,ja-JP
+"今日は何か甘いものが食べたい気分だ。","I feel like eating something sweet today.","",ja-JP,en-US
+"疲れているし、今日は何もする気がない。","I'm tired and don't feel like doing anything today.","",ja-JP,en-US
+"(Sentence A) as soon as (Sentence B)","文Bするとすぐに文A","",en-US,ja-JP
+"ここに着いたらすぐに電話して。","Give me a call as soon as you get here.","",ja-JP,en-US
+"ミーティングが終わったら、資料をすぐに送るよ。","I'Il send the document to you as soon as I finish the meeting.","",ja-JP,en-US
+"I don't know if (Sentence)","文かどうかわからない","",en-US,ja-JP
+"彼が来るかどうかわからない。","I don't know if he's coming.","",ja-JP,en-US
+"あの店にWi-Fiがあるかどうかわからない。","I don't know if they have Wi-Fi.","",ja-JP,en-US
+"I wonder if (Sentence)","文かどうかな〜？と思う","",en-US,ja-JP
+"彼は来るのかな。","I wonder if he's coming.","",ja-JP,en-US
+"あの店にWi-Fiあるのかな。","I wonder if they have Wi-Fi.","",ja-JP,en-US
+"明日は晴れるのかな。","I wonder if it will be sunny tomorrow?","",ja-JP,en-US
+"It's been (time) since (sentence)","文してから時間が経っている","",en-US,ja-JP
+"彼と最後に会って5年経ちました。","It's been five years since I last saw him.","",ja-JP,en-US
+"彼と最後に会ったのは5年前です。","The last time I met him was five years ago.","",ja-JP,en-US
+"久しぶりだね。","It's been a while (a long time).","",ja-JP,en-US
+"It takes (time) to do","～するのに時間がかかる","",en-US,ja-JP
+"あそこに着くのに大体40分かかる。","It takes about 40 minutes to get there.","",ja-JP,en-US
+"(本を読み終えるまで)(そこに着くまで)どのくらい時間かかったの？","How long did it take
+(you to finish reading the book)
+(you to get there)
+?","",ja-JP,en-US
+"私がそれをやるのには大体40分くらいかかった。","It took about 40 minutes.","",ja-JP,en-US
+"have (man/thing) do","人物に～（どうにかして）させる","",en-US,ja-JP
+"それはたかにやってもらうよ。","I'll have Taka do it.","",ja-JP,en-US
+"get (man/thing) to do","人物に～（どうにかして）させる","",en-US,ja-JP
+"それはたかにやってもらうよ。","I'll get Taka to do it.","",ja-JP,en-US
+"make (man/thing) do","X人物に～（強制的に）させる","",en-US,ja-JP
+"それはたかにやらせるよ。","I'll make Taka do it.","",ja-JP,en-US
+"考えさせられた。","It made me think.","",ja-JP,en-US
+"なぜ日本に来たんですか？
+(何があなたを日本に来させようとさせた？)","What made you come to Japan?","",ja-JP,en-US
+"let (man/thing) do","人物に〜させてあげる","",en-US,ja-JP
+"それは彼にやらせてあげるよ。","I'll let him do it.","",ja-JP,en-US
+"わかったら教えてあげるね。","I'll let you know when I figure out.","",ja-JP,en-US
+"手伝わせて。","Let me help you.","",ja-JP,en-US
+"make (man/thing) (adjective)","人、物を形容詞にさせる","",en-US,ja-JP
+"息子はいつも私を幸せにしてくれます。","My son makes me happy everytime.","",ja-JP,en-US
+"この会社をもっと良くしたい。","I want to make the company a better place.","",ja-JP,en-US
+"人生が楽になるわ。","That makes my life easier.","",ja-JP,en-US
+"what (subject) (verb)","主語が動詞すること","",en-US,ja-JP
+"私が好きなのはこれです。","What I like about it is this.","",ja-JP,en-US
+"そういう意味じゃないよ。","That's not what I mean.","",ja-JP,en-US
+"あなたが言いたいことがわかりません。","I don't understand what you mean.","",ja-JP,en-US
+"私が何が言いたいかわかりますか？","You know what I mean?","",ja-JP,en-US
+"you know how (sntence)","ほら、文じゃん？","",en-US,ja-JP
+"ほら、彼っていつも幸せそうじゃん？","You know how he seems really happy ?","",ja-JP,en-US
+"ほら、私ずっと新しいジャケットを探してるって言ってたじゃん？","You know how I've been looking for a new jacket ?","",ja-JP,en-US
+"If you could do, that would be (adjective)","もし～してくれたら、形容詞だ。","",en-US,ja-JP
+"もし、そのレポートを今日中に書き終えてくれたら、最高だよ。","If you could finish writing that report by the end of today, that would be great.","",ja-JP,en-US
+"もし来れるなら、めちゃくちゃ嬉しい。","If you could come, that would be awesome.","",ja-JP,en-US
+"もしそれできるならめちゃくちゃすごいよ。","If you could do that, that would be impressive.","",ja-JP,en-US
+"for the first time in (time)","時間ぶりに","",en-US,
+"5年ぶりにテニスをした。","I played tennis for the first time in 5 years.","",ja-JP,en-US
+"10年ぶりに大阪に来た。","I came to Osaka for the first time in 10 years.","",ja-JP,en-US
+"久しぶりに新しいジャケットを買った。","I bought a new jacket for the first time in ages.","",ja-JP,en-US
+"what if (sentence)","もし文ならどうする？","",en-US,ja-JP
+"明日、雨降ったらどうする？","What if it rains tomorrow ？","",ja-JP,en-US
+"もし彼らが好きじゃなかったらどうする？","What if they don't like it ?","",ja-JP,en-US
+"もし利益がゼロだったらどうする？","What if the profit was zero ?","",ja-JP,en-US
+"That's why (sentence)","だから、文だ。","",en-US,ja-JP
+"だからそれ嫌いなんだよ。","That's why I don't like it.","",ja-JP,en-US
+"だからそのカフェめっちゃ嫌いなんだよ。","That's why I really hate the cafe.","",ja-JP,en-US
+"だから今英語の勉強をするのはすごく大事なんだよ。","That's why it's very important to study English now.","",ja-JP,en-US
+"It feels like (sentence)","文な気がする。","",en-US,ja-JP
+"何か起こりそうな気がする。","It feels like something's going to happen.","",ja-JP,en-US
+"雨が降りそうな気がする。","It feels like it's going to rain.","",ja-JP,en-US
+"彼はダラダラしてる気がする。","It feels like he's been just slacking off.","",ja-JP,en-US
+"There's no way (sentence)","文なんてありえない。","",en-US,ja-JP
+"彼女が50歳なんてありえない。
+めちゃくちゃ若く見える。","There's no way she's 50. 
+She looks so young.","",ja-JP,en-US
+"彼がそんなこと言ったなんてありえない。","There's no way he said that.","",ja-JP,en-US
+"もう2時なんてありえない。やばい。","There's no way it's already 2 am.Crazy.","",ja-JP,en-US
+"I'm not sure if (sentence)","文かどうか分からない","",en-US,ja-JP
+"彼が来るかどうか分からない。","I'm not sure if he is coming.","",ja-JP,en-US
+"それが本当かどうか分からない。","I'm not sure if it's true.","",ja-JP,en-US
+"ごめん、間に合うかどうか分からない、","Sorry, I'm not sure if I can make it.","",ja-JP,en-US
+"What's the point of doing","～することに何の意味があるの？","",en-US,ja-JP
+"筋トレすることに何の意味があるの？","What's the point of working out ?","",ja-JP,en-US
+"英語の勉強することに何の意味があるの？","What's the point of studying English?","",ja-JP,en-US
+"It's (adjective) how 文","文は形容詞だ","",en-US,ja-JP
+"人生ってこんなに早く
+変わっていくの面白いね。","It's interesting how life changes so quickly.","",ja-JP,en-US
+"私たち一回も会わなかったなんて
+なんか変な感じだね。","It's strange how we never met before.","",ja-JP,en-US
+"これ一緒にやったことないって面白くない？","Isn't it interesting how we haven't done this before?","",ja-JP,en-US
+"be supposed to do","本来であれば〜することになっている","",en-US,ja-JP
+"ダイエットしてるはずなんだけどな。","I'm supposed to be on a diet.","",ja-JP,en-US
+"私はここで何をすべきでしょうか？","What am I supposed to be doing here?","",ja-JP,en-US
+"The reason I do sth is...","〜するのは～だからだ","",en-US,ja-JP
+"私が英語を勉強する理由は、息子に英語に興味を持ってもらいたいから。","The reason I study English is that I want my son to be interested in it.","",ja-JP,ja-JP
+"彼女のことが好きな理由はとても知的だからです。","The reason I like her is that she is very intelligent.","",ja-JP,en-US
+"the more X the more X","文すればするほど文になる","",en-US,ja-JP
+"聞けば聞くほど、勉強になる。","The more you listen, the more you learn.","",ja-JP,en-US
+"練習すればするほど、上手くなる。","The more you practice, the better you get.","",ja-JP,en-US
+"It's just that 文","ただ文なだけ","",en-US,ja-JP
+"今朝ジム行かなかったの？
+なんかあった？
+ああ、ただ疲れてるだけだよ。","Hey, you didn't go to the gym this morning? 
+What happened?
+Oh, it's just that I'm tired.","",ja-JP,en-US
+"昨日なんでパーティー来なかったの？
+ただ忙しかっただけだよ。","Hey, why didn't you come to the party yesterday?
+It's just that I was busy.","",ja-JP,en-US
+"I'll probably do.","きっと～するだろう。","",en-US,ja-JP
+"きっと間に合うと思う。","I'll probably be able to make it.","",ja-JP,en-US
+"多分家でゆっくりする。","I'll probably just stay at home and chill.","",ja-JP,en-US
+"多分ただスーパーに行くくらいで他には特に予定ないよ。","I'll probably just go to the supermarket but that's it.
+Nothing else planned.","",ja-JP,en-US
+"it's not that 文.","文という訳ではない。","",en-US,ja-JP
+"勉強が嫌いという訳ではない。
+今日はただ勉強したくなかっただけ。","It's not that I hate studying.
+It's just that I didn't want to study today.","",ja-JP,en-US
+"コーヒーを飲まない訳ではないんだけど今日はお茶を飲みたかったんだよね。","It's not that I don't drink coffee.
+I just wanted to drink tea today.","",ja-JP,en-US
+"アレルギーがある訳ではないんだけど
+匂いが好きじゃないんだよね。","It's not that I'm allergic to it.
+ I just don't like the smell of it.","",ja-JP,en-US
+"without doing","～することなしで","",en-US,ja-JP
+"彼って笑わせようとしてなくても面白いよね。","He's funny without even trying.","",ja-JP,en-US
+"
+コーヒーを飲まずに1日を始めるなんて無理だよ。","I can't start my day without drinking coffee.","",ja-JP,en-US
+"さよならを言わずに彼は行ってしまった。","He left without saying goodbye.","",ja-JP,en-US
+"It's said that 文","と言われる","",en-US,ja-JP
+"全てのことは理由があって起きると言われている。","It's said that everything happens for a reason.","",ja-JP,en-US
+"リベ大はYouTubeの金融ジャンルで最高のチャンネルだと言われています。","It's said that Libedai  the best channel in the finance genre on YouTube.","",ja-JP,en-US
+"If I were to do, I would do.","仮に～するとしたら、～するだろう","",ja-JP,en-US
+"もし今年旅行するとしたら、パリに行くだろうな。","If I were to travel this year, I would go to Paris.","",ja-JP,
+"もし留学するとしたら、きっと2年間くらいになると思う。","If I were to study abroad, it would be probably about two years.","",ja-JP,en-US
+"It's such a 形容詞名詞 that 文","ものすごく形容詞な名詞だったので文だった","",en-US,ja-JP
+"めちゃくちゃ暑い日だったから外出することができなかった。","It was such a hot day that we couldn't go outside.","",ja-JP,en-US
+"めちゃくちゃ居心地良いカフェだったから、何時間でも過ごせたよ。","It was such a cozy cafe that I could spend hours there.","",ja-JP,en-US
+"I'm at the stage where X","文の段階にある","",en-US,ja-JP
+"もう少し自分の人生について気をつけて考えないといけない段階にある。","I'm at the stage where I need to think about my life more carefully.","",ja-JP,en-US
+"もっと経験を積まないといけない段階にある。","I'm at the stage where I need to accumulate more experience.","",ja-JP,en-US
+"もっと真面目に英語を学ばないといけない段階にある。","I'm at the stage where I need to study English more seriously.","",ja-JP,en-US
+"X is worth doing","～は〜する価値がある","",en-US,ja-JP
+"この本は読む価値がある。","This book is worth reading.","",ja-JP,en-US
+"この動画は観る価値がある。","This video is worth watching.","",ja-JP,en-US
+"What I like about X is Y","Xに関して好きなところはYだ","",en-US,ja-JP
+"日本の好きなところは美しい文化だよ。","What I like about Japan is its beautiful culture.","",ja-JP,en-US
+"このチャンネルの好きなところは色々なことについて学べるところだよ。","What I like about this channel is that I can learn a lot of things.","",ja-JP,en-US
+"X is like","文と言った、思った","",en-US,ja-JP
+"「なんでそんなに文句ばっかり言うの？」って彼は言ってたよ。","He was like, " Why do you complain so much ?"","",ja-JP,en-US
+"「なんで彼は口を閉じないんだよ」って感じだった。","I was like, " Why wouldn't he shut his mouth?"","",ja-JP,en-US
+"彼、めちゃくちゃ質問してきたから「もう好きなことやれば？」って感じだった。","He was asking me so many questions so I was like,
+" Just do whatever you want."","",ja-JP,en-US
+"in which case 文","もしそうなったら文","",en-US,ja-JP
+"明日遅れるかもしれないからその場合、メッセージを送るね。","I might be late tomorrow, in which case I'll send you a message.","",ja-JP,en-US
+"彼は休暇中かもしれないからもしそうなったらジョンに連絡して。","He might be on vacation, in which case just contact John.","",ja-JP,en-US
+"when it comes to 名詞/動名詞","名詞/動名詞のことになると","",en-US,ja-JP
+"コーヒーのことになると彼はエキスパートだよ。","When it comes to coffee, he's an expert.","",ja-JP,en-US
+"この街の交通量に関して言えば、悪夢だよ。","When it comes to traffic in this city, it's a nightmare.","",ja-JP,en-US
+"勉強に関して言えば、一貫してやり続けることが重要だよ。","When it comes to studying, consistency is the key.","",ja-JP,
+"with 名詞状態","名詞が状態の状態で","",ja-JP,ja-JP
+"目閉じてでもこれできるよ。","I can even do this with my eyes closed.","",ja-JP,en-US
+"私の犬は舌を出した状態で寝ていた。","My dog was sleeping with his tongue hanging out.","",ja-JP,en-US
+"両手が震えた状態でタイピングするのは難しい。","It's so hard to type with my hands shaking.","",ja-JP,en-US
+"動詞 how 形容詞名詞 is","名詞がどれだけ形容詞なのか動詞","",zh-TW,ja-JP
+"
+この街、どれだけ美しいか見てよ。","Look how beautiful this city is.","",ja-JP,en-US
+"彼女、どれだけ美しいか見てよ。","Look how beautiful she is.","",ja-JP,en-US
+"あのパーティーどれだけやばかったか覚えてる？","Do you remember how crazy the party was?","",ja-JP,en-US
+"get to do","～する機会がある、～することができる","",en-US,
+"今朝、新車を運転できた。","This morning, I got to drive a new car.","",ja-JP,en-US
+"仕事のせいで、昔ほど筋トレできてない。","Because of work, I don't get to work out as much as I used to.","",ja-JP,en-US
+"昨日、あの有名な俳優と話す機会があったんだよ。","Yesterday, I got to talk with a famous actor.","",ja-JP,en-US
+"be going to have to do","～しないといけないだろうね。","",en-US,
+"残念ながら、もう出てもらわないといけない。","Unfortunately, you're going to have to leave now.","",ja-JP,en-US
+"きっとそれ払わないといけないだろうね。","Yeah, probably, you're going to have to pay for it.","",ja-JP,
+"そろそろ本気出して勉強しないといけないんだろうな。","Probably, I'm going to have to knuckle down and study.","",ja-JP,en-US
+" I'd say","私の意見では","",en-US,ja-JP
+"価格はかなり妥当だと思います。","I'd say the price is pretty fair.","",ja-JP,en-US
+"それは素晴らしい経験だったと思います。
+みんなが同感するかは分かりません。","I'd say it was a great experience.
+I'm not sure everyone would feel the same way.","",ja-JP,en-US
+"in the process of","～の過程にある","",en-US,
+"私たちは問題の原因を解明しようとしています。","We're in the process of trying to figure out what caused the issue.","",ja-JP,en-US
+"英語学習の過程にあります。","I'm in the process of learning English.","",ja-JP,
+"it's more like","むしろ〜のようだ","",en-US,
+"それは仕事というよりは、趣味のようなものです。","I wouldn't say it's work. 
+It's more like my hobby, if that makes sense.","",ja-JP,en-US
+"正確にはパーティーというわけではなく、むしろ社交的な集まりです。","It's not exactly a party.
+it's more like a social gathering.","",ja-JP,
+"from that point of view","その観点から見ると","",en-US,
+"その観点からはそれは理解できると思います。","I think it makes sense from that point of view.","",ja-JP,en-US
+"その観点から見ると、正しい判断ではなかったと思います。","I don't think I made the right decision from that point of view.","",ja-JP,
+"if that works for you","それが都合がいいなら","",ja-JP,en-US
+"ご都合が良ければ、水曜日にZoomで会議できますか？","Can we do a zoom call on Wednesday, if that works for you?","",ja-JP,en-US
+"ご都合が良ければ、明日それを送ることができます。","I can send it tomorrow, 
+if that works for you.","",ja-JP,en-US
