@@ -53,6 +53,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .card .back{font-size:19px;color:#cbd5e1;line-height:1.45}
 .card .back.hidden{filter:blur(8px)}
 .card .cmt{font-size:13px;color:var(--sub)}
+.cmt{white-space:pre-wrap}
 .pos{text-align:center;color:var(--sub);font-size:13px}
 
 .controls{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px}
@@ -133,7 +134,7 @@ details summary::-webkit-details-marker{display:none}
 </header>
 <main>
   <div id="home">
-    <div class="section-h">フォルダ</div>
+    <div class="section-h" id="homeLabel">フォルダ</div>
     <div id="deckList"><div class="loading">読み込み中…</div></div>
     <div class="export" id="exportBox" style="display:none">
       編集した内容はこのスマホにだけ保存されています。書き出して送ってもらえれば、Macで音声を作り直して公開版にも反映できます。<br>
@@ -151,7 +152,7 @@ details summary::-webkit-details-marker{display:none}
     <!-- 単語帳：めくって覚える -->
     <div id="tab-study">
       <div class="tools">
-        <span>問題に出す言語</span>
+        <span id="qLabel">問題に出す言語</span>
         <div class="seg" id="qSeg"><button data-v="ja">日本語</button><button data-v="en">英語</button></div>
       </div>
       <div class="scard" id="sCardBox">
@@ -187,9 +188,9 @@ details summary::-webkit-details-marker{display:none}
       <div class="settings">
         <div class="row"><span>先に読む</span>
           <div class="seg" id="firstSeg"><button data-v="ja">日本語</button><button data-v="en">英語</button></div></div>
-        <div class="row"><span>日本語の回数</span>
+        <div class="row"><span id="jaLabel">日本語の回数</span>
           <div class="seg" id="jaSeg"><button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button></div></div>
-        <div class="row"><span>英語の回数</span>
+        <div class="row"><span id="enLabel">英語の回数</span>
           <div class="seg" id="enSeg"><button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button></div></div>
         <div class="row"><span>カード間の間隔</span>
           <span><input type="number" id="gap" value="0.8" min="0" max="10" step="0.1" style="width:64px"> 秒</span></div>
@@ -211,6 +212,6 @@ details summary::-webkit-details-marker{display:none}
 <div id="sheet"><div id="sheetBody"></div></div>
 <audio id="au" playsinline></audio>
 <audio id="au2" playsinline></audio>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

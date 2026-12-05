@@ -14,6 +14,7 @@ let playing = false;
 let gapTimer = null;
 let revealed = false;
 let tab = 'study';
+let grp = null;        // 開いているフォルダ（グループ）名
 
 /* ---------- 設定（端末に保存） ---------- */
 const opt = Object.assign({
@@ -24,7 +25,13 @@ const opt = Object.assign({
   loop: 0,
   hide: 0,
   q: 'ja',       // 単語帳タブで問題として出す言語
+  // 英語↔英語の教材用（ja=表「言った文」、en=裏「言い直し」）
+  ee_first: 'ja', ee_ja: 1, ee_en: 2, ee_q: 'ja',
 }, load('wb:opt', {}));
+const isEE = () => !!(deck && deck.mode === 'ee');
+// 英語↔英語の教材では別の設定を使う
+function okey(k) { return isEE() && ['first', 'ja', 'en', 'q'].includes(k) ? 'ee_' + k : k; }
+function O(k) { return opt[okey(k)]; }
 function saveOpt() { save('wb:opt', opt); }
 
 /* ---------- 編集データ（端末に保存） ---------- */
@@ -62,6 +69,7 @@ function sideLang(c, s) { return s === 'f' ? c.frontLang : c.backLang; }
 function sideAudio(c, s) { return s === 'f' ? c.frontAudio : c.backAudio; }
 // 日本語の面・英語の面を決める（両面が同じ言語なら表を先として扱う）
 function sidesByLang(c) {
+  if (isEE()) return { ja: 'f', en: 'b' };
   let ja = c.frontLang === 'ja' ? 'f' : (c.backLang === 'ja' ? 'b' : null);
   let en = c.frontLang === 'en' ? 'f' : (c.backLang === 'en' ? 'b' : null);
   if (ja === en || !ja || !en) { ja = ja || 'b'; en = en || 'f'; if (ja === en) { ja = 'b'; en = 'f'; } }
@@ -80,18 +88,66 @@ async function loadDecks() {
   renderDecks();
 }
 
+// フォルダ（グループ）の名前。編集は edits['g:<名前>'].title に保存
+function groupTitle(g) { return (edits['g:' + g] && edits['g:' + g].title) || g; }
+
 function renderDecks() {
-  $('deckList').innerHTML = decks.map(d => `
-    <div class="deck" data-id="${d.id}">
+  let rows = '';
+  if (grp) {
+    rows = decks.filter(d => d.group === grp).map(deckRow).join('');
+  } else {
+    const groups = [];
+    decks.forEach(d => { if (d.group && !groups.includes(d.group)) groups.push(d.group); });
+    rows = groups.map(g => {
+      const n = decks.filter(d => d.group === g).length;
+      return `<div class="deck grp" data-g="${esc(g)}">
+        <div class="ic">📁</div>
+        <div class="dt"><div class="t">${esc(groupTitle(g))}</div><div class="s">${n}フォルダ</div></div>
+        <button class="ren" data-g="${esc(g)}" aria-label="名前を変更">✏️</button>
+      </div>`;
+    }).join('') + decks.filter(d => !d.group).map(deckRow).join('');
+  }
+  $('deckList').innerHTML = rows || '<div class="loading">教材がありません</div>';
+  $('homeLabel').textContent = grp ? groupTitle(grp) : 'フォルダ';
+  document.querySelectorAll('.deck').forEach(el =>
+    el.addEventListener('click', () => el.dataset.g ? openGroup(el.dataset.g) : openDeck(el.dataset.id)));
+  document.querySelectorAll('.ren').forEach(el =>
+    el.addEventListener('click', (ev) => { ev.stopPropagation(); el.dataset.g ? renameGroup(el.dataset.g) : renameDeck(el.dataset.id); }));
+  renderExportBtn();
+}
+function deckRow(d) {
+  return `<div class="deck" data-id="${d.id}">
       <div class="ic">📘</div>
       <div class="dt"><div class="t">${esc(deckTitle(d))}</div><div class="s">${d.count}語</div></div>
       <button class="ren" data-id="${d.id}" aria-label="名前を変更">✏️</button>
-    </div>`).join('') || '<div class="loading">教材がありません</div>';
-  document.querySelectorAll('.deck').forEach(el =>
-    el.addEventListener('click', () => openDeck(el.dataset.id)));
-  document.querySelectorAll('.ren').forEach(el =>
-    el.addEventListener('click', (ev) => { ev.stopPropagation(); renameDeck(el.dataset.id); }));
-  renderExportBtn();
+    </div>`;
+}
+function openGroup(g) {
+  grp = g;
+  $('backBtn').style.display = 'block';
+  $('title').textContent = groupTitle(g);
+  renderDecks();
+}
+function renameGroup(g) {
+  const k = 'g:' + g;
+  openSheet(`
+    <h3>フォルダ名を変更</h3>
+    <input id="fTitle" value="${esc(groupTitle(g))}">
+    <div class="sbtns">
+      ${edits[k] && edits[k].title ? '<button id="sReset" class="ghost">元に戻す</button>' : ''}
+      <button id="sCancel" class="ghost">キャンセル</button>
+      <button id="sSave" class="pri">保存</button>
+    </div>`);
+  $('fTitle').focus();
+  const done = () => { saveEdits(); closeSheet(); renderDecks(); if (grp === g) $('title').textContent = groupTitle(g); };
+  $('sSave').onclick = () => {
+    const v = $('fTitle').value.trim();
+    const e = deckEdits(k);
+    if (v && v !== g) e.title = v; else delete e.title;
+    done();
+  };
+  if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(k).title; done(); };
+  $('sCancel').onclick = closeSheet;
 }
 
 /* ⑴ フォルダ名の編集 */
@@ -127,18 +183,24 @@ async function openDeck(id) {
   $('deckView').style.display = 'flex';
   $('backBtn').style.display = 'block';
   $('title').textContent = deckTitle(deck);
+  syncSettingsUI();
   renderList();
   setTab(tab);
   showCard();
 }
 
+// 戻る：教材 → フォルダの中 → ホーム
 function backHome() {
-  stop();
-  deck = null;
-  $('deckView').style.display = 'none';
-  $('home').style.display = 'block';
-  $('backBtn').style.display = 'none';
-  $('title').textContent = '単語帳';
+  if (deck) {
+    stop();
+    deck = null;
+    $('deckView').style.display = 'none';
+    $('home').style.display = 'block';
+  } else {
+    grp = null;
+  }
+  $('backBtn').style.display = grp ? 'block' : 'none';
+  $('title').textContent = grp ? groupTitle(grp) : '単語帳';
   renderDecks();
 }
 
@@ -153,14 +215,14 @@ function setTab(t) {
 /* ---------- 再生トラック生成 ⑶ 日本語○回・英語○回 ---------- */
 function buildTracks() {
   tracks = [];
-  const order = opt.first === 'ja' ? ['ja', 'en'] : ['en', 'ja'];
+  const order = O('first') === 'ja' ? ['ja', 'en'] : ['en', 'ja'];
   deck.cards.forEach((_, idx) => {
     const c = card(idx);
     const sides = sidesByLang(c);
     order.forEach(lang => {
       const s = sides[lang];
       if (!sideText(c, s)) return;
-      for (let r = 0; r < opt[lang]; r++) tracks.push({ cardIdx: idx, side: s });
+      for (let r = 0; r < O(lang); r++) tracks.push({ cardIdx: idx, side: s });
     });
   });
   const ti = tracks.findIndex(t => t.cardIdx === ci);
@@ -181,7 +243,7 @@ function showCard() {
   $('pos').textContent = `${ci + 1} / ${n}`;
   // 単語帳タブ
   const sides = sidesByLang(c);
-  const qs = opt.q === 'ja' ? sides.ja : sides.en;
+  const qs = O('q') === 'ja' ? sides.ja : sides.en;
   const as = qs === 'f' ? 'b' : 'f';
   $('sQ').textContent = sideText(c, qs);
   $('sA').textContent = sideText(c, as);
@@ -414,14 +476,16 @@ function updateMediaSession(c) {
 }
 
 /* ---------- 設定UI ---------- */
+const segKeys = {};
 function bindSeg(id, key, after) {
   const seg = $(id);
+  segKeys[id] = key;
   seg.querySelectorAll('button').forEach(b => {
-    b.classList.toggle('on', String(opt[key]) === b.dataset.v);
+    b.classList.toggle('on', String(O(key)) === b.dataset.v);
     b.addEventListener('click', () => {
       seg.querySelectorAll('button').forEach(x => x.classList.remove('on'));
       b.classList.add('on');
-      opt[key] = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v;
+      opt[okey(key)] = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v;
       saveOpt();
       if (after) after();
     });
@@ -435,6 +499,18 @@ bindSeg('loopSeg', 'loop');
 bindSeg('hideSeg', 'hide', () => showCard());
 bindSeg('qSeg', 'q', () => { revealed = false; showCard(); });
 $('gap').value = opt.gap;
+
+// 教材に合わせて設定の表示を切り替え（英語↔英語は「言った文／言い直し」）
+function syncSettingsUI() {
+  const ee = isEE();
+  const L = ee ? { ja: '言った文', en: '言い直し' } : { ja: '日本語', en: '英語' };
+  ['firstSeg', 'qSeg'].forEach(id => $(id).querySelectorAll('button').forEach(b => b.textContent = L[b.dataset.v]));
+  $('qLabel').textContent = ee ? '問題に出す文' : '問題に出す言語';
+  $('jaLabel').textContent = L.ja + 'の回数';
+  $('enLabel').textContent = L.en + 'の回数';
+  Object.keys(segKeys).forEach(id => $(id).querySelectorAll('button').forEach(b =>
+    b.classList.toggle('on', String(O(segKeys[id])) === b.dataset.v)));
+}
 $('gap').addEventListener('change', e => { opt.gap = parseFloat(e.target.value) || 0; saveOpt(); });
 
 /* ---------- ボタン ---------- */

@@ -2,6 +2,8 @@
 """CSV(wordholic書き出し)を単語帳教材に変換する。
 使い方:
     python3 build.py atsueigo.csv atsueigo "Atsueigo フレーズ集"
+    python3 build.py rarejob/2026-12-03.csv rarejob-20261203 "2026/12/3 言い直し表現" レアジョブ
+    （4つ目を付けると、その名前のフォルダの中に入る）
 """
 import csv, json, os, re, sys, subprocess, hashlib
 
@@ -56,7 +58,7 @@ def make_audio(text, lang, out_path):
     raise RuntimeError(f"音声生成に失敗: {text[:30]}")
 
 
-def build(csv_path, deck_id, title):
+def build(csv_path, deck_id, title, group=None):
     deck_dir = os.path.join(DECKS_DIR, deck_id)
     audio_dir = os.path.join(deck_dir, "audio")
     os.makedirs(audio_dir, exist_ok=True)
@@ -81,6 +83,12 @@ def build(csv_path, deck_id, title):
             print(f"  {cid}: {front[:30]}", flush=True)
 
     deck = {"id": deck_id, "title": title, "count": len(cards), "cards": cards}
+    # 両面とも英語の教材（英語↔英語）
+    ee = all(not c["frontLang"].startswith("ja") and not c["backLang"].startswith("ja") for c in cards)
+    if ee:
+        deck["mode"] = "ee"
+    if group:
+        deck["group"] = group
     with open(os.path.join(deck_dir, "deck.json"), "w", encoding="utf-8") as f:
         json.dump(deck, f, ensure_ascii=False, indent=1)
 
@@ -91,7 +99,10 @@ def build(csv_path, deck_id, title):
         with open(index_path, encoding="utf-8") as f:
             index = json.load(f)
     index = [d for d in index if d["id"] != deck_id]
-    index.append({"id": deck_id, "title": title, "count": len(cards)})
+    entry = {"id": deck_id, "title": title, "count": len(cards)}
+    if group:
+        entry["group"] = group
+    index.append(entry)
     index.sort(key=lambda d: d["id"])
     with open(index_path, "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
@@ -100,7 +111,7 @@ def build(csv_path, deck_id, title):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4:
-        print("使い方: python3 build.py <csv> <deck_id> <タイトル>")
+    if len(sys.argv) not in (4, 5):
+        print("使い方: python3 build.py <csv> <deck_id> <タイトル> [フォルダ名]")
         sys.exit(1)
-    build(sys.argv[1], sys.argv[2], sys.argv[3])
+    build(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) == 5 else None)

@@ -1,0 +1,199 @@
+{
+ "id": "rarejob-20261203",
+ "title": "2026/12/3 言い直し表現",
+ "count": 19,
+ "cards": [
+  {
+   "id": "001",
+   "front": "These days, some teenagers don't getting enough sleep.",
+   "back": "These days, some teenagers aren't getting enough sleep.",
+   "comment": "最近、十分に眠れていない10代もいる。\n★先生の添削：進行形は be + -ing（don't getting ✕）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/001_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/001_b.m4a"
+  },
+  {
+   "id": "002",
+   "front": "There is no reason for doing it until late at night.",
+   "back": "There is no reason to do it until late at night.",
+   "comment": "夜遅くまでそれをする理由はない。\n★先生の添削：reason to do（reason for doing より自然）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/002_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/002_b.m4a"
+  },
+  {
+   "id": "003",
+   "front": "My body don't effect much coffee.",
+   "back": "My body isn't affected much by coffee.",
+   "comment": "私の体はコーヒーの影響をあまり受けない。\n★先生の添削：「影響を受ける」は be affected by（effect は名詞）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/003_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/003_b.m4a"
+  },
+  {
+   "id": "004",
+   "front": "Or three cups, cups a day.",
+   "back": "I drink two or three cups a day.",
+   "comment": "1日に2〜3杯飲みます。\n★主語＋動詞から言い切る",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/004_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/004_b.m4a"
+  },
+  {
+   "id": "005",
+   "front": "I have it. I have not. I have ever felt...",
+   "back": "Yes, I have. I've felt really tired after working for a long time.",
+   "comment": "はい、あります。長時間働いたあとに本当に疲れたことがあります。\n★Have you ever 〜? には Yes, I have. ／ No, I haven't. で即答",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/005_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/005_b.m4a"
+  },
+  {
+   "id": "006",
+   "front": "I had my hair cut... (Did you cut your hair?)",
+   "back": "Yes, I got a haircut.",
+   "comment": "うん、髪を切ったよ。\n★get a haircut＝（美容院で）髪を切る",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/006_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/006_b.m4a"
+  },
+  {
+   "id": "007",
+   "front": "Japanese junior high school to high school baseball player have to shave.",
+   "back": "In Japan, junior high and high school baseball players usually have to shave their heads.",
+   "comment": "日本では、中学・高校の野球部員はたいてい頭を丸めないといけない。\n★複数形 players／shave one's head＝頭を丸める",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/007_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/007_b.m4a"
+  },
+  {
+   "id": "008",
+   "front": "After finish baseball club, I grow, grow, grow my hair.",
+   "back": "After I quit the baseball club, I let my hair grow out.",
+   "comment": "野球部をやめてから、髪を伸ばしました。\n★After I＋過去形／let my hair grow out＝髪を伸ばす",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/008_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/008_b.m4a"
+  },
+  {
+   "id": "009",
+   "front": "It was easy and wash my hair.",
+   "back": "It was easy to wash my hair.",
+   "comment": "髪を洗うのが楽だった。\n★It was easy to 〜＝〜するのが楽だった",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/009_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/009_b.m4a"
+  },
+  {
+   "id": "010",
+   "front": "When I was a student, I don't have, we don't have a smartphone.",
+   "back": "When I was a student, we didn't have smartphones or laptops.",
+   "comment": "私が学生の頃は、スマホもノートパソコンもなかった。\n★When I was 〜 の後は過去形でそろえる",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/010_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/010_b.m4a"
+  },
+  {
+   "id": "011",
+   "front": "No, me. ... No, no, no.",
+   "back": "No, I didn't. It never even crossed my mind.",
+   "comment": "いいえ、飲まなかった。考えたこともなかった。\n★Did you 〜? には No, I didn't.／cross one's mind＝頭をよぎる（先生の表現）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/011_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/011_b.m4a"
+  },
+  {
+   "id": "012",
+   "front": "I didn't like coffee forever when I was a student.",
+   "back": "I never liked coffee when I was a student.",
+   "comment": "学生の頃はコーヒーがまったく好きじゃなかった。\n★「ずっと〜なかった」は never（forever ✕）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/012_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/012_b.m4a"
+  },
+  {
+   "id": "013",
+   "front": "From my first coffee, my energy drink was from 20.",
+   "back": "I didn't have my first coffee or energy drink until I was 20.",
+   "comment": "初めてコーヒーやエナジードリンクを飲んだのは20歳になってからだった。\n★not 〜 until …＝…になって初めて〜した",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/013_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/013_b.m4a"
+  },
+  {
+   "id": "014",
+   "front": "But alcohol was 17.",
+   "back": "But I had my first drink at 17.",
+   "comment": "でもお酒は17歳で初めて飲んだ。\n★have a drink＝お酒を飲む／at 17＝17歳で",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/014_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/014_b.m4a"
+  },
+  {
+   "id": "015",
+   "front": "So, if I drink energy drink from now, I can sleep well.",
+   "back": "Even if I drink an energy drink now, I can still sleep well.",
+   "comment": "今エナジードリンクを飲んでも、ちゃんと眠れる。\n★Even if＝たとえ〜でも／still＝それでも",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/015_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/015_b.m4a"
+  },
+  {
+   "id": "016",
+   "front": "My body don't feel much... (caffeine)",
+   "back": "Caffeine doesn't really affect me.",
+   "comment": "カフェインはあまり効かないんです。\n★主語を Caffeine にすると簡単に言える",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/016_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/016_b.m4a"
+  },
+  {
+   "id": "017",
+   "front": "I just like the flavor of coffee. So, it's okay with the coffee.",
+   "back": "I just like the taste of coffee, so I'm fine with it.",
+   "comment": "コーヒーの味が好きなだけなので、平気です。\n★I'm fine with 〜＝〜で問題ない",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/017_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/017_b.m4a"
+  },
+  {
+   "id": "018",
+   "front": "I never drink with sugar, milk, black. Every time.",
+   "back": "I always drink it black — no sugar, no milk.",
+   "comment": "いつもブラックで飲みます。砂糖もミルクもなし。\n★drink it black＝ブラックで飲む",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/018_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/018_b.m4a"
+  },
+  {
+   "id": "019",
+   "front": "Today? Not busy. Not busy.",
+   "back": "Not too busy today. Nothing I can't handle.",
+   "comment": "今日はそれほど忙しくないです。なんとかなる程度です。\n★Nothing I can't handle＝対処できないことはない（先生の表現）",
+   "frontLang": "en-US",
+   "backLang": "en-US",
+   "frontAudio": "decks/rarejob-20261203/audio/019_f.m4a",
+   "backAudio": "decks/rarejob-20261203/audio/019_b.m4a"
+  }
+ ],
+ "mode": "ee",
+ "group": "レアジョブ"
+}
