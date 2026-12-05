@@ -1,0 +1,1037 @@
+{
+ "id": "idiom",
+ "title": "イディオム、型",
+ "count": 103,
+ "cards": [
+  {
+   "id": "001",
+   "front": "助けてくれてありがとう。\r\nどうってことないよ。",
+   "back": "Thank you helping me.\r\nDon’t mention it.\r\nYou’re welcome.\r\nNo problem.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/001_f.m4a",
+   "backAudio": "decks/idiom/audio/001_b.m4a"
+  },
+  {
+   "id": "002",
+   "front": "私の知る限りここが一番のレストランです。",
+   "back": "As far as I know, this is the best restaurant.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/002_f.m4a",
+   "backAudio": "decks/idiom/audio/002_b.m4a"
+  },
+  {
+   "id": "003",
+   "front": "見ての通りこの街は台風に壊されました。",
+   "back": "As you can see, the city was destroyed by the typhoon.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/003_f.m4a",
+   "backAudio": "decks/idiom/audio/003_b.m4a"
+  },
+  {
+   "id": "004",
+   "front": "知っての通り、多くの日本人は6年間も英語を勉強するにも関わらず話すことができません。",
+   "back": "As you know, many people in Japan can’t speak English despite studying it for six years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/004_f.m4a",
+   "backAudio": "decks/idiom/audio/004_b.m4a"
+  },
+  {
+   "id": "005",
+   "front": "言った通り、今日は3時から会議があります。",
+   "back": "As I said, We have a meeting at 3pm today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/005_f.m4a",
+   "backAudio": "decks/idiom/audio/005_b.m4a"
+  },
+  {
+   "id": "006",
+   "front": "昨日大変な一日だったと聞きました。\r\n大したことないよ。",
+   "back": "I hard you had a raugh day yesterday. \r\nIt wasn’t a big deal.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/006_f.m4a",
+   "backAudio": "decks/idiom/audio/006_b.m4a"
+  },
+  {
+   "id": "007",
+   "front": "日本ではツバメが巣を作る家に幸せが訪れると言われています。",
+   "back": "In Japan,They said that happiness comes to a house where a swallow builds a nest.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/007_f.m4a",
+   "backAudio": "decks/idiom/audio/007_b.m4a"
+  },
+  {
+   "id": "008",
+   "front": "これは良い考えだと思う。\r\n(のように見える)\r\nでも何となく非現実的だ。",
+   "back": "This seems like a nice idea.\r\nBut it is somehow unrealistic.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/008_f.m4a",
+   "backAudio": "decks/idiom/audio/008_b.m4a"
+  },
+  {
+   "id": "009",
+   "front": "あなた最近疲れているようにみえるね。\r\nきちんと寝てる？",
+   "back": "You seems to be tired lately. \r\nAre you sleeping properly?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/009_f.m4a",
+   "backAudio": "decks/idiom/audio/009_b.m4a"
+  },
+  {
+   "id": "010",
+   "front": "今日部長は休んでるみたいだ。\r\n病院へ再検査に行ってるらしい。",
+   "back": "It looks like the manager has a day off today.\r\nIt seems to be a re-examination at the hospital.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/010_f.m4a",
+   "backAudio": "decks/idiom/audio/010_b.m4a"
+  },
+  {
+   "id": "011",
+   "front": "どうやら、彼はそれについて何も知らなかったようです。",
+   "back": "Apparently,he didn’t know anything about it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/011_f.m4a",
+   "backAudio": "decks/idiom/audio/011_b.m4a"
+  },
+  {
+   "id": "012",
+   "front": "天気次第です。\r\nもし雨だったら多分行きません。",
+   "back": "It depends on the weather.\r\nIf it rains , I may not go.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/012_f.m4a",
+   "backAudio": "decks/idiom/audio/012_b.m4a"
+  },
+  {
+   "id": "013",
+   "front": "バスか電車で帰るの？\r\n場合によります。",
+   "back": "Do you take train or bus to go back home?\r\nIt depends.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/013_f.m4a",
+   "backAudio": "decks/idiom/audio/013_b.m4a"
+  },
+  {
+   "id": "014",
+   "front": "このプロジェクトが成功するか失敗するかはあなた次第だ。",
+   "back": "This project succeeds or fails depends on you.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/014_f.m4a",
+   "backAudio": "decks/idiom/audio/014_b.m4a"
+  },
+  {
+   "id": "015",
+   "front": "お金持ちになりたい。\r\nそれはあなた次第じゃない？",
+   "back": "I wish want to be rich.\r\nIsn’t it up to you?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/015_f.m4a",
+   "backAudio": "decks/idiom/audio/015_b.m4a"
+  },
+  {
+   "id": "016",
+   "front": "新しい上司はどう？\r\n面倒くさいと思う。",
+   "back": "How’s your new boss?\r\nI think that he’s a pain in the neck.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/016_f.m4a",
+   "backAudio": "decks/idiom/audio/016_b.m4a"
+  },
+  {
+   "id": "017",
+   "front": "このエアコン壊れてそうだ。\r\n全然冷たくならい。",
+   "back": "This Ari conditioner seems to be out of order.\r\nIt does’t cool down at all.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/017_f.m4a",
+   "backAudio": "decks/idiom/audio/017_b.m4a"
+  },
+  {
+   "id": "018",
+   "front": "自転車がもう壊れた。\r\n2週間前に買ったばかりなのに。",
+   "back": "My bicycle is already not working.\r\nI just bought it 2weeks ago.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/018_f.m4a",
+   "backAudio": "decks/idiom/audio/018_b.m4a"
+  },
+  {
+   "id": "019",
+   "front": "全ての機械は正常に動いています。",
+   "back": "All the machines are working order.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/019_f.m4a",
+   "backAudio": "decks/idiom/audio/019_b.m4a"
+  },
+  {
+   "id": "020",
+   "front": "また、スイーツ食べたの？\r\n仕方なかったんだ。",
+   "back": "Did you eat sweets again?\r\nI know but I can’t help it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/020_f.m4a",
+   "backAudio": "decks/idiom/audio/020_b.m4a"
+  },
+  {
+   "id": "021",
+   "front": "なぜ会議をキャンセルしたの？\r\n仕方なかったんだ。",
+   "back": "Why did you cancel the meeting?\r\nI had no choice.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/021_f.m4a",
+   "backAudio": "decks/idiom/audio/021_b.m4a"
+  },
+  {
+   "id": "022",
+   "front": "コーヒーか紅茶どっちにすべきかな？\r\n私だったら、コーヒーにするかな。",
+   "back": "Should I get coffee or tea?  \r\nIf I were you ,I would get coffee.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/022_f.m4a",
+   "backAudio": "decks/idiom/audio/022_b.m4a"
+  },
+  {
+   "id": "023",
+   "front": "こんな風に海外で暮らせたらいいのに。\r\nここで仕事が見つかればいいのにね。",
+   "back": "I wish I could live abroad like this. \r\nI hope you can find a job here.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/023_f.m4a",
+   "backAudio": "decks/idiom/audio/023_b.m4a"
+  },
+  {
+   "id": "024",
+   "front": "彼が詐欺師だとは思ってもみませんでした。",
+   "back": "I never thought he was a scammer.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/024_f.m4a",
+   "backAudio": "decks/idiom/audio/024_b.m4a"
+  },
+  {
+   "id": "025",
+   "front": "こんなに美味しいご飯が食べられるとは思いませんでした。",
+   "back": "I didn’t expect I can eat such a delicious meal.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/025_f.m4a",
+   "backAudio": "decks/idiom/audio/025_b.m4a"
+  },
+  {
+   "id": "026",
+   "front": "もしかして日本人ですか？",
+   "back": "Are you Japanese by any chance.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/026_f.m4a",
+   "backAudio": "decks/idiom/audio/026_b.m4a"
+  },
+  {
+   "id": "027",
+   "front": "授業中はふざけないでください。",
+   "back": "please don’t play around in class.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/027_f.m4a",
+   "backAudio": "decks/idiom/audio/027_b.m4a"
+  },
+  {
+   "id": "028",
+   "front": "彼はいつも弟をからかっている。",
+   "back": "he is always making fun of his brother.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/028_f.m4a",
+   "backAudio": "decks/idiom/audio/028_b.m4a"
+  },
+  {
+   "id": "029",
+   "front": "一緒に来ませんか？",
+   "back": "Why don’t you come with me?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/029_f.m4a",
+   "backAudio": "decks/idiom/audio/029_b.m4a"
+  },
+  {
+   "id": "030",
+   "front": "新しい仕事に応募してみませんか。",
+   "back": "Why don’t you apply for a new job.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/030_f.m4a",
+   "backAudio": "decks/idiom/audio/030_b.m4a"
+  },
+  {
+   "id": "031",
+   "front": "ランチに行きませんか？",
+   "back": "Why don’t we go to lunch?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/031_f.m4a",
+   "backAudio": "decks/idiom/audio/031_b.m4a"
+  },
+  {
+   "id": "032",
+   "front": "どうして子供の頃にもっと勉強しなさいって言わなかったの？",
+   "back": "Why didn’t you tell me to study harder when I was kid.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/032_f.m4a",
+   "backAudio": "decks/idiom/audio/032_b.m4a"
+  },
+  {
+   "id": "033",
+   "front": "会議の前に、この文書を詳しく読んでおくとよいと思います。",
+   "back": "before meeting I think you might want to read this document in detail.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/033_f.m4a",
+   "backAudio": "decks/idiom/audio/033_b.m4a"
+  },
+  {
+   "id": "034",
+   "front": "彼と友達になりたいなら、彼と一緒に食事に行くのがいいでしょう。",
+   "back": "If you want to be friends with him,You might as well go to eat with him.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/034_f.m4a",
+   "backAudio": "decks/idiom/audio/034_b.m4a"
+  },
+  {
+   "id": "035",
+   "front": "この肉を買うべきかな?\r\nそれがいいかもね。",
+   "back": "Should we get this meat?\r\nmight as well.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/035_f.m4a",
+   "backAudio": "decks/idiom/audio/035_b.m4a"
+  },
+  {
+   "id": "036",
+   "front": "私はスーパーマーケットへ行っている。",
+   "back": "I'm going(heading) to the supermarket.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/036_f.m4a",
+   "backAudio": "decks/idiom/audio/036_b.m4a"
+  },
+  {
+   "id": "037",
+   "front": "私はスーパーマーケットへ行っている途中。",
+   "back": "I'm on my way to the supermarket.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/037_f.m4a",
+   "backAudio": "decks/idiom/audio/037_b.m4a"
+  },
+  {
+   "id": "038",
+   "front": "同じ映画を10回観ても飽きませんか。",
+   "back": "Don’t you get tired of waching the same movie ten times.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/038_f.m4a",
+   "backAudio": "decks/idiom/audio/038_b.m4a"
+  },
+  {
+   "id": "039",
+   "front": "また失敗してしまいました。自分自身にとてもがっかりしています。",
+   "back": "I failed again and I'm very disappointed in myself.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/039_f.m4a",
+   "backAudio": "decks/idiom/audio/039_b.m4a"
+  },
+  {
+   "id": "040",
+   "front": "そんなに気にしないでください。",
+   "back": "Don’t let it bother you so much.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/040_f.m4a",
+   "backAudio": "decks/idiom/audio/040_b.m4a"
+  },
+  {
+   "id": "041",
+   "front": "落ち込まないでください。",
+   "back": "Don’t let it get you down.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/041_f.m4a",
+   "backAudio": "decks/idiom/audio/041_b.m4a"
+  },
+  {
+   "id": "042",
+   "front": "お腹空いてる？\r\nお腹空いてないの？\r\n※\r\n空いてます。\r\n空いてません。",
+   "back": "Aren’t you hungry?\r\nAren't you hungry?\r\n※\r\nYes. I'm hungry.\r\nNo. I'm not hungry.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/042_f.m4a",
+   "backAudio": "decks/idiom/audio/042_b.m4a"
+  },
+  {
+   "id": "043",
+   "front": "頼りにしています。",
+   "back": "I’m counting on you.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/043_f.m4a",
+   "backAudio": "decks/idiom/audio/043_b.m4a"
+  },
+  {
+   "id": "044",
+   "front": "昨日彼女に偶然会った。",
+   "back": "I ran into her yesterday.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/044_f.m4a",
+   "backAudio": "decks/idiom/audio/044_b.m4a"
+  },
+  {
+   "id": "045",
+   "front": "何だと思う？大谷が結婚するらしいよ。",
+   "back": "Guess what? They say ohtani is getting married.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/045_f.m4a",
+   "backAudio": "decks/idiom/audio/045_b.m4a"
+  },
+  {
+   "id": "046",
+   "front": "その犬を追い払って下さい。",
+   "back": "Please drive the dog away.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/046_f.m4a",
+   "backAudio": "decks/idiom/audio/046_b.m4a"
+  },
+  {
+   "id": "047",
+   "front": "多くの若者はインターネットを当たり前と思っている。",
+   "back": "Many young people take the internet for granted.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/047_f.m4a",
+   "backAudio": "decks/idiom/audio/047_b.m4a"
+  },
+  {
+   "id": "048",
+   "front": "私たちはきれいな水を当然視しがちだ。",
+   "back": "We often take clean water for granted.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/048_f.m4a",
+   "backAudio": "decks/idiom/audio/048_b.m4a"
+  },
+  {
+   "id": "049",
+   "front": "SNSはニュース拡散に役割を果たしている。",
+   "back": "Social media plays a role in spreading news.\r\n※ play a role in ～ = \r\n～において役割を果たす／～に一役買う",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/idiom/audio/049_f.m4a",
+   "backAudio": "decks/idiom/audio/049_b.m4a"
+  },
+  {
+   "id": "050",
+   "front": "教育は社会で重要な役割を果たす。",
+   "back": "Education plays an important role in society.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/050_f.m4a",
+   "backAudio": "decks/idiom/audio/050_b.m4a"
+  },
+  {
+   "id": "051",
+   "front": "睡眠不足は健康問題につながる。",
+   "back": "Lack of sleep can lead to health problems.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/051_f.m4a",
+   "backAudio": "decks/idiom/audio/051_b.m4a"
+  },
+  {
+   "id": "052",
+   "front": "高価格は客減少につながるかもしれない。",
+   "back": "High prices may lead to fewer customers.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/052_f.m4a",
+   "backAudio": "decks/idiom/audio/052_b.m4a"
+  },
+  {
+   "id": "053",
+   "front": "若者はAIツールを使いがちだ。",
+   "back": "Young people are likely to use AI tools.\r\n※ be likely to ～ = 「～する可能性が高い」",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/idiom/audio/053_f.m4a",
+   "backAudio": "decks/idiom/audio/053_b.m4a"
+  },
+  {
+   "id": "054",
+   "front": "この政策は失敗しそうだ。",
+   "back": "This policy is likely to fail.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/054_f.m4a",
+   "backAudio": "decks/idiom/audio/054_b.m4a"
+  },
+  {
+   "id": "055",
+   "front": "人はネットレビューを信じる傾向がある。",
+   "back": "People tend to trust online reviews.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/055_f.m4a",
+   "backAudio": "decks/idiom/audio/055_b.m4a"
+  },
+  {
+   "id": "056",
+   "front": "年配社員は変化を避ける傾向がある。",
+   "back": "Older workers tend to avoid change.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/056_f.m4a",
+   "backAudio": "decks/idiom/audio/056_b.m4a"
+  },
+  {
+   "id": "057",
+   "front": "政府は気候変動に対処しなければならない。",
+   "back": "Governments must deal with climate change.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/057_f.m4a",
+   "backAudio": "decks/idiom/audio/057_b.m4a"
+  },
+  {
+   "id": "058",
+   "front": "企業は苦情へ迅速対応が必要だ。",
+   "back": "Companies need to deal with complaints quickly.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/058_f.m4a",
+   "backAudio": "decks/idiom/audio/058_b.m4a"
+  },
+  {
+   "id": "059",
+   "front": "会社は即座に問題対応した。",
+   "back": "The company addressed the issue immediately.\r\n\r\n※ combat(動詞) = \r\n〜と戦う、〜に立ち向かう。積極的に食い止める・撲滅しようとするニュアンス\r\n\r\n※address(動詞) = \r\n〜に対処する、〜を取り上げる。問題を扱う・解決しようとするニュアンス",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/idiom/audio/059_f.m4a",
+   "backAudio": "decks/idiom/audio/059_b.m4a"
+  },
+  {
+   "id": "060",
+   "front": "私たちはこの問題に真剣に対応すべきだ。",
+   "back": "We should address this problem seriously.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/060_f.m4a",
+   "backAudio": "decks/idiom/audio/060_b.m4a"
+  },
+  {
+   "id": "061",
+   "front": "学校は安全環境を提供することになっている。",
+   "back": "Schools are supposed to provide safe environments.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/061_f.m4a",
+   "backAudio": "decks/idiom/audio/061_b.m4a"
+  },
+  {
+   "id": "062",
+   "front": "社員はルールを守ることになっている。",
+   "back": "Employees are supposed to follow the rules.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/062_f.m4a",
+   "backAudio": "decks/idiom/audio/062_b.m4a"
+  },
+  {
+   "id": "063",
+   "front": "AIは仕事に大きな影響を与えるだろう。",
+   "back": "AI will have a huge impact on jobs.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/063_f.m4a",
+   "backAudio": "decks/idiom/audio/063_b.m4a"
+  },
+  {
+   "id": "064",
+   "front": "天候は作物に影響する。",
+   "back": "Weather has an impact on crops.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/064_f.m4a",
+   "backAudio": "decks/idiom/audio/064_b.m4a"
+  },
+  {
+   "id": "065",
+   "front": "多くの親は子供の画面時間を懸念している。",
+   "back": "Many parents are concerned about their children's screen time.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/065_f.m4a",
+   "backAudio": "decks/idiom/audio/065_b.m4a"
+  },
+  {
+   "id": "066",
+   "front": "投資家はインフレを懸念している。",
+   "back": "Investors are concerned about inflation.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/066_f.m4a",
+   "backAudio": "decks/idiom/audio/066_b.m4a"
+  },
+  {
+   "id": "067",
+   "front": "成功は準備次第だ。",
+   "back": "Success depends on preparation.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/067_f.m4a",
+   "backAudio": "decks/idiom/audio/067_b.m4a"
+  },
+  {
+   "id": "068",
+   "front": "結果は天候による。",
+   "back": "The result depends on the weather.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/068_f.m4a",
+   "backAudio": "decks/idiom/audio/068_b.m4a"
+  },
+  {
+   "id": "069",
+   "front": "昨年より価格が高い。",
+   "back": "Prices are higher compared to last year.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/069_f.m4a",
+   "backAudio": "decks/idiom/audio/069_b.m4a"
+  },
+  {
+   "id": "070",
+   "front": "都会の生活は田舎よりストレス多い。",
+   "back": "City life is stressful compared to rural life.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/070_f.m4a",
+   "backAudio": "decks/idiom/audio/070_b.m4a"
+  },
+  {
+   "id": "071",
+   "front": "日本は技術面で進んでいる。",
+   "back": "Japan is advanced in terms of technology.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/071_f.m4a",
+   "backAudio": "decks/idiom/audio/071_b.m4a"
+  },
+  {
+   "id": "072",
+   "front": "その計画はコスト面で良い。",
+   "back": "The plan is good in terms of cost.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/072_f.m4a",
+   "backAudio": "decks/idiom/audio/072_b.m4a"
+  },
+  {
+   "id": "073",
+   "front": "売上低下し、その結果、解雇が起きた。",
+   "back": "Sales dropped, As a result, workers were laid off.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/073_f.m4a",
+   "backAudio": "decks/idiom/audio/073_b.m4a"
+  },
+  {
+   "id": "074",
+   "front": "彼は努力し、その結果、合格した。",
+   "back": "He studied hard. As a result, he passed.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/074_f.m4a",
+   "backAudio": "decks/idiom/audio/074_b.m4a"
+  },
+  {
+   "id": "075",
+   "front": "ネット買物は便利だが(一方で)地元店は苦しむ。",
+   "back": "Online shopping is convenient. On the other hand, local stores suffer.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/075_f.m4a",
+   "backAudio": "decks/idiom/audio/075_b.m4a"
+  },
+  {
+   "id": "076",
+   "front": "車は速いが環境に悪い。一方、電車は速いし環境に優しい。",
+   "back": "Cars are fast but bad for the environment. On the other hand, trains are fast and eco friendly.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/076_f.m4a",
+   "backAudio": "decks/idiom/audio/076_b.m4a"
+  },
+  {
+   "id": "077",
+   "front": "企業は安全責任がある。",
+   "back": "Companies are responsible for safety.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/077_f.m4a",
+   "backAudio": "decks/idiom/audio/077_b.m4a"
+  },
+  {
+   "id": "078",
+   "front": "親は子供への責任がある。",
+   "back": "Parents are responsible for their children.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/078_f.m4a",
+   "backAudio": "decks/idiom/audio/078_b.m4a"
+  },
+  {
+   "id": "079",
+   "front": "運動は健康改善に役立つ。",
+   "back": "Exercise contributes to better health.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/079_f.m4a",
+   "backAudio": "decks/idiom/audio/079_b.m4a"
+  },
+  {
+   "id": "080",
+   "front": "汚染は気候変動の一因だ",
+   "back": "Pollution contributes to climate change.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/080_f.m4a",
+   "backAudio": "decks/idiom/audio/080_b.m4a"
+  },
+  {
+   "id": "081",
+   "front": "多くの人がストレスに苦しむ。",
+   "back": "Many people suffer from stress.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/081_f.m4a",
+   "backAudio": "decks/idiom/audio/081_b.m4a"
+  },
+  {
+   "id": "082",
+   "front": "農家は干ばつに苦しんだ。",
+   "back": "Farmers suffered from drought.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/082_f.m4a",
+   "backAudio": "decks/idiom/audio/082_b.m4a"
+  },
+  {
+   "id": "083",
+   "front": "私たちはリスクを認識すべきだ。",
+   "back": "We should be aware of the risks.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/083_f.m4a",
+   "backAudio": "decks/idiom/audio/083_b.m4a"
+  },
+  {
+   "id": "084",
+   "front": "若者は環境問題を認識している。",
+   "back": "Young people are aware of environmental issues.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/084_f.m4a",
+   "backAudio": "decks/idiom/audio/084_b.m4a"
+  },
+  {
+   "id": "085",
+   "front": "小さな行動でも変化を生む。",
+   "back": "Small actions can make a difference.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/085_f.m4a",
+   "backAudio": "decks/idiom/audio/085_b.m4a"
+  },
+  {
+   "id": "086",
+   "front": "教育は人生を大きく変える。",
+   "back": "Education makes a big difference in life.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/086_f.m4a",
+   "backAudio": "decks/idiom/audio/086_b.m4a"
+  },
+  {
+   "id": "087",
+   "front": "私はいつも宿題をギリギリまでやらない。",
+   "back": "I always leave my homework until the last minute.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/087_f.m4a",
+   "backAudio": "decks/idiom/audio/087_b.m4a"
+  },
+  {
+   "id": "088",
+   "front": "何でもギリギリまで先延ばしにしないで。",
+   "back": "Don’t leave everything until the last minute.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/088_f.m4a",
+   "backAudio": "decks/idiom/audio/088_b.m4a"
+  },
+  {
+   "id": "089",
+   "front": "1週間前までに予約する必要があります。",
+   "back": "You need to book a week in advance.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/089_f.m4a",
+   "backAudio": "decks/idiom/audio/089_b.m4a"
+  },
+  {
+   "id": "090",
+   "front": "前もって教えてください。",
+   "back": "Please let me know in advance.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/090_f.m4a",
+   "backAudio": "decks/idiom/audio/090_b.m4a"
+  },
+  {
+   "id": "091",
+   "front": "あなたは教師に向いていない。",
+   "back": "You’re not suited for teaching.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/091_f.m4a",
+   "backAudio": "decks/idiom/audio/091_b.m4a"
+  },
+  {
+   "id": "092",
+   "front": "この仕事はあなたに向いている。",
+   "back": "This job suits you.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/092_f.m4a",
+   "backAudio": "decks/idiom/audio/092_b.m4a"
+  },
+  {
+   "id": "093",
+   "front": "友人を紹介します。",
+   "back": "I’ll introduce my friend.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/093_f.m4a",
+   "backAudio": "decks/idiom/audio/093_b.m4a"
+  },
+  {
+   "id": "094",
+   "front": "会社は新システムを導入した。",
+   "back": "The company introduced a new system.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/094_f.m4a",
+   "backAudio": "decks/idiom/audio/094_b.m4a"
+  },
+  {
+   "id": "095",
+   "front": "携帯電話とネット環境さえあればなんでもできます。",
+   "back": "As long as I have a phone and an internet connection, I can do anything.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/095_f.m4a",
+   "backAudio": "decks/idiom/audio/095_b.m4a"
+  },
+  {
+   "id": "096",
+   "front": "良いものでも、やりすぎ・ありすぎは良くない。",
+   "back": "Too much of a good thing can be bad.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/096_f.m4a",
+   "backAudio": "decks/idiom/audio/096_b.m4a"
+  },
+  {
+   "id": "097",
+   "front": "彼女は彼より成功する可能性が高い。",
+   "back": "She is more likely to succeed than him.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/097_f.m4a",
+   "backAudio": "decks/idiom/audio/097_b.m4a"
+  },
+  {
+   "id": "098",
+   "front": "ジャケットは邪魔になるだけです。",
+   "back": "the jacket just gets in the way",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/098_f.m4a",
+   "backAudio": "decks/idiom/audio/098_b.m4a"
+  },
+  {
+   "id": "099",
+   "front": "このテーブルが邪魔だ。",
+   "back": "This table is getting in the way.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/099_f.m4a",
+   "backAudio": "decks/idiom/audio/099_b.m4a"
+  },
+  {
+   "id": "100",
+   "front": "このゲームにハマってる。",
+   "back": "I’m into this game.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/100_f.m4a",
+   "backAudio": "decks/idiom/audio/100_b.m4a"
+  },
+  {
+   "id": "101",
+   "front": "このゲームにどハマりしてる。",
+   "back": "I’m hooked on this game.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/101_f.m4a",
+   "backAudio": "decks/idiom/audio/101_b.m4a"
+  },
+  {
+   "id": "102",
+   "front": "私はハイキングを楽しむし、それに加えて週末はサイクリングもする。",
+   "back": "I enjoy hiking, as well as cycling on weekends.\r\n※ andやと2つが対等やけど、as well asやと前側の方に重みが置かれる。",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "ja-JP",
+   "frontAudio": "decks/idiom/audio/102_f.m4a",
+   "backAudio": "decks/idiom/audio/102_b.m4a"
+  },
+  {
+   "id": "103",
+   "front": "彼女は自分の子供の世話をするだけでなく、年老いた両親の世話もしている。",
+   "back": "She takes care of her kids, as well as her elderly parents.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/idiom/audio/103_f.m4a",
+   "backAudio": "decks/idiom/audio/103_b.m4a"
+  }
+ ]
+}
