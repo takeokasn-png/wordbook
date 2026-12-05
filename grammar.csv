@@ -1,112 +1,183 @@
 FrontText,BackText,Comment,FrontTextLanguage,BackTextLanguage
-"現在形","present tense","",ja-JP,en-US
+現在形,present tense,,ja-JP,en-US
 "私はココアが好きです。
 ココアはポリフェノールをたくさん含んでおり体に良いです。","I like cocoa.
-Cocoa contains a lot of polyphenols and is good for health.","",ja-JP,
-"私は毎朝6時に起きて英語の勉強をしています。","I wake up 6am every morning and study English.","",ja-JP,en-US
-"私はいつも朝食前にココアを飲んでいます。","I always drink cocoa before break fast.","",ja-JP,en-US
-"私は仕事のために9時に家を出ます。","I leave home at 9am for work.","",ja-JP,en-US
-"彼は打合せのために1時にマンションに来ます。","He comes to the apartment at 1pm for a meeting.","",ja-JP,en-US
-"私は海外で働きたいので、英語を勉強しています。","I’m studying English because I want to work abroad.","",ja-JP,en-US
-"過去形","Past tence","",zh-TW,
-"私の支店は2年前まで会議室があった。","My branch had conference room until 2years ago.","",ja-JP,en-US
-"私たちは先月海外へ行った。","I went to abroad last month.","",ja-JP,en-US
-"私たちは昨日飛行機が見える公園で遊んでいました。","We were playing the park where we could see planes yesterday.","",ja-JP,en-US
-"未来形","future tense","",zh-CN,
-"電話なってるよ。
-誰か出れる？
-私が出ましょう。","The telephone is ringing. 
-Who can answer?
-I’ll answer it.","",ja-JP,en-US
-"家で料理するための材料がないので、今日はお寿司を食べに行く予定です。","I’m going to eat sushi. 
-Because I don’t have any ingredient at home to cook.","",ja-JP,en-US
-"5年後私はハワイで働いているでしょう。","5 years from now I will be working in Hawai.","",ja-JP,en-US
-"現在完了形","present perfect tense","",zh-TW,en-US
-"私は今までに6ヶ国行ったことがあります。","I have been to 6 countries so far.","",ja-JP,en-US
-"私は2年間お酒をやめています。","I have stoped drinking alcohol for two years.","",ja-JP,en-US
-"彼女は去年から妊娠(育児)休暇しています。","She has been pregnant(maternity) leaves since last year.","",ja-JP,en-US
+Cocoa contains a lot of polyphenols and is good for your health.",,,
+私は毎朝6時に起きて英語の勉強をしています。,I wake up at 6 a.m. every morning and study English.,,,
+私はいつも朝食前にココアを飲んでいます。,I always drink cocoa before breakfast.,,,
+私は仕事のために9時に家を出ます。,I leave home at 9 a.m. for work.,,,
+彼は打合せのために1時にマンションに来ます。,He comes to the condominium at 1 p.m. for a meeting.,,,
+私は海外で働きたいので、英語を勉強しています。,I’m studying English because I want to work abroad.,,ja-JP,en-US
+現在進行形,present progressive,,ja-JP,en-US
+今、事務所で書類を作っています。,I’m making some documents at the office now.,,ja-JP,en-US
+妻は今キッチンでココアを作っています。,My wife is making cocoa in the kitchen right now.,,ja-JP,en-US
+最近、毎朝英語のポッドキャストを聞いています。,"These days, I’m listening to an English podcast every morning.",※ 一時的に続けている習慣にも進行形を使う。,ja-JP,en-US
+明日の午後、マンションの理事会に出席します。,I’m attending the condominium board meeting tomorrow afternoon.,※ 予定が決まっている近い未来も進行形で言える。,ja-JP,en-US
+過去形,past tense,,,
+私の支店は2年前まで会議室があった。,My branch had a conference room until two years ago.,,,
+私たちは先月海外へ行った。,We went abroad last month.,,,
+私たちは昨日飛行機が見える公園で遊んでいました。,"Yesterday, we were playing in a park where we could see planes.",,,
+あなたが電話をくれた時、シャワーを浴びていました。,I was taking a shower when you called me.,※ 過去進行形：過去のある時点でしていた最中のこと。,ja-JP,en-US
+昨夜10時ごろ、何をしていましたか？,What were you doing around 10 last night?,,ja-JP,en-US
+未来形,future tense,,zh-CN,
+"電話鳴ってるよ。
+誰か出られる？
+私が出ます。","The phone is ringing.
+Can anyone get it?
+I’ll get it.",,,
+家で料理するための材料がないので、今日はお寿司を食べに行く予定です。,I’m going to go out for sushi today because I don’t have any ingredients to cook with at home.,,,
+5年後私はハワイで働いているでしょう。,"Five years from now, I will be working in Hawaii.",,,
+会議は30分後に始まります。（時刻表・予定）,The meeting starts in 30 minutes.,※ 時刻表や公式の予定は現在形で未来を表せる。,ja-JP,en-US
+雨が降りそうだ。（空を見て）,It’s going to rain.,※ be going to は目の前の根拠がある予測にも使う。,ja-JP,en-US
+現在完了形,present perfect tense,,zh-TW,en-US
+私は今までに6ヶ国行ったことがあります。,I have been to 6 countries so far.,,ja-JP,en-US
+私は2年間お酒をやめています。,I haven’t had a drink for two years.,,,
+彼女は去年から産休（育休）中です。,She has been on maternity leave since last year.,,,
 "私はちょうど今夕食を食べ終わりました。
 それは美味しかったです。","I have just finished eating dinner.
-It was delicious.","",ja-JP,en-US
-"私がちょうど今食べ終わった夕食は美味しかったです。","The dinner that I just finished eating was delicious.","",ja-JP,en-US
-"今までアメリカに行ったことありますか？","Have you ever been to America?","",ja-JP,en-US
-"私達は2022年7月からこの家に住んでいます。","We have been living in this house since July 2022.","",ja-JP,en-US
-"私と妻は知り合って11年になります。","I and my wife have known each other for 11years.","",ja-JP,en-US
-"いつからここで勉強し続けてるんですか？","How long have you been studying here?","",ja-JP,en-US
-"私はこのカフェで9〜11時の2時間勉強し続けています。","I have been studying at this cafe for 2 hours from 9am to 11am.","",ja-JP,en-US
-"私は最近他支店の従業員に会っていません。","I haven’t seen any other branch employees lately.","",ja-JP,en-US
-"過去完了形","past perfect tense","",zh-TW,en-US
-"私たちが球場に着いた時もうすでに試合は始まっていました。","The game had already started when we arrived at the stadium.","",ja-JP,en-US
-"私が工事現場に着いた時もうすでに工事は終わっていました。","The construction had already finished when I arrived construction site.","",ja-JP,en-US
-"私は24歳まで海外に行ったことがありませんでした。","I had never been abroad until I was 24.","",ja-JP,en-US
-"私は2009年のSUMMER SONICに行くまで海外アーティストを見たことがありませんでした。","I had never seen foreign artist until I went to SUMMER SONIC in 2009.","",ja-JP,en-US
-"私は伊勢神宮に到着するまでの2時間ずっと眠り続けていました。","I had been sleeping for 2 hours when I arrived at Ise Jingu.","",ja-JP,en-US
-"助動詞","auxiliary verb","",zh-TW,
+It was delicious.",,ja-JP,en-US
+私がちょうど今食べ終わった夕食は美味しかったです。,The dinner that I just finished eating was delicious.,,ja-JP,en-US
+今までアメリカに行ったことありますか？,Have you ever been to America?,,ja-JP,en-US
+私達は2022年7月からこの家に住んでいます。,We have been living in this house since July 2022.,,ja-JP,en-US
+私と妻は知り合って11年になります。,My wife and I have known each other for 11 years.,,,
+ここでどのくらい勉強し続けているんですか？,How long have you been studying here?,,,
+私はこのカフェで9〜11時の2時間勉強し続けています。,"I have been studying at this café for two hours, from 9 to 11 a.m.",,,
+私は最近他支店の従業員に会っていません。,I haven’t seen any employees from other branches lately.,,,
+過去完了形,past perfect tense,,zh-TW,en-US
+私たちが球場に着いた時もうすでに試合は始まっていました。,The game had already started when we arrived at the stadium.,,ja-JP,en-US
+私が工事現場に着いた時もうすでに工事は終わっていました。,The construction had already been finished when I arrived at the site.,,,
+私は24歳まで海外に行ったことがありませんでした。,I had never been abroad until I was 24.,,ja-JP,en-US
+私は2009年のサマーソニックに行くまで、海外アーティストのライブを見たことがありませんでした。,I had never seen a foreign artist live until I went to Summer Sonic in 2009.,,,
+私は伊勢神宮に到着するまでの2時間ずっと眠り続けていました。,I had been sleeping for two hours when we arrived at Ise Jingu.,,,
+未来完了形,future perfect,,ja-JP,en-US
+来年の3月で、この会社に10年勤めたことになります。,I will have worked for this company for ten years by next March.,,ja-JP,en-US
+あなたが着くころには、私は仕事を終えているでしょう。,I will have finished my work by the time you arrive.,,ja-JP,en-US
+年末までに、この単語帳を全部覚えているだろう。,I will have memorized this whole wordbook by the end of the year.,,ja-JP,en-US
+助動詞,auxiliary verbs,,,
 "私は少し英語を話すことができます。
 しかし、流暢に話すことはできません。","I can speak a little English.
-But I can’t speak English fluently.","",ja-JP,en-US
-"良ければ試着できますよ？","You can try it on if you want.","",ja-JP,en-US
-"その本取ってくれない？","Can you get me that book?","",ja-JP,en-US
-"その本を貸してくれませんか？","Could you lend me the book?","",ja-JP,en-US
-"このまま英語の勉強を続けていれば、話せるようになるでしょう。","If I keep studying English , I’m sure I’ll be able to speak it.","",ja-JP,en-US
-"本が読みづらいので、電気をつけてくれませんか？","The book is hard to read , so can I turn on the light?","",ja-JP,en-US
+But I can’t speak it fluently.",,,
+良ければ試着できますよ？,You can try it on if you want.,,ja-JP,en-US
+その本取ってくれない？,Can you pass me that book?,,,
+その本を貸してくれませんか？,Could you lend me the book?,,ja-JP,en-US
+このまま英語の勉強を続けていれば、話せるようになるでしょう。,"If I keep studying English, I’m sure I’ll be able to speak it.",,,
+本が読みづらいので、電気をつけてくれませんか？,"It’s hard to read the book, so could you turn on the light?",,,
 "手助けしましょうか？
-何か御用ですか？","(How) May I help you?","",ja-JP,en-US
-"あなたは1時からのミーティングに参加しなければいけません。(現在)","You must attend the meeting from 1 pm.","",ja-JP,en-US
-"明日あなたはミーティングに参加しなければいけません。(未来)","You will have to attend the meeting tomorrow.","",ja-JP,en-US
-"昨日あなたは会議に参加しなければいけませんでした。","You had to attend the meeting yesterday.","",ja-JP,en-US
-"健康でいたければ、毎日運動するべきです。","If you want to healthy , you should (ought to) exercise every day.","",ja-JP,en-US
-"食事中はテレビを観るのを辞めた方がいい。","It’s better to stop watching TV while eating.","",ja-JP,en-US
-"彼は妻と一緒にパーティーに来るかもしれない。","He might come to the party with his wife.","",ja-JP,en-US
-"彼らが来たら楽しいだろう。","It would be fun when they come.","",ja-JP,en-US
-"彼らが来たら楽しくなるに違いない。","It must de fun when they come.","",ja-JP,
-"このお店は評価が高いので美味しいはずだ。","This restaurant has high review so it should be delicious.","",ja-JP,en-US
-"少し静かにしてくれませんか？","Would you be quiet for a minute?","",ja-JP,en-US
-"その書類を取ってくれませんか？","Could you get me that document?","",ja-JP,en-US
-"それを試したいですか？","Would you like to try it?","",ja-JP,en-US
-"写真撮りましょうか？","Shall we take a photo?","",ja-JP,en-US
-"仕事の後によくジムに行っていましたが、今は行っていません。","I use to go to gym after work , but now I don’t.","",ja-JP,en-US
-"以前はコーヒーを飲みませんでしたが、今は良く飲みます。","I didn’t use to drink coffee, but I drink a lot.","",ja-JP,en-US
-"この噂を聞いたことがあるかもしれません。","You may have heard this rumor.","",ja-JP,en-US
-"映画館に傘を置いてきたかもしれない。","I could have left my umbrella at cinema.","",ja-JP,en-US
-"彼は私に嘘を言ったに違いない。しかし、なぜ彼が私に嘘をついたのかわかりません。","He must have told me a lie. But I don’t know why did he lie to me.","",ja-JP,en-US
-"私の同僚は今日仕事を休むと言ったはずです。","My colleague should said that he would be absent  from work today.","",ja-JP,en-US
-"病気なら、薬を飲んで寝るべきだったね。","If you were sick , you should have taken medicine and went to bed.","",ja-JP,en-US
-"比較","comparison","",zh-TW,
-"富士山は高い山です。","Mt.Fuji is a hight mountain.","",ja-JP,en-US
-"富士山は生駒山より高いです。","Mt.Fuji is a higher than Mt.Ikoma.","",ja-JP,en-US
-"富士山は日本で一番高い山です。","Mt.Fuji is the highest mountain in Japan.","",ja-JP,en-US
-"この車は(金額が)高いです。","This car is expensive.","",ja-JP,en-US
-"この車はあの車よりも高価です。","This car more expensive than that one.","",ja-JP,en-US
-"この車は、このショールームで最も高価です。","This car the most expensive in this showroom.","",ja-JP,en-US
-"これはとても良い時計です。","This is a very good watch.","",ja-JP,en-US
-"この時計はあの銀の時計よりも優れています。","This watch is better than that silver one.","",ja-JP,en-US
-"これはこの店で最高の時計です。","This is the best watch in this store.","",ja-JP,en-US
-"私の兄は私の父と同じくらい背が高いです。","My brother is sa tall as my father.","",,en-US
-"私の同僚は私ほど効率的に仕事ができません。","my colleague is not as efficient at work as I am.","",ja-JP,en-US
-"私はあなたの犬と同じ年齢の犬を飼っています。","I have a dog that is as old as your dog.","",ja-JP,en-US
-"あの部屋はこの部屋の半分の広さです。","That room is half as large as this one.","",ja-JP,en-US
-"あの部屋はこの部屋の２倍の大きさです。","That room is twice as large as this one.","",,en-US
-"会議があるので、できるだけ早くこの書類を完成させてください。","I have a meeting , so please complete this document as soon as possible.","",ja-JP,en-US
-"その問題は昨年起こった問題よりも難しい。","The problem is more difficult than the one that happened last year.","",,en-US
-"A社はB社よりも給料が高いと聞きました。","I have heard that company A has higher salaries than company B.","",ja-JP,en-US
-"彼は私の父よりも若いはずがない。","He shouldn’t be younger than my father.","",ja-JP,en-US
-"リョウは私より3つ年下です。","Ryo is three years younger than me.","",ja-JP,en-US
-"私の車は先月発売された車よりも安いです。","My car is less expensive than that was released last month.","",ja-JP,en-US
-"人々は私が実際よりもずっと若く見えると言います。","People say I look much younger than I really is.","",,en-US
-"もっと短いナイフを使ってみませんか？","Why don’t you use a shorter knife?","",ja-JP,en-US
-"彼は町で一番裕福です。彼がどれだけ持っているのか想像もつきません。","He is the richest in the town. I can’t imagine how much he has.","",en-US,en-US
-"彼は3人の中で一番背が高いですが、学校では一番背が低いです。","Although he is the tallest of the three he is the shortest in school.","",ja-JP,
-"この本は私が今まで読んだ本の中で一番面白い。","This book is the most interesting one I have ever read.","",ja-JP,en-US
-"この部屋はホテルの中で良い部屋のひとつです。","This is one of the better rooms in the hotel.","",ja-JP,en-US
-"寿司は日本料理の中で好きなもののひとつです。","Sushi is one of my favorite Japanese food.","",ja-JP,en-US
-"会社Aは日本で2番目に有名だ。","Company A is the second most famous in Japan.","",ja-JP,
-"このハンバーガーは他の店のものより大きい。","This burger is bigger than the others.","",ja-JP,en-US
-"彼は謝りもせずに去っていった。","He left without even apologizing.","",ja-JP,en-US
-"彼は相変わらず明るい。","He’s as cheerful as ever.","",,en-US
-"彼は相変わらずうっとうしかった。","He was as annoying as ever.","",ja-JP,
-"故郷は相変わらずな感じだった。","My hometown was the same as ever.","",ja-JP,en-US
-"私たちは2匹の子犬から小さい方を選んだ。","We chose the smaller of the two puppies.","",ja-JP,en-US
-"私たちは3匹の子犬の中から最も小さい方を選んだ。","We chose the smallest of the three puppies.","",ja-JP,
-"私の息子はどんどん背が高くなってきています。","My son is getting taller and taller.","",ja-JP,en-US
-"英語を理解することがますます重要になってきています。","It’s becomeing more and more impotant to understand English.","",ja-JP,en-US
+何か御用ですか？","May I help you?
+How can I help you?",,,
+あなたは1時のミーティングに参加しなければいけません。（現在）,You must attend the 1 p.m. meeting.,,,
+明日あなたはミーティングに参加しなければいけません。(未来),You will have to attend the meeting tomorrow.,,ja-JP,en-US
+昨日あなたは会議に参加しなければいけませんでした。（過去）,You had to attend the meeting yesterday.,,,
+健康でいたければ、毎日運動するべきです。,"If you want to stay healthy, you should (ought to) exercise every day.",,,
+食事中はテレビを観るのを辞めた方がいい。,You should stop watching TV while you eat.,,,
+彼は妻と一緒にパーティーに来るかもしれない。,He might come to the party with his wife.,,ja-JP,en-US
+彼らが来たら楽しいだろう。,It would be fun if they came.,,,
+彼らが来たら楽しくなるに違いない。,It’s sure to be fun if they come.,,,
+このお店は評価が高いので美味しいはずだ。,"This restaurant has good reviews, so it should be delicious.",,,
+少し静かにしてくれませんか？,Would you be quiet for a moment?,,,
+その書類を取ってくれませんか？,Could you get me that document?,,ja-JP,en-US
+それを試したいですか？,Would you like to try it?,,ja-JP,en-US
+一緒に写真を撮りましょうか？,Shall we take a photo?,,,
+仕事の後によくジムに行っていましたが、今は行っていません。,"I used to go to the gym after work, but now I don’t.",,,
+以前はコーヒーを飲みませんでしたが、今は良く飲みます。,"I didn’t use to drink coffee, but now I drink a lot.",,,
+この噂を聞いたことがあるかもしれません。,You may have heard this rumor.,,ja-JP,en-US
+映画館に傘を置いてきたかもしれない。,I might have left my umbrella at the movie theater.,,,
+彼は私に嘘を言ったに違いない。しかし、なぜ彼が私に嘘をついたのかわかりません。,"He must have lied to me.
+But I don’t know why he lied to me.",,,
+私の同僚は今日仕事を休むと言ったはずです。,My colleague must have said that he would be absent from work today.,,,
+病気なら、薬を飲んで寝るべきだったね。,"If you were sick, you should have taken some medicine and gone to bed.",,,
+比較,comparison,,zh-TW,
+富士山は高い山です。,Mt. Fuji is a high mountain.,,,
+富士山は生駒山より高いです。,Mt. Fuji is higher than Mt. Ikoma.,,,
+富士山は日本で一番高い山です。,Mt. Fuji is the highest mountain in Japan.,,,
+この車は(金額が)高いです。,This car is expensive.,,ja-JP,en-US
+この車はあの車よりも高価です。,This car is more expensive than that one.,,,
+この車は、このショールームで最も高価です。,This car is the most expensive one in this showroom.,,,
+これはとても良い時計です。,This is a very good watch.,,ja-JP,en-US
+この時計はあの銀の時計よりも優れています。,This watch is better than that silver one.,,ja-JP,en-US
+これはこの店で最高の時計です。,This is the best watch in this store.,,ja-JP,en-US
+私の兄は私の父と同じくらい背が高いです。,My brother is as tall as my father.,,,
+私の同僚は私ほど効率的に仕事ができません。,My colleague is not as efficient at work as I am.,,,
+私はあなたの犬と同じ年齢の犬を飼っています。,I have a dog that is as old as your dog.,,ja-JP,en-US
+あの部屋はこの部屋の半分の広さです。,That room is half as large as this one.,,ja-JP,en-US
+あの部屋はこの部屋の２倍の大きさです。,That room is twice as large as this one.,,,en-US
+会議があるので、できるだけ早くこの書類を完成させてください。,"I have a meeting, so please complete this document as soon as possible.",,,
+その問題は昨年起こった問題よりも難しい。,This problem is more difficult than the one that came up last year.,,,
+A社はB社よりも給料が高いと聞きました。,I have heard that company A has higher salaries than company B.,,ja-JP,en-US
+彼は私の父よりも若いはずがない。,He can’t be younger than my father.,,,
+リョウは私より3つ年下です。,Ryo is three years younger than me.,,ja-JP,en-US
+私の車は先月発売された車よりも安いです。,My car is less expensive than the one that was released last month.,,,
+人々は私が実際よりもずっと若く見えると言います。,People say I look much younger than I really am.,,,
+もっと短いナイフを使ってみませんか？,Why don’t you use a shorter knife?,,ja-JP,en-US
+彼は町で一番裕福です。彼がどれだけ持っているのか想像もつきません。,He is the richest in the town. I can’t imagine how much he has.,,en-US,en-US
+彼は3人の中で一番背が高いですが、学校では一番背が低いです。,"Although he is the tallest of the three, he is the shortest in his school.",,,
+この本は私が今まで読んだ本の中で一番面白い。,This book is the most interesting one I have ever read.,,ja-JP,en-US
+この部屋はホテルの中でも良い部屋のひとつです。,This is one of the best rooms in the hotel.,,,
+寿司は日本料理の中で好きなもののひとつです。,Sushi is one of my favorite Japanese foods.,,,
+A社は日本で2番目に有名な会社だ。,Company A is the second most famous company in Japan.,,,
+このハンバーガーは他の店のものより大きい。,This burger is bigger than the ones at other restaurants.,,,
+彼は謝りもせずに去っていった。,He left without even apologizing.,,ja-JP,en-US
+彼は相変わらず明るい。,He’s as cheerful as ever.,,,en-US
+彼は相変わらずうっとうしかった。,He was as annoying as ever.,,ja-JP,
+故郷は相変わらずな感じだった。,My hometown was the same as ever.,,ja-JP,en-US
+私たちは2匹の子犬から小さい方を選んだ。,We chose the smaller of the two puppies.,,ja-JP,en-US
+私たちは3匹の子犬の中から最も小さい方を選んだ。,We chose the smallest of the three puppies.,,ja-JP,
+私の息子はどんどん背が高くなってきています。,My son is getting taller and taller.,,ja-JP,en-US
+英語を理解することがますます重要になってきています。,It’s becoming more and more important to understand English.,,,
+受動態,passive voice,,ja-JP,en-US
+このマンションは1998年に建てられました。,This condominium was built in 1998.,,ja-JP,en-US
+エレベーターは今、点検されています。,The elevator is being inspected now.,,ja-JP,en-US
+総会の資料はすでに全戸に配布されています。,The materials for the general meeting have already been distributed to all units.,,ja-JP,en-US
+英語は世界中で話されています。,English is spoken all over the world.,,ja-JP,en-US
+私はその知らせに驚きました。,I was surprised at the news.,※ be surprised at / be interested in など、感情は受け身で表す。,ja-JP,en-US
+不定詞,to-infinitive,,ja-JP,en-US
+私は海外で働くために英語を勉強しています。,I’m studying English to work abroad.,※ 副詞的用法（〜するために）,ja-JP,en-US
+今日はやることがたくさんあります。,I have a lot of things to do today.,※ 形容詞的用法（〜するべき）,ja-JP,en-US
+私の夢はハワイに住むことです。,My dream is to live in Hawaii.,※ 名詞的用法（〜すること）,ja-JP,en-US
+あなたに会えてうれしいです。,I’m glad to see you.,※ 感情の原因（〜して）,ja-JP,en-US
+どこで降りればいいか教えてもらえますか？,Could you tell me where to get off?,※ 疑問詞＋to不定詞,ja-JP,en-US
+動名詞,gerund,,ja-JP,en-US
+英語を話すことは楽しいです。,Speaking English is fun.,,ja-JP,en-US
+彼女は料理をするのが好きです。,She enjoys cooking.,※ enjoy / finish / stop / mind の後は動名詞。,ja-JP,en-US
+窓を開けてもかまいませんか？,Do you mind opening the window?,,ja-JP,en-US
+あなたに会えるのを楽しみにしています。,I’m looking forward to seeing you.,※ look forward to の to は前置詞なので -ing。,ja-JP,en-US
+タバコをやめました。,I stopped smoking.,※ stop to smoke だと「タバコを吸うために立ち止まった」。,ja-JP,en-US
+分詞,participles,,ja-JP,en-US
+あそこで走っている男の子は私の息子です。,The boy running over there is my son.,※ 現在分詞（〜している）,ja-JP,en-US
+これは日本で作られた車です。,This is a car made in Japan.,※ 過去分詞（〜された）,ja-JP,en-US
+その映画はわくわくするものでした。,The movie was exciting.,,ja-JP,en-US
+私はその映画にわくわくしました。,I was excited about the movie.,※ 人の気持ちは -ed、物事の性質は -ing。,ja-JP,en-US
+関係代名詞,relative pronouns,,ja-JP,en-US
+私には東京に住んでいる友達がいます。,I have a friend who lives in Tokyo.,,ja-JP,en-US
+これは私が昨日買った本です。,This is the book that I bought yesterday.,,ja-JP,en-US
+私は父親が医者をしている友達がいます。,I have a friend whose father is a doctor.,※ whose ＝ 〜の,ja-JP,en-US
+あなたが言ったことは本当です。,What you said is true.,※ what ＝ 〜すること・もの,ja-JP,en-US
+関係副詞,relative adverbs,,ja-JP,en-US
+ここは私が生まれた町です。,This is the town where I was born.,,ja-JP,en-US
+妻と初めて会った日を覚えています。,I remember the day when I first met my wife.,,ja-JP,en-US
+彼が遅れた理由を知っていますか？,Do you know the reason why he was late?,,ja-JP,en-US
+こうやって私は英語を勉強しています。,This is how I study English.,※ the way how とは言わない。,ja-JP,en-US
+仮定法,subjunctive mood,,ja-JP,en-US
+もしお金持ちだったら、ハワイに家を買うのに。,"If I were rich, I would buy a house in Hawaii.",※ 仮定法過去：今の事実と違うこと。,ja-JP,en-US
+もっと早く起きていたら、電車に間に合ったのに。,"If I had gotten up earlier, I would have caught the train.",※ 仮定法過去完了：過去の事実と違うこと。,ja-JP,en-US
+英語がペラペラ話せたらいいのに。,I wish I could speak English fluently.,,ja-JP,en-US
+あの時もっと勉強しておけばよかった。,I wish I had studied harder back then.,,ja-JP,en-US
+あなたの助けがなければ、成功しなかったでしょう。,"Without your help, I wouldn’t have succeeded.",,ja-JP,en-US
+間接疑問文,indirect questions,,ja-JP,en-US
+駅がどこにあるか知っていますか？,Do you know where the station is?,※ 疑問詞の後は「主語＋動詞」の順。,ja-JP,en-US
+彼が何時に来るかわかりません。,I don’t know what time he will come.,,ja-JP,en-US
+彼女が来るかどうか教えてください。,Please let me know if she is coming.,※ 疑問詞がないときは if / whether。,ja-JP,en-US
+使役動詞・知覚動詞,causative and perception verbs,,ja-JP,en-US
+上司は私に報告書を書き直させた。,My boss made me rewrite the report.,※ make ＝（強制的に）させる,ja-JP,en-US
+両親は私を一人で旅行に行かせてくれた。,My parents let me travel alone.,※ let ＝（許可して）させてあげる,ja-JP,en-US
+業者に給水ポンプを修理してもらいました。,I had the contractor repair the water pump.,※ have ＝（頼んで）してもらう,ja-JP,en-US
+髪を切ってもらいました。,I got my hair cut.,※ get / have ＋物＋過去分詞 ＝ 〜してもらう,ja-JP,en-US
+彼が部屋から出ていくのを見ました。,I saw him leave the room.,※ see / hear / feel ＋人＋動詞の原形,ja-JP,en-US
+付加疑問文,tag questions,,ja-JP,en-US
+今日は暑いですね。,"It’s hot today, isn’t it?",,ja-JP,en-US
+あなたは会議に来ないんですよね？,"You aren’t coming to the meeting, are you?",,ja-JP,en-US
+ちょっと手伝ってくれるよね？,"Help me for a moment, will you?",,ja-JP,en-US
+分詞構文,participial construction,,ja-JP,en-US
+駅に着いて、彼に電話しました。,"Arriving at the station, I called him.",,ja-JP,en-US
+疲れていたので、早く寝ました。,"Being tired, I went to bed early.",,ja-JP,en-US
+音楽を聞きながら、英語を勉強しています。,"I study English, listening to music.",,ja-JP,en-US

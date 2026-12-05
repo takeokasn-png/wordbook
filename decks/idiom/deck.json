@@ -6,7 +6,7 @@
   {
    "id": "001",
    "front": "助けてくれてありがとう。\r\nどうってことないよ。",
-   "back": "Thank you helping me.\r\nDon’t mention it.\r\nYou’re welcome.\r\nNo problem.",
+   "back": "Thank you for helping me.\nDon’t mention it.\nYou’re welcome.\nNo problem.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -46,7 +46,7 @@
   {
    "id": "005",
    "front": "言った通り、今日は3時から会議があります。",
-   "back": "As I said, We have a meeting at 3pm today.",
+   "back": "As I said, we have a meeting at 3 p.m. today.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -56,7 +56,7 @@
   {
    "id": "006",
    "front": "昨日大変な一日だったと聞きました。\r\n大したことないよ。",
-   "back": "I hard you had a raugh day yesterday. \r\nIt wasn’t a big deal.",
+   "back": "I heard you had a rough day yesterday.\nIt wasn’t a big deal.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -66,7 +66,7 @@
   {
    "id": "007",
    "front": "日本ではツバメが巣を作る家に幸せが訪れると言われています。",
-   "back": "In Japan,They said that happiness comes to a house where a swallow builds a nest.",
+   "back": "In Japan, they say that happiness comes to a house where a swallow builds a nest.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -76,7 +76,7 @@
   {
    "id": "008",
    "front": "これは良い考えだと思う。\r\n(のように見える)\r\nでも何となく非現実的だ。",
-   "back": "This seems like a nice idea.\r\nBut it is somehow unrealistic.",
+   "back": "This seems like a good idea.\nBut it’s somehow unrealistic.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -86,7 +86,7 @@
   {
    "id": "009",
    "front": "あなた最近疲れているようにみえるね。\r\nきちんと寝てる？",
-   "back": "You seems to be tired lately. \r\nAre you sleeping properly?",
+   "back": "You seem tired lately.\nAre you sleeping properly?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -96,7 +96,7 @@
   {
    "id": "010",
    "front": "今日部長は休んでるみたいだ。\r\n病院へ再検査に行ってるらしい。",
-   "back": "It looks like the manager has a day off today.\r\nIt seems to be a re-examination at the hospital.",
+   "back": "It looks like the manager is off today.\nApparently, he went to the hospital for a follow-up exam.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -106,7 +106,7 @@
   {
    "id": "011",
    "front": "どうやら、彼はそれについて何も知らなかったようです。",
-   "back": "Apparently,he didn’t know anything about it.",
+   "back": "Apparently, he didn’t know anything about it.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -116,7 +116,7 @@
   {
    "id": "012",
    "front": "天気次第です。\r\nもし雨だったら多分行きません。",
-   "back": "It depends on the weather.\r\nIf it rains , I may not go.",
+   "back": "It depends on the weather.\nIf it rains, I probably won’t go.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -126,7 +126,7 @@
   {
    "id": "013",
    "front": "バスか電車で帰るの？\r\n場合によります。",
-   "back": "Do you take train or bus to go back home?\r\nIt depends.",
+   "back": "Are you going home by train or by bus?\nIt depends.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -136,7 +136,7 @@
   {
    "id": "014",
    "front": "このプロジェクトが成功するか失敗するかはあなた次第だ。",
-   "back": "This project succeeds or fails depends on you.",
+   "back": "Whether this project succeeds or fails depends on you.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -146,7 +146,7 @@
   {
    "id": "015",
    "front": "お金持ちになりたい。\r\nそれはあなた次第じゃない？",
-   "back": "I wish want to be rich.\r\nIsn’t it up to you?",
+   "back": "I want to be rich.\nIsn’t that up to you?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -165,8 +165,8 @@
   },
   {
    "id": "017",
-   "front": "このエアコン壊れてそうだ。\r\n全然冷たくならい。",
-   "back": "This Ari conditioner seems to be out of order.\r\nIt does’t cool down at all.",
+   "front": "このエアコン壊れてそうだ。\n全然冷えない。",
+   "back": "This air conditioner seems to be broken.\nIt doesn’t cool the room at all.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -176,7 +176,7 @@
   {
    "id": "018",
    "front": "自転車がもう壊れた。\r\n2週間前に買ったばかりなのに。",
-   "back": "My bicycle is already not working.\r\nI just bought it 2weeks ago.",
+   "back": "My bike has already broken down.\nI just bought it two weeks ago.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -186,7 +186,7 @@
   {
    "id": "019",
    "front": "全ての機械は正常に動いています。",
-   "back": "All the machines are working order.",
+   "back": "All the machines are in working order.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -196,7 +196,7 @@
   {
    "id": "020",
    "front": "また、スイーツ食べたの？\r\n仕方なかったんだ。",
-   "back": "Did you eat sweets again?\r\nI know but I can’t help it.",
+   "back": "Did you eat sweets again?\nI know, but I couldn’t help it.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -216,7 +216,7 @@
   {
    "id": "022",
    "front": "コーヒーか紅茶どっちにすべきかな？\r\n私だったら、コーヒーにするかな。",
-   "back": "Should I get coffee or tea?  \r\nIf I were you ,I would get coffee.",
+   "back": "Should I get coffee or tea?\nIf I were you, I would get coffee.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -226,7 +226,7 @@
   {
    "id": "023",
    "front": "こんな風に海外で暮らせたらいいのに。\r\nここで仕事が見つかればいいのにね。",
-   "back": "I wish I could live abroad like this. \r\nI hope you can find a job here.",
+   "back": "I wish I could live abroad like this.\nI hope you can find a job here.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -246,7 +246,7 @@
   {
    "id": "025",
    "front": "こんなに美味しいご飯が食べられるとは思いませんでした。",
-   "back": "I didn’t expect I can eat such a delicious meal.",
+   "back": "I never expected to be able to eat such a delicious meal.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -256,7 +256,7 @@
   {
    "id": "026",
    "front": "もしかして日本人ですか？",
-   "back": "Are you Japanese by any chance.",
+   "back": "Are you Japanese, by any chance?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -266,7 +266,7 @@
   {
    "id": "027",
    "front": "授業中はふざけないでください。",
-   "back": "please don’t play around in class.",
+   "back": "Please don’t fool around in class.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -276,7 +276,7 @@
   {
    "id": "028",
    "front": "彼はいつも弟をからかっている。",
-   "back": "he is always making fun of his brother.",
+   "back": "He is always making fun of his little brother.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -296,7 +296,7 @@
   {
    "id": "030",
    "front": "新しい仕事に応募してみませんか。",
-   "back": "Why don’t you apply for a new job.",
+   "back": "Why don’t you apply for a new job?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -306,7 +306,7 @@
   {
    "id": "031",
    "front": "ランチに行きませんか？",
-   "back": "Why don’t we go to lunch?",
+   "back": "Why don’t we go for lunch?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -316,7 +316,7 @@
   {
    "id": "032",
    "front": "どうして子供の頃にもっと勉強しなさいって言わなかったの？",
-   "back": "Why didn’t you tell me to study harder when I was kid.",
+   "back": "Why didn’t you tell me to study harder when I was a kid?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -326,7 +326,7 @@
   {
    "id": "033",
    "front": "会議の前に、この文書を詳しく読んでおくとよいと思います。",
-   "back": "before meeting I think you might want to read this document in detail.",
+   "back": "Before the meeting, you might want to read this document carefully.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -336,8 +336,8 @@
   {
    "id": "034",
    "front": "彼と友達になりたいなら、彼と一緒に食事に行くのがいいでしょう。",
-   "back": "If you want to be friends with him,You might as well go to eat with him.",
-   "comment": "",
+   "back": "If you want to be friends with him, you might as well go out to eat with him.",
+   "comment": "※ might as well ＝「（他に良い手もないし）〜した方がいい」。軽い提案のニュアンス。",
    "frontLang": "ja-JP",
    "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/034_f.m4a",
@@ -346,7 +346,7 @@
   {
    "id": "035",
    "front": "この肉を買うべきかな?\r\nそれがいいかもね。",
-   "back": "Should we get this meat?\r\nmight as well.",
+   "back": "Should we get this meat?\nMight as well.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -355,8 +355,8 @@
   },
   {
    "id": "036",
-   "front": "私はスーパーマーケットへ行っている。",
-   "back": "I'm going(heading) to the supermarket.",
+   "front": "私はスーパーに向かっています。",
+   "back": "I’m heading to the supermarket.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -376,7 +376,7 @@
   {
    "id": "038",
    "front": "同じ映画を10回観ても飽きませんか。",
-   "back": "Don’t you get tired of waching the same movie ten times.",
+   "back": "Don’t you get tired of watching the same movie ten times?",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -415,9 +415,9 @@
   },
   {
    "id": "042",
-   "front": "お腹空いてる？\r\nお腹空いてないの？\r\n※\r\n空いてます。\r\n空いてません。",
-   "back": "Aren’t you hungry?\r\nAren't you hungry?\r\n※\r\nYes. I'm hungry.\r\nNo. I'm not hungry.",
-   "comment": "",
+   "front": "お腹空いてる？\nお腹空いてないの？\n（どちらでも）空いてる → Yes／空いてない → No",
+   "back": "Are you hungry?\nAren’t you hungry?\nYes, I’m hungry.\nNo, I’m not hungry.",
+   "comment": "※ 英語は質問の形に関係なく、空いていれば Yes、空いていなければ No。",
    "frontLang": "ja-JP",
    "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/042_f.m4a",
@@ -446,7 +446,7 @@
   {
    "id": "045",
    "front": "何だと思う？大谷が結婚するらしいよ。",
-   "back": "Guess what? They say ohtani is getting married.",
+   "back": "Guess what? I heard Ohtani is getting married.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -456,7 +456,7 @@
   {
    "id": "046",
    "front": "その犬を追い払って下さい。",
-   "back": "Please drive the dog away.",
+   "back": "Please chase the dog away.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -486,10 +486,10 @@
   {
    "id": "049",
    "front": "SNSはニュース拡散に役割を果たしている。",
-   "back": "Social media plays a role in spreading news.\r\n※ play a role in ～ = \r\n～において役割を果たす／～に一役買う",
-   "comment": "",
+   "back": "Social media plays a role in spreading news.",
+   "comment": "※ play a role in ～ ＝ ～において役割を果たす／～に一役買う",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/049_f.m4a",
    "backAudio": "decks/idiom/audio/049_b.m4a"
   },
@@ -526,10 +526,10 @@
   {
    "id": "053",
    "front": "若者はAIツールを使いがちだ。",
-   "back": "Young people are likely to use AI tools.\r\n※ be likely to ～ = 「～する可能性が高い」",
-   "comment": "",
+   "back": "Young people are likely to use AI tools.",
+   "comment": "※ be likely to ～ ＝ ～する可能性が高い",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/053_f.m4a",
    "backAudio": "decks/idiom/audio/053_b.m4a"
   },
@@ -586,10 +586,10 @@
   {
    "id": "059",
    "front": "会社は即座に問題対応した。",
-   "back": "The company addressed the issue immediately.\r\n\r\n※ combat(動詞) = \r\n〜と戦う、〜に立ち向かう。積極的に食い止める・撲滅しようとするニュアンス\r\n\r\n※address(動詞) = \r\n〜に対処する、〜を取り上げる。問題を扱う・解決しようとするニュアンス",
-   "comment": "",
+   "back": "The company addressed the issue immediately.",
+   "comment": "※ address ＝ 〜に対処する・〜を取り上げる（問題を扱って解決しようとする）\n※ combat ＝ 〜と戦う・撲滅しようとする（積極的に食い止める）",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/059_f.m4a",
    "backAudio": "decks/idiom/audio/059_b.m4a"
   },
@@ -696,7 +696,7 @@
   {
    "id": "070",
    "front": "都会の生活は田舎よりストレス多い。",
-   "back": "City life is stressful compared to rural life.",
+   "back": "City life is more stressful compared to life in the countryside.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -726,7 +726,7 @@
   {
    "id": "073",
    "front": "売上低下し、その結果、解雇が起きた。",
-   "back": "Sales dropped, As a result, workers were laid off.",
+   "back": "Sales dropped. As a result, workers were laid off.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -756,7 +756,7 @@
   {
    "id": "076",
    "front": "車は速いが環境に悪い。一方、電車は速いし環境に優しい。",
-   "back": "Cars are fast but bad for the environment. On the other hand, trains are fast and eco friendly.",
+   "back": "Cars are fast but bad for the environment. On the other hand, trains are fast and eco-friendly.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -795,7 +795,7 @@
   },
   {
    "id": "080",
-   "front": "汚染は気候変動の一因だ",
+   "front": "汚染は気候変動の一因だ。",
    "back": "Pollution contributes to climate change.",
    "comment": "",
    "frontLang": "ja-JP",
@@ -966,7 +966,7 @@
   {
    "id": "097",
    "front": "彼女は彼より成功する可能性が高い。",
-   "back": "She is more likely to succeed than him.",
+   "back": "She is more likely to succeed than he is.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -976,7 +976,7 @@
   {
    "id": "098",
    "front": "ジャケットは邪魔になるだけです。",
-   "back": "the jacket just gets in the way",
+   "back": "The jacket just gets in the way.",
    "comment": "",
    "frontLang": "ja-JP",
    "backLang": "en-US",
@@ -1016,10 +1016,10 @@
   {
    "id": "102",
    "front": "私はハイキングを楽しむし、それに加えて週末はサイクリングもする。",
-   "back": "I enjoy hiking, as well as cycling on weekends.\r\n※ andやと2つが対等やけど、as well asやと前側の方に重みが置かれる。",
-   "comment": "",
+   "back": "I enjoy hiking, as well as cycling on weekends.",
+   "comment": "※ and だと2つが対等。as well as だと前側（hiking）に重みが置かれる。",
    "frontLang": "ja-JP",
-   "backLang": "ja-JP",
+   "backLang": "en-US",
    "frontAudio": "decks/idiom/audio/102_f.m4a",
    "backAudio": "decks/idiom/audio/102_b.m4a"
   },
