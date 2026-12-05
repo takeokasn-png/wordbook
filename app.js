@@ -14,7 +14,7 @@ let playing = false;
 let gapTimer = null;
 let revealed = false;
 let tab = 'study';
-let grp = null;        // 開いているフォルダ（グループ）名
+let grp = '';          // 開いているフォルダのパス（例 'レアジョブ/言い直し'、''=ホーム）
 
 /* ---------- 設定（端末に保存） ---------- */
 const opt = Object.assign({
@@ -88,24 +88,32 @@ async function loadDecks() {
   renderDecks();
 }
 
-// フォルダ（グループ）の名前。編集は edits['g:<名前>'].title に保存
-function groupTitle(g) { return (edits['g:' + g] && edits['g:' + g].title) || g; }
+// フォルダ（グループ）の名前。g は 'レアジョブ/言い直し' のようなパス。編集は edits['g:<パス>'].title
+function groupTitle(g) { return (edits['g:' + g] && edits['g:' + g].title) || g.split('/').pop(); }
+const inGroup = (d, g) => (d.group || '') === g;
+const under = (d, g) => !g || (d.group || '') === g || (d.group || '').startsWith(g + '/');
 
 function renderDecks() {
   let rows = '';
-  if (grp) {
-    rows = decks.filter(d => d.group === grp).map(deckRow).join('');
-  } else {
+  {
+    // 今のフォルダ直下のサブフォルダ
     const groups = [];
-    decks.forEach(d => { if (d.group && !groups.includes(d.group)) groups.push(d.group); });
+    decks.forEach(d => {
+      const dg = d.group || '';
+      if (dg === grp || !under(d, grp)) return;
+      const rest = grp ? dg.slice(grp.length + 1) : dg;
+      const g = (grp ? grp + '/' : '') + rest.split('/')[0];
+      if (!groups.includes(g)) groups.push(g);
+    });
     rows = groups.map(g => {
-      const n = decks.filter(d => d.group === g).length;
+      const subs = new Set(decks.filter(d => under(d, g) && !inGroup(d, g)).map(d => d.group.slice(g.length + 1).split('/')[0]));
+      const n = subs.size + decks.filter(d => inGroup(d, g)).length;
       return `<div class="deck grp" data-g="${esc(g)}">
         <div class="ic">📁</div>
         <div class="dt"><div class="t">${esc(groupTitle(g))}</div><div class="s">${n}フォルダ</div></div>
         <button class="ren" data-g="${esc(g)}" aria-label="名前を変更">✏️</button>
       </div>`;
-    }).join('') + decks.filter(d => !d.group).map(deckRow).join('');
+    }).join('') + decks.filter(d => inGroup(d, grp)).map(deckRow).join('');
   }
   $('deckList').innerHTML = rows || '<div class="loading">教材がありません</div>';
   $('homeLabel').textContent = grp ? groupTitle(grp) : 'フォルダ';
@@ -143,7 +151,7 @@ function renameGroup(g) {
   $('sSave').onclick = () => {
     const v = $('fTitle').value.trim();
     const e = deckEdits(k);
-    if (v && v !== g) e.title = v; else delete e.title;
+    if (v && v !== g.split('/').pop()) e.title = v; else delete e.title;
     done();
   };
   if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(k).title; done(); };
@@ -189,7 +197,7 @@ async function openDeck(id) {
   showCard();
 }
 
-// 戻る：教材 → フォルダの中 → ホーム
+// 戻る：教材 → フォルダ → 上のフォルダ → … → ホーム
 function backHome() {
   if (deck) {
     stop();
@@ -197,7 +205,7 @@ function backHome() {
     $('deckView').style.display = 'none';
     $('home').style.display = 'block';
   } else {
-    grp = null;
+    grp = grp.includes('/') ? grp.slice(0, grp.lastIndexOf('/')) : '';  // 1つ上のフォルダへ
   }
   $('backBtn').style.display = grp ? 'block' : 'none';
   $('title').textContent = grp ? groupTitle(grp) : '単語帳';

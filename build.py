@@ -2,8 +2,8 @@
 """CSV(wordholic書き出し)を単語帳教材に変換する。
 使い方:
     python3 build.py atsueigo.csv atsueigo "Atsueigo フレーズ集"
-    python3 build.py rarejob/2026-12-03.csv rarejob-20261203 "2026/12/3 言い直し表現" レアジョブ
-    （4つ目を付けると、その名前のフォルダの中に入る）
+    python3 build.py rarejob/2026-12-03.csv rarejob-20261203 "2026/12/3" レアジョブ/言い直し
+    （4つ目を付けるとそのフォルダの中に入る。/ で区切ると フォルダ>フォルダ）
 """
 import csv, json, os, re, sys, subprocess, hashlib
 
