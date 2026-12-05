@@ -215,8 +215,22 @@ function highlightList(i, scroll) {
   document.querySelectorAll('.item').forEach(el =>
     el.classList.toggle('cur', +el.dataset.i === i));
   const el = document.querySelector('.item.cur');
-  if (el && (scroll || tab === 'list')) el.scrollIntoView({ block: scroll ? 'center' : 'nearest' });
+  if (el && (scroll || tab === 'list')) scrollInMain(el, scroll);
 }
+
+// 一覧の中(main)だけをスクロールする。scrollIntoViewはiPhoneで画面全体まで動かし、
+// ヘッダー（戻るボタン）がステータスバーの下に隠れて押せなくなるため使わない。
+function scrollInMain(el, center) {
+  const main = document.querySelector('main');
+  const mr = main.getBoundingClientRect(), er = el.getBoundingClientRect();
+  const top = er.top - mr.top + main.scrollTop;
+  const tabsH = (document.querySelector('.tabs') || {}).offsetHeight || 0;
+  if (center) main.scrollTop = top - (main.clientHeight - er.height) / 2;
+  else if (er.top < mr.top + tabsH) main.scrollTop = top - tabsH - 8;
+  else if (er.bottom > mr.bottom) main.scrollTop = top - main.clientHeight + er.height + 8;
+}
+// 万一画面全体がずれたら元に戻す
+window.addEventListener('scroll', () => { if (window.scrollY || window.scrollX) window.scrollTo(0, 0); });
 
 function jumpToCard(i) {
   ci = Math.max(0, Math.min(deck.cards.length - 1, i));
