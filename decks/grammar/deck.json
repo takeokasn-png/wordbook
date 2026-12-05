@@ -1,0 +1,997 @@
+{
+ "id": "grammar",
+ "title": "文法",
+ "count": 99,
+ "cards": [
+  {
+   "id": "001",
+   "front": "現在形",
+   "back": "present tense",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/001_f.m4a",
+   "backAudio": "decks/grammar/audio/001_b.m4a"
+  },
+  {
+   "id": "002",
+   "front": "私はココアが好きです。\r\nココアはポリフェノールをたくさん含んでおり体に良いです。",
+   "back": "I like cocoa.\r\nCocoa contains a lot of polyphenols and is good for health.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/002_f.m4a",
+   "backAudio": "decks/grammar/audio/002_b.m4a"
+  },
+  {
+   "id": "003",
+   "front": "私は毎朝6時に起きて英語の勉強をしています。",
+   "back": "I wake up 6am every morning and study English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/003_f.m4a",
+   "backAudio": "decks/grammar/audio/003_b.m4a"
+  },
+  {
+   "id": "004",
+   "front": "私はいつも朝食前にココアを飲んでいます。",
+   "back": "I always drink cocoa before break fast.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/004_f.m4a",
+   "backAudio": "decks/grammar/audio/004_b.m4a"
+  },
+  {
+   "id": "005",
+   "front": "私は仕事のために9時に家を出ます。",
+   "back": "I leave home at 9am for work.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/005_f.m4a",
+   "backAudio": "decks/grammar/audio/005_b.m4a"
+  },
+  {
+   "id": "006",
+   "front": "彼は打合せのために1時にマンションに来ます。",
+   "back": "He comes to the apartment at 1pm for a meeting.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/006_f.m4a",
+   "backAudio": "decks/grammar/audio/006_b.m4a"
+  },
+  {
+   "id": "007",
+   "front": "私は海外で働きたいので、英語を勉強しています。",
+   "back": "I’m studying English because I want to work abroad.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/007_f.m4a",
+   "backAudio": "decks/grammar/audio/007_b.m4a"
+  },
+  {
+   "id": "008",
+   "front": "過去形",
+   "back": "Past tence",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/008_f.m4a",
+   "backAudio": "decks/grammar/audio/008_b.m4a"
+  },
+  {
+   "id": "009",
+   "front": "私の支店は2年前まで会議室があった。",
+   "back": "My branch had conference room until 2years ago.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/009_f.m4a",
+   "backAudio": "decks/grammar/audio/009_b.m4a"
+  },
+  {
+   "id": "010",
+   "front": "私たちは先月海外へ行った。",
+   "back": "I went to abroad last month.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/010_f.m4a",
+   "backAudio": "decks/grammar/audio/010_b.m4a"
+  },
+  {
+   "id": "011",
+   "front": "私たちは昨日飛行機が見える公園で遊んでいました。",
+   "back": "We were playing the park where we could see planes yesterday.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/011_f.m4a",
+   "backAudio": "decks/grammar/audio/011_b.m4a"
+  },
+  {
+   "id": "012",
+   "front": "未来形",
+   "back": "future tense",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/012_f.m4a",
+   "backAudio": "decks/grammar/audio/012_b.m4a"
+  },
+  {
+   "id": "013",
+   "front": "電話なってるよ。\r\n誰か出れる？\r\n私が出ましょう。",
+   "back": "The telephone is ringing. \r\nWho can answer?\r\nI’ll answer it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/013_f.m4a",
+   "backAudio": "decks/grammar/audio/013_b.m4a"
+  },
+  {
+   "id": "014",
+   "front": "家で料理するための材料がないので、今日はお寿司を食べに行く予定です。",
+   "back": "I’m going to eat sushi. \r\nBecause I don’t have any ingredient at home to cook.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/014_f.m4a",
+   "backAudio": "decks/grammar/audio/014_b.m4a"
+  },
+  {
+   "id": "015",
+   "front": "5年後私はハワイで働いているでしょう。",
+   "back": "5 years from now I will be working in Hawai.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/015_f.m4a",
+   "backAudio": "decks/grammar/audio/015_b.m4a"
+  },
+  {
+   "id": "016",
+   "front": "現在完了形",
+   "back": "present perfect tense",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/016_f.m4a",
+   "backAudio": "decks/grammar/audio/016_b.m4a"
+  },
+  {
+   "id": "017",
+   "front": "私は今までに6ヶ国行ったことがあります。",
+   "back": "I have been to 6 countries so far.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/017_f.m4a",
+   "backAudio": "decks/grammar/audio/017_b.m4a"
+  },
+  {
+   "id": "018",
+   "front": "私は2年間お酒をやめています。",
+   "back": "I have stoped drinking alcohol for two years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/018_f.m4a",
+   "backAudio": "decks/grammar/audio/018_b.m4a"
+  },
+  {
+   "id": "019",
+   "front": "彼女は去年から妊娠(育児)休暇しています。",
+   "back": "She has been pregnant(maternity) leaves since last year.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/019_f.m4a",
+   "backAudio": "decks/grammar/audio/019_b.m4a"
+  },
+  {
+   "id": "020",
+   "front": "私はちょうど今夕食を食べ終わりました。\r\nそれは美味しかったです。",
+   "back": "I have just finished eating dinner.\r\nIt was delicious.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/020_f.m4a",
+   "backAudio": "decks/grammar/audio/020_b.m4a"
+  },
+  {
+   "id": "021",
+   "front": "私がちょうど今食べ終わった夕食は美味しかったです。",
+   "back": "The dinner that I just finished eating was delicious.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/021_f.m4a",
+   "backAudio": "decks/grammar/audio/021_b.m4a"
+  },
+  {
+   "id": "022",
+   "front": "今までアメリカに行ったことありますか？",
+   "back": "Have you ever been to America?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/022_f.m4a",
+   "backAudio": "decks/grammar/audio/022_b.m4a"
+  },
+  {
+   "id": "023",
+   "front": "私達は2022年7月からこの家に住んでいます。",
+   "back": "We have been living in this house since July 2022.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/023_f.m4a",
+   "backAudio": "decks/grammar/audio/023_b.m4a"
+  },
+  {
+   "id": "024",
+   "front": "私と妻は知り合って11年になります。",
+   "back": "I and my wife have known each other for 11years.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/024_f.m4a",
+   "backAudio": "decks/grammar/audio/024_b.m4a"
+  },
+  {
+   "id": "025",
+   "front": "いつからここで勉強し続けてるんですか？",
+   "back": "How long have you been studying here?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/025_f.m4a",
+   "backAudio": "decks/grammar/audio/025_b.m4a"
+  },
+  {
+   "id": "026",
+   "front": "私はこのカフェで9〜11時の2時間勉強し続けています。",
+   "back": "I have been studying at this cafe for 2 hours from 9am to 11am.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/026_f.m4a",
+   "backAudio": "decks/grammar/audio/026_b.m4a"
+  },
+  {
+   "id": "027",
+   "front": "私は最近他支店の従業員に会っていません。",
+   "back": "I haven’t seen any other branch employees lately.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/027_f.m4a",
+   "backAudio": "decks/grammar/audio/027_b.m4a"
+  },
+  {
+   "id": "028",
+   "front": "過去完了形",
+   "back": "past perfect tense",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/028_f.m4a",
+   "backAudio": "decks/grammar/audio/028_b.m4a"
+  },
+  {
+   "id": "029",
+   "front": "私たちが球場に着いた時もうすでに試合は始まっていました。",
+   "back": "The game had already started when we arrived at the stadium.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/029_f.m4a",
+   "backAudio": "decks/grammar/audio/029_b.m4a"
+  },
+  {
+   "id": "030",
+   "front": "私が工事現場に着いた時もうすでに工事は終わっていました。",
+   "back": "The construction had already finished when I arrived construction site.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/030_f.m4a",
+   "backAudio": "decks/grammar/audio/030_b.m4a"
+  },
+  {
+   "id": "031",
+   "front": "私は24歳まで海外に行ったことがありませんでした。",
+   "back": "I had never been abroad until I was 24.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/031_f.m4a",
+   "backAudio": "decks/grammar/audio/031_b.m4a"
+  },
+  {
+   "id": "032",
+   "front": "私は2009年のSUMMER SONICに行くまで海外アーティストを見たことがありませんでした。",
+   "back": "I had never seen foreign artist until I went to SUMMER SONIC in 2009.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/032_f.m4a",
+   "backAudio": "decks/grammar/audio/032_b.m4a"
+  },
+  {
+   "id": "033",
+   "front": "私は伊勢神宮に到着するまでの2時間ずっと眠り続けていました。",
+   "back": "I had been sleeping for 2 hours when I arrived at Ise Jingu.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/033_f.m4a",
+   "backAudio": "decks/grammar/audio/033_b.m4a"
+  },
+  {
+   "id": "034",
+   "front": "助動詞",
+   "back": "auxiliary verb",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/034_f.m4a",
+   "backAudio": "decks/grammar/audio/034_b.m4a"
+  },
+  {
+   "id": "035",
+   "front": "私は少し英語を話すことができます。\r\nしかし、流暢に話すことはできません。",
+   "back": "I can speak a little English.\r\nBut I can’t speak English fluently.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/035_f.m4a",
+   "backAudio": "decks/grammar/audio/035_b.m4a"
+  },
+  {
+   "id": "036",
+   "front": "良ければ試着できますよ？",
+   "back": "You can try it on if you want.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/036_f.m4a",
+   "backAudio": "decks/grammar/audio/036_b.m4a"
+  },
+  {
+   "id": "037",
+   "front": "その本取ってくれない？",
+   "back": "Can you get me that book?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/037_f.m4a",
+   "backAudio": "decks/grammar/audio/037_b.m4a"
+  },
+  {
+   "id": "038",
+   "front": "その本を貸してくれませんか？",
+   "back": "Could you lend me the book?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/038_f.m4a",
+   "backAudio": "decks/grammar/audio/038_b.m4a"
+  },
+  {
+   "id": "039",
+   "front": "このまま英語の勉強を続けていれば、話せるようになるでしょう。",
+   "back": "If I keep studying English , I’m sure I’ll be able to speak it.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/039_f.m4a",
+   "backAudio": "decks/grammar/audio/039_b.m4a"
+  },
+  {
+   "id": "040",
+   "front": "本が読みづらいので、電気をつけてくれませんか？",
+   "back": "The book is hard to read , so can I turn on the light?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/040_f.m4a",
+   "backAudio": "decks/grammar/audio/040_b.m4a"
+  },
+  {
+   "id": "041",
+   "front": "手助けしましょうか？\r\n何か御用ですか？",
+   "back": "(How) May I help you?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/041_f.m4a",
+   "backAudio": "decks/grammar/audio/041_b.m4a"
+  },
+  {
+   "id": "042",
+   "front": "あなたは1時からのミーティングに参加しなければいけません。(現在)",
+   "back": "You must attend the meeting from 1 pm.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/042_f.m4a",
+   "backAudio": "decks/grammar/audio/042_b.m4a"
+  },
+  {
+   "id": "043",
+   "front": "明日あなたはミーティングに参加しなければいけません。(未来)",
+   "back": "You will have to attend the meeting tomorrow.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/043_f.m4a",
+   "backAudio": "decks/grammar/audio/043_b.m4a"
+  },
+  {
+   "id": "044",
+   "front": "昨日あなたは会議に参加しなければいけませんでした。",
+   "back": "You had to attend the meeting yesterday.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/044_f.m4a",
+   "backAudio": "decks/grammar/audio/044_b.m4a"
+  },
+  {
+   "id": "045",
+   "front": "健康でいたければ、毎日運動するべきです。",
+   "back": "If you want to healthy , you should (ought to) exercise every day.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/045_f.m4a",
+   "backAudio": "decks/grammar/audio/045_b.m4a"
+  },
+  {
+   "id": "046",
+   "front": "食事中はテレビを観るのを辞めた方がいい。",
+   "back": "It’s better to stop watching TV while eating.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/046_f.m4a",
+   "backAudio": "decks/grammar/audio/046_b.m4a"
+  },
+  {
+   "id": "047",
+   "front": "彼は妻と一緒にパーティーに来るかもしれない。",
+   "back": "He might come to the party with his wife.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/047_f.m4a",
+   "backAudio": "decks/grammar/audio/047_b.m4a"
+  },
+  {
+   "id": "048",
+   "front": "彼らが来たら楽しいだろう。",
+   "back": "It would be fun when they come.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/048_f.m4a",
+   "backAudio": "decks/grammar/audio/048_b.m4a"
+  },
+  {
+   "id": "049",
+   "front": "彼らが来たら楽しくなるに違いない。",
+   "back": "It must de fun when they come.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/049_f.m4a",
+   "backAudio": "decks/grammar/audio/049_b.m4a"
+  },
+  {
+   "id": "050",
+   "front": "このお店は評価が高いので美味しいはずだ。",
+   "back": "This restaurant has high review so it should be delicious.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/050_f.m4a",
+   "backAudio": "decks/grammar/audio/050_b.m4a"
+  },
+  {
+   "id": "051",
+   "front": "少し静かにしてくれませんか？",
+   "back": "Would you be quiet for a minute?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/051_f.m4a",
+   "backAudio": "decks/grammar/audio/051_b.m4a"
+  },
+  {
+   "id": "052",
+   "front": "その書類を取ってくれませんか？",
+   "back": "Could you get me that document?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/052_f.m4a",
+   "backAudio": "decks/grammar/audio/052_b.m4a"
+  },
+  {
+   "id": "053",
+   "front": "それを試したいですか？",
+   "back": "Would you like to try it?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/053_f.m4a",
+   "backAudio": "decks/grammar/audio/053_b.m4a"
+  },
+  {
+   "id": "054",
+   "front": "写真撮りましょうか？",
+   "back": "Shall we take a photo?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/054_f.m4a",
+   "backAudio": "decks/grammar/audio/054_b.m4a"
+  },
+  {
+   "id": "055",
+   "front": "仕事の後によくジムに行っていましたが、今は行っていません。",
+   "back": "I use to go to gym after work , but now I don’t.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/055_f.m4a",
+   "backAudio": "decks/grammar/audio/055_b.m4a"
+  },
+  {
+   "id": "056",
+   "front": "以前はコーヒーを飲みませんでしたが、今は良く飲みます。",
+   "back": "I didn’t use to drink coffee, but I drink a lot.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/056_f.m4a",
+   "backAudio": "decks/grammar/audio/056_b.m4a"
+  },
+  {
+   "id": "057",
+   "front": "この噂を聞いたことがあるかもしれません。",
+   "back": "You may have heard this rumor.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/057_f.m4a",
+   "backAudio": "decks/grammar/audio/057_b.m4a"
+  },
+  {
+   "id": "058",
+   "front": "映画館に傘を置いてきたかもしれない。",
+   "back": "I could have left my umbrella at cinema.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/058_f.m4a",
+   "backAudio": "decks/grammar/audio/058_b.m4a"
+  },
+  {
+   "id": "059",
+   "front": "彼は私に嘘を言ったに違いない。しかし、なぜ彼が私に嘘をついたのかわかりません。",
+   "back": "He must have told me a lie. But I don’t know why did he lie to me.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/059_f.m4a",
+   "backAudio": "decks/grammar/audio/059_b.m4a"
+  },
+  {
+   "id": "060",
+   "front": "私の同僚は今日仕事を休むと言ったはずです。",
+   "back": "My colleague should said that he would be absent  from work today.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/060_f.m4a",
+   "backAudio": "decks/grammar/audio/060_b.m4a"
+  },
+  {
+   "id": "061",
+   "front": "病気なら、薬を飲んで寝るべきだったね。",
+   "back": "If you were sick , you should have taken medicine and went to bed.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/061_f.m4a",
+   "backAudio": "decks/grammar/audio/061_b.m4a"
+  },
+  {
+   "id": "062",
+   "front": "比較",
+   "back": "comparison",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/062_f.m4a",
+   "backAudio": "decks/grammar/audio/062_b.m4a"
+  },
+  {
+   "id": "063",
+   "front": "富士山は高い山です。",
+   "back": "Mt.Fuji is a hight mountain.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/063_f.m4a",
+   "backAudio": "decks/grammar/audio/063_b.m4a"
+  },
+  {
+   "id": "064",
+   "front": "富士山は生駒山より高いです。",
+   "back": "Mt.Fuji is a higher than Mt.Ikoma.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/064_f.m4a",
+   "backAudio": "decks/grammar/audio/064_b.m4a"
+  },
+  {
+   "id": "065",
+   "front": "富士山は日本で一番高い山です。",
+   "back": "Mt.Fuji is the highest mountain in Japan.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/065_f.m4a",
+   "backAudio": "decks/grammar/audio/065_b.m4a"
+  },
+  {
+   "id": "066",
+   "front": "この車は(金額が)高いです。",
+   "back": "This car is expensive.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/066_f.m4a",
+   "backAudio": "decks/grammar/audio/066_b.m4a"
+  },
+  {
+   "id": "067",
+   "front": "この車はあの車よりも高価です。",
+   "back": "This car more expensive than that one.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/067_f.m4a",
+   "backAudio": "decks/grammar/audio/067_b.m4a"
+  },
+  {
+   "id": "068",
+   "front": "この車は、このショールームで最も高価です。",
+   "back": "This car the most expensive in this showroom.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/068_f.m4a",
+   "backAudio": "decks/grammar/audio/068_b.m4a"
+  },
+  {
+   "id": "069",
+   "front": "これはとても良い時計です。",
+   "back": "This is a very good watch.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/069_f.m4a",
+   "backAudio": "decks/grammar/audio/069_b.m4a"
+  },
+  {
+   "id": "070",
+   "front": "この時計はあの銀の時計よりも優れています。",
+   "back": "This watch is better than that silver one.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/070_f.m4a",
+   "backAudio": "decks/grammar/audio/070_b.m4a"
+  },
+  {
+   "id": "071",
+   "front": "これはこの店で最高の時計です。",
+   "back": "This is the best watch in this store.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/071_f.m4a",
+   "backAudio": "decks/grammar/audio/071_b.m4a"
+  },
+  {
+   "id": "072",
+   "front": "私の兄は私の父と同じくらい背が高いです。",
+   "back": "My brother is sa tall as my father.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/072_f.m4a",
+   "backAudio": "decks/grammar/audio/072_b.m4a"
+  },
+  {
+   "id": "073",
+   "front": "私の同僚は私ほど効率的に仕事ができません。",
+   "back": "my colleague is not as efficient at work as I am.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/073_f.m4a",
+   "backAudio": "decks/grammar/audio/073_b.m4a"
+  },
+  {
+   "id": "074",
+   "front": "私はあなたの犬と同じ年齢の犬を飼っています。",
+   "back": "I have a dog that is as old as your dog.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/074_f.m4a",
+   "backAudio": "decks/grammar/audio/074_b.m4a"
+  },
+  {
+   "id": "075",
+   "front": "あの部屋はこの部屋の半分の広さです。",
+   "back": "That room is half as large as this one.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/075_f.m4a",
+   "backAudio": "decks/grammar/audio/075_b.m4a"
+  },
+  {
+   "id": "076",
+   "front": "あの部屋はこの部屋の２倍の大きさです。",
+   "back": "That room is twice as large as this one.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/076_f.m4a",
+   "backAudio": "decks/grammar/audio/076_b.m4a"
+  },
+  {
+   "id": "077",
+   "front": "会議があるので、できるだけ早くこの書類を完成させてください。",
+   "back": "I have a meeting , so please complete this document as soon as possible.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/077_f.m4a",
+   "backAudio": "decks/grammar/audio/077_b.m4a"
+  },
+  {
+   "id": "078",
+   "front": "その問題は昨年起こった問題よりも難しい。",
+   "back": "The problem is more difficult than the one that happened last year.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/078_f.m4a",
+   "backAudio": "decks/grammar/audio/078_b.m4a"
+  },
+  {
+   "id": "079",
+   "front": "A社はB社よりも給料が高いと聞きました。",
+   "back": "I have heard that company A has higher salaries than company B.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/079_f.m4a",
+   "backAudio": "decks/grammar/audio/079_b.m4a"
+  },
+  {
+   "id": "080",
+   "front": "彼は私の父よりも若いはずがない。",
+   "back": "He shouldn’t be younger than my father.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/080_f.m4a",
+   "backAudio": "decks/grammar/audio/080_b.m4a"
+  },
+  {
+   "id": "081",
+   "front": "リョウは私より3つ年下です。",
+   "back": "Ryo is three years younger than me.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/081_f.m4a",
+   "backAudio": "decks/grammar/audio/081_b.m4a"
+  },
+  {
+   "id": "082",
+   "front": "私の車は先月発売された車よりも安いです。",
+   "back": "My car is less expensive than that was released last month.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/082_f.m4a",
+   "backAudio": "decks/grammar/audio/082_b.m4a"
+  },
+  {
+   "id": "083",
+   "front": "人々は私が実際よりもずっと若く見えると言います。",
+   "back": "People say I look much younger than I really is.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/083_f.m4a",
+   "backAudio": "decks/grammar/audio/083_b.m4a"
+  },
+  {
+   "id": "084",
+   "front": "もっと短いナイフを使ってみませんか？",
+   "back": "Why don’t you use a shorter knife?",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/084_f.m4a",
+   "backAudio": "decks/grammar/audio/084_b.m4a"
+  },
+  {
+   "id": "085",
+   "front": "彼は町で一番裕福です。彼がどれだけ持っているのか想像もつきません。",
+   "back": "He is the richest in the town. I can’t imagine how much he has.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/085_f.m4a",
+   "backAudio": "decks/grammar/audio/085_b.m4a"
+  },
+  {
+   "id": "086",
+   "front": "彼は3人の中で一番背が高いですが、学校では一番背が低いです。",
+   "back": "Although he is the tallest of the three he is the shortest in school.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/086_f.m4a",
+   "backAudio": "decks/grammar/audio/086_b.m4a"
+  },
+  {
+   "id": "087",
+   "front": "この本は私が今まで読んだ本の中で一番面白い。",
+   "back": "This book is the most interesting one I have ever read.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/087_f.m4a",
+   "backAudio": "decks/grammar/audio/087_b.m4a"
+  },
+  {
+   "id": "088",
+   "front": "この部屋はホテルの中で良い部屋のひとつです。",
+   "back": "This is one of the better rooms in the hotel.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/088_f.m4a",
+   "backAudio": "decks/grammar/audio/088_b.m4a"
+  },
+  {
+   "id": "089",
+   "front": "寿司は日本料理の中で好きなもののひとつです。",
+   "back": "Sushi is one of my favorite Japanese food.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/089_f.m4a",
+   "backAudio": "decks/grammar/audio/089_b.m4a"
+  },
+  {
+   "id": "090",
+   "front": "会社Aは日本で2番目に有名だ。",
+   "back": "Company A is the second most famous in Japan.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/090_f.m4a",
+   "backAudio": "decks/grammar/audio/090_b.m4a"
+  },
+  {
+   "id": "091",
+   "front": "このハンバーガーは他の店のものより大きい。",
+   "back": "This burger is bigger than the others.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/091_f.m4a",
+   "backAudio": "decks/grammar/audio/091_b.m4a"
+  },
+  {
+   "id": "092",
+   "front": "彼は謝りもせずに去っていった。",
+   "back": "He left without even apologizing.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/092_f.m4a",
+   "backAudio": "decks/grammar/audio/092_b.m4a"
+  },
+  {
+   "id": "093",
+   "front": "彼は相変わらず明るい。",
+   "back": "He’s as cheerful as ever.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/093_f.m4a",
+   "backAudio": "decks/grammar/audio/093_b.m4a"
+  },
+  {
+   "id": "094",
+   "front": "彼は相変わらずうっとうしかった。",
+   "back": "He was as annoying as ever.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/094_f.m4a",
+   "backAudio": "decks/grammar/audio/094_b.m4a"
+  },
+  {
+   "id": "095",
+   "front": "故郷は相変わらずな感じだった。",
+   "back": "My hometown was the same as ever.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/095_f.m4a",
+   "backAudio": "decks/grammar/audio/095_b.m4a"
+  },
+  {
+   "id": "096",
+   "front": "私たちは2匹の子犬から小さい方を選んだ。",
+   "back": "We chose the smaller of the two puppies.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/096_f.m4a",
+   "backAudio": "decks/grammar/audio/096_b.m4a"
+  },
+  {
+   "id": "097",
+   "front": "私たちは3匹の子犬の中から最も小さい方を選んだ。",
+   "back": "We chose the smallest of the three puppies.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/097_f.m4a",
+   "backAudio": "decks/grammar/audio/097_b.m4a"
+  },
+  {
+   "id": "098",
+   "front": "私の息子はどんどん背が高くなってきています。",
+   "back": "My son is getting taller and taller.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/098_f.m4a",
+   "backAudio": "decks/grammar/audio/098_b.m4a"
+  },
+  {
+   "id": "099",
+   "front": "英語を理解することがますます重要になってきています。",
+   "back": "It’s becomeing more and more impotant to understand English.",
+   "comment": "",
+   "frontLang": "ja-JP",
+   "backLang": "en-US",
+   "frontAudio": "decks/grammar/audio/099_f.m4a",
+   "backAudio": "decks/grammar/audio/099_b.m4a"
+  }
+ ]
+}
