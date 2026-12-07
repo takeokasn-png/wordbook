@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png?v=2">
-<title>単語帳</title>
+<title>英語学習</title>
 <style>
 :root{
   --bg:#0f172a; --panel:#1e293b; --panel2:#273449; --line:#334155;
@@ -86,6 +86,10 @@ details summary::-webkit-details-marker{display:none}
 
 /* deck rename */
 .deck .dt{flex:1;min-width:0}
+.deck.sec{padding:20px 16px}
+.deck.sec .ic{width:52px;height:52px;font-size:26px}
+.deck.sec .t{font-size:18px}
+.deck .chev{color:var(--sub);font-size:26px;padding:0 4px}
 .ren,.edb{background:none;border:none;font-size:17px;cursor:pointer;padding:8px;flex-shrink:0;opacity:.85}
 .export{margin:8px 12px 24px;padding:14px;border-radius:12px;border:1px dashed var(--line);color:var(--sub);font-size:13px;line-height:1.6}
 .export button{margin-top:8px;background:var(--panel2);color:var(--accent);border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:14px;cursor:pointer}
@@ -130,7 +134,7 @@ details summary::-webkit-details-marker{display:none}
 <body>
 <header>
   <button class="back-btn" id="backBtn" style="display:none">‹ 戻る</button>
-  <h1 id="title">単語帳</h1>
+  <h1 id="title">英語学習</h1>
 </header>
 <main>
   <div id="home">
@@ -212,6 +216,6 @@ details summary::-webkit-details-marker{display:none}
 <div id="sheet"><div id="sheetBody"></div></div>
 <audio id="au" playsinline></audio>
 <audio id="au2" playsinline></audio>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

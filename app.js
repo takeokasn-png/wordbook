@@ -89,11 +89,35 @@ async function loadDecks() {
 }
 
 // フォルダ（グループ）の名前。g は 'レアジョブ/言い直し' のようなパス。編集は edits['g:<パス>'].title
-function groupTitle(g) { return (edits['g:' + g] && edits['g:' + g].title) || g.split('/').pop(); }
+function groupTitle(g) { if (isSection(g)) return sectionOf(g).title; return (edits['g:' + g] && edits['g:' + g].title) || g.split('/').pop(); }
 const inGroup = (d, g) => (d.group || '') === g;
 const under = (d, g) => !g || (d.group || '') === g || (d.group || '').startsWith(g + '/');
 
+// ホームの3つの入口（path = その中身のフォルダ）
+const SECTIONS = [
+  { path: '単語帳', icon: '📚', title: '単語帳', sub: 'フレーズ・文法・イディオム' },
+  { path: 'レアジョブ/言い直し', icon: '🗣️', title: 'レアジョブ 言い直し', sub: 'レッスンで言えなかった表現' },
+  { path: 'TOEIC', icon: '📝', title: 'TOEIC 練習問題', sub: '' },
+];
+const isSection = g => SECTIONS.some(x => x.path === g);
+function sectionOf(g) { return SECTIONS.find(x => x.path === g); }
+
+function renderHome() {
+  $('deckList').innerHTML = SECTIONS.map(x => {
+    const n = decks.filter(d => under(d, x.path)).length;
+    return `<div class="deck sec" data-g="${esc(x.path)}">
+      <div class="ic">${x.icon}</div>
+      <div class="dt"><div class="t">${x.title}</div><div class="s">${n ? (x.sub || '') + (x.sub ? ' ・ ' : '') + n + '件' : '準備中'}</div></div>
+      <div class="chev">›</div>
+    </div>`;
+  }).join('');
+  $('homeLabel').textContent = 'メニュー';
+  document.querySelectorAll('.deck').forEach(el => el.addEventListener('click', () => openGroup(el.dataset.g)));
+  renderExportBtn();
+}
+
 function renderDecks() {
+  if (!grp) return renderHome();
   let rows = '';
   {
     // 今のフォルダ直下のサブフォルダ
@@ -115,7 +139,7 @@ function renderDecks() {
       </div>`;
     }).join('') + decks.filter(d => inGroup(d, grp)).map(deckRow).join('');
   }
-  $('deckList').innerHTML = rows || '<div class="loading">教材がありません</div>';
+  $('deckList').innerHTML = rows || `<div class="loading">${grp === 'TOEIC' ? 'TOEIC練習問題は準備中です' : '教材がありません'}</div>`;
   $('homeLabel').textContent = grp ? groupTitle(grp) : 'フォルダ';
   document.querySelectorAll('.deck').forEach(el =>
     el.addEventListener('click', () => el.dataset.g ? openGroup(el.dataset.g) : openDeck(el.dataset.id)));
@@ -205,10 +229,10 @@ function backHome() {
     $('deckView').style.display = 'none';
     $('home').style.display = 'block';
   } else {
-    grp = grp.includes('/') ? grp.slice(0, grp.lastIndexOf('/')) : '';  // 1つ上のフォルダへ
+    grp = isSection(grp) || !grp.includes('/') ? '' : grp.slice(0, grp.lastIndexOf('/'));  // 1つ上のフォルダへ（入口の次はホーム）
   }
   $('backBtn').style.display = grp ? 'block' : 'none';
-  $('title').textContent = grp ? groupTitle(grp) : '単語帳';
+  $('title').textContent = grp ? groupTitle(grp) : '英語学習';
   renderDecks();
 }
 

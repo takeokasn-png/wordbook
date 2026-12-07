@@ -2,17 +2,20 @@
  {
   "id": "atsueigo",
   "title": "Atsueigo フレーズ集",
-  "count": 209
+  "count": 209,
+  "group": "単語帳"
  },
  {
   "id": "grammar",
   "title": "文法",
-  "count": 169
+  "count": 169,
+  "group": "単語帳"
  },
  {
   "id": "idiom",
   "title": "イディオム、型",
-  "count": 103
+  "count": 103,
+  "group": "単語帳"
  },
  {
   "id": "rarejob-20261203",
