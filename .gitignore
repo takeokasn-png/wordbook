@@ -1,3 +1,6 @@
 .DS_Store
 *.aiff
 decks/*/audio/*.aiff
+# 市販問題集のデータは公開しない
+toeic*.json
+_test_pack.json

@@ -121,6 +121,11 @@ function sectionOf(g) { return SECTIONS.find(x => x.path === g); }
 function renderHome() {
   $('deckList').innerHTML = SECTIONS.map(x => {
     const n = decks.filter(d => under(d, x.path)).length;
+    if (x.path === 'TOEIC') {
+      const s = typeof TOEIC !== 'undefined' ? TOEIC.summary() : '';
+      return `<div class="deck sec" data-g="TOEIC"><div class="ic">${x.icon}</div>
+        <div class="dt"><div class="t">${x.title}</div><div class="s">${s || '問題ファイルを読み込んで使います'}</div></div><div class="chev">›</div></div>`;
+    }
     return `<div class="deck sec" data-g="${esc(x.path)}">
       <div class="ic">${x.icon}</div>
       <div class="dt"><div class="t">${x.title}</div><div class="s">${n ? (x.sub || '') + (x.sub ? ' ・ ' : '') + n + '件' : '準備中'}</div></div>
@@ -192,6 +197,7 @@ function deckRow(d) {
     </div>`;
 }
 function openGroup(g) {
+  if (g === 'TOEIC') { TOEIC.open(); return; }
   grp = g;
   $('backBtn').style.display = 'block';
   $('title').textContent = groupTitle(g);
@@ -263,6 +269,13 @@ function showDeck(d) {
 
 // 戻る：教材 → フォルダ → 上のフォルダ → … → ホーム
 function backHome() {
+  if (TOEIC.isOpen()) {
+    if (TOEIC.back()) return;
+    grp = '';
+    $('title').textContent = '英語学習';
+    renderDecks();
+    return;
+  }
   if (deck) {
     stop();
     deck = null;

@@ -71,6 +71,41 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 #mNo.on{background:#b45309;border-color:#b45309}
 #mYes.on{background:#15803d;border-color:#15803d}
 .item .tag.ok{background:#15803d;color:#fff}
+/* TOEIC */
+#toeicView{padding:4px 0 40px}
+.tq-empty{margin:16px;padding:16px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.tq-note{font-size:13px;color:var(--sub);line-height:1.6}
+.tq-pack{margin:12px;padding:14px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.tq-ph .t{font-weight:700;font-size:16px}.tq-ph .s{font-size:13px;color:var(--sub);margin-top:3px}
+.tq-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.tq-mode{background:var(--panel2);color:inherit;border:1px solid var(--line);border-radius:10px;padding:12px 8px;font-size:14px;font-weight:700;cursor:pointer;text-align:left}
+.tq-mode span{display:block;font-weight:400;font-size:12px;color:var(--sub);margin-top:2px}
+.tq-mode:disabled{opacity:.4}
+.tq-sub{display:flex;justify-content:space-between;margin-top:10px}
+.tq-import{display:block;margin:16px 12px;padding:14px;text-align:center;border-radius:12px;border:1px dashed var(--accent);color:var(--accent);font-weight:700;cursor:pointer}
+.tq-top{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);padding:8px 14px}
+.tq-passage{margin:0 12px 12px;padding:12px;border-radius:12px;background:#f8fafc;color:#0f172a;font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.6}
+.tq-st{font-family:-apple-system,sans-serif;font-size:12px;color:#475569;font-weight:700;margin-bottom:6px}
+.tq-doc+.tq-doc{border-top:2px dashed #cbd5e1;margin-top:12px;padding-top:12px}
+.tq-dl{display:inline-block;font-family:-apple-system,sans-serif;font-size:11px;font-weight:700;background:#334155;color:#fff;border-radius:4px;padding:1px 6px;margin-bottom:6px}
+.tq-dt{white-space:pre-wrap}
+.tq-blank{display:inline-block;padding:0 4px;border-bottom:2px solid #94a3b8;color:#64748b;font-family:-apple-system,sans-serif;font-size:13px;font-weight:700}
+.tq-blank.cur{background:#fde047;color:#0f172a;border-color:#ca8a04}
+.tq-q{margin:0 14px 10px;font-size:16px;line-height:1.55;scroll-margin-top:60px}
+.tq-choices{display:flex;flex-direction:column;gap:8px;margin:0 12px}
+.tq-c{text-align:left;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:15px;line-height:1.4;cursor:pointer}
+.tq-c b{color:var(--sub);margin-right:4px}
+.tq-c.ok{background:#14532d;border-color:#22c55e}
+.tq-c.ng{background:#7f1d1d;border-color:#ef4444}
+.tq-exp{margin:12px}
+.tq-res{font-weight:700;font-size:16px;margin-bottom:6px}
+.tq-res.ok{color:#4ade80}.tq-res.ng{color:#f87171}
+.tq-et{font-size:14px;line-height:1.7;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+.tq-nav{margin:0 12px}
+.tq-nav button{width:100%;padding:14px;border-radius:12px;border:none;background:var(--accent);color:#06283d;font-size:16px;font-weight:700;cursor:pointer}
+.tq-end{text-align:center;padding:30px 16px}
+.tq-end .big{font-size:44px;font-weight:800}.tq-end .s{color:var(--sub);margin-bottom:20px}
+.tq-end .tq-mode{display:block;width:100%;text-align:center;margin-top:10px;padding:14px}
 .deck.rev .ic{background:linear-gradient(135deg,#f59e0b,#ef4444)}
 .pos{text-align:center;color:var(--sub);font-size:13px}
 
@@ -164,6 +199,8 @@ details summary::-webkit-details-marker{display:none}
     </div>
   </div>
 
+  <div id="toeicView" style="display:none"></div>
+
   <div id="deckView">
     <div class="tabs">
       <button data-t="study" class="on">単語帳</button>
@@ -240,6 +277,7 @@ details summary::-webkit-details-marker{display:none}
 <div id="sheet"><div id="sheetBody"></div></div>
 <audio id="au" playsinline></audio>
 <audio id="au2" playsinline></audio>
-<script src="app.js?v=8"></script>
+<script src="toeic.js?v=1"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
