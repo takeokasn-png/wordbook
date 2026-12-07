@@ -1,5 +1,5 @@
 // オフライン用キャッシュ。教材を一度開けば圏外でも再生できる。
-const CACHE = 'wordbook-v10';
+const CACHE = 'wordbook-v11';
 const SHELL = ['./', './index.html', './app.js', './toeic.js', './manifest.webmanifest', './decks/index.json'];
 
 self.addEventListener('install', (e) => {

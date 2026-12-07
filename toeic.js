@@ -55,7 +55,7 @@ const TOEIC = (() => {
         <div class="tq-sub"><button class="lnk" data-reset="${pi}">記録をリセット</button><button class="lnk" data-del="${pi}">この問題集を削除</button></div>
       </div>`;
     });
-    h += `<label class="tq-import">📂 問題ファイルを読み込む<input type="file" id="tqFile" accept=".json,application/json" hidden></label>`;
+    h += `<label class="tq-import">📂 問題ファイルを読み込む<input type="file" id="tqFile" accept=".json,.txt,application/json,text/plain" hidden></label>`;
     box.innerHTML = h;
     box.querySelectorAll('.tq-mode').forEach(b => b.onclick = () => start(+b.dataset.p, b.dataset.m));
     box.querySelectorAll('[data-reset]').forEach(b => b.onclick = () => {
