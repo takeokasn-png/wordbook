@@ -2,6 +2,7 @@
 """CSV(wordholic書き出し)を単語帳教材に変換する。
 使い方:
     python3 build.py atsueigo.csv atsueigo "Atsueigo フレーズ集"
+    言い直し形式のCSV（列: Japanese,Said,Natural,Point）は自動で「言い直し」モードになる。
     python3 build.py rarejob/2026-12-03.csv rarejob-20261203 "2026/12/3" レアジョブ/言い直し
     （4つ目を付けるとそのフォルダの中に入る。/ で区切ると フォルダ>フォルダ）
 """
@@ -64,29 +65,43 @@ def build(csv_path, deck_id, title, group=None):
     os.makedirs(audio_dir, exist_ok=True)
 
     cards = []
+    redo = False
     with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
+        redo = "Natural" in (reader.fieldnames or [])
         for i, row in enumerate(reader, 1):
-            front = (row.get("FrontText") or "").strip()
-            back = (row.get("BackText") or "").strip()
-            comment = (row.get("Comment") or "").strip()
+            if redo:
+                # 言い直し形式: Japanese(言いたかったこと) / Said(実際に言った文) / Natural(自然な英文) / Point
+                front = (row.get("Japanese") or "").strip()
+                back = (row.get("Natural") or "").strip()
+                comment = (row.get("Point") or "").strip()
+                said = (row.get("Said") or "").strip()
+            else:
+                front = (row.get("FrontText") or "").strip()
+                back = (row.get("BackText") or "").strip()
+                comment = (row.get("Comment") or "").strip()
             flang = detect_lang(front, (row.get("FrontTextLanguage") or "").strip())
             blang = detect_lang(back, (row.get("BackTextLanguage") or "").strip())
             cid = f"{i:03d}"
             fa = make_audio(front, flang, os.path.join(audio_dir, f"{cid}_f.m4a"))
             ba = make_audio(back, blang, os.path.join(audio_dir, f"{cid}_b.m4a"))
-            cards.append({
+            c = {
                 "id": cid, "front": front, "back": back, "comment": comment,
                 "frontLang": flang, "backLang": blang,
                 "frontAudio": fa, "backAudio": ba,
-            })
+            }
+            if redo:
+                c["said"] = said
+            cards.append(c)
             print(f"  {cid}: {front[:30]}", flush=True)
 
     deck = {"id": deck_id, "title": title, "count": len(cards), "cards": cards}
     # 両面とも英語の教材（英語↔英語）
-    ee = all(not c["frontLang"].startswith("ja") and not c["backLang"].startswith("ja") for c in cards)
+    ee = not redo and all(not c["frontLang"].startswith("ja") and not c["backLang"].startswith("ja") for c in cards)
     if ee:
         deck["mode"] = "ee"
+    if redo:
+        deck["mode"] = "redo"
     if group:
         deck["group"] = group
     with open(os.path.join(deck_dir, "deck.json"), "w", encoding="utf-8") as f:

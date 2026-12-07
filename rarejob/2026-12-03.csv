@@ -1,39 +1,20 @@
-FrontText,BackText,Comment,FrontTextLanguage,BackTextLanguage
-"These days, some teenagers don't getting enough sleep.","These days, some teenagers aren't getting enough sleep.","最近、十分に眠れていない10代もいる。
-★先生の添削：進行形は be + -ing（don't getting ✕）",en-US,en-US
-"There is no reason for doing it until late at night.","There is no reason to do it until late at night.","夜遅くまでそれをする理由はない。
-★先生の添削：reason to do（reason for doing より自然）",en-US,en-US
-"My body don't effect much coffee.","My body isn't affected much by coffee.","私の体はコーヒーの影響をあまり受けない。
-★先生の添削：「影響を受ける」は be affected by（effect は名詞）",en-US,en-US
-"Or three cups, cups a day.","I drink two or three cups a day.","1日に2〜3杯飲みます。
-★主語＋動詞から言い切る",en-US,en-US
-"I have it. I have not. I have ever felt...","Yes, I have. I've felt really tired after working for a long time.","はい、あります。長時間働いたあとに本当に疲れたことがあります。
-★Have you ever 〜? には Yes, I have. ／ No, I haven't. で即答",en-US,en-US
-"I had my hair cut... (Did you cut your hair?)","Yes, I got a haircut.","うん、髪を切ったよ。
-★get a haircut＝（美容院で）髪を切る",en-US,en-US
-"Japanese junior high school to high school baseball player have to shave.","In Japan, junior high and high school baseball players usually have to shave their heads.","日本では、中学・高校の野球部員はたいてい頭を丸めないといけない。
-★複数形 players／shave one's head＝頭を丸める",en-US,en-US
-"After finish baseball club, I grow, grow, grow my hair.","After I quit the baseball club, I let my hair grow out.","野球部をやめてから、髪を伸ばしました。
-★After I＋過去形／let my hair grow out＝髪を伸ばす",en-US,en-US
-"It was easy and wash my hair.","It was easy to wash my hair.","髪を洗うのが楽だった。
-★It was easy to 〜＝〜するのが楽だった",en-US,en-US
-"When I was a student, I don't have, we don't have a smartphone.","When I was a student, we didn't have smartphones or laptops.","私が学生の頃は、スマホもノートパソコンもなかった。
-★When I was 〜 の後は過去形でそろえる",en-US,en-US
-"No, me. ... No, no, no.","No, I didn't. It never even crossed my mind.","いいえ、飲まなかった。考えたこともなかった。
-★Did you 〜? には No, I didn't.／cross one's mind＝頭をよぎる（先生の表現）",en-US,en-US
-"I didn't like coffee forever when I was a student.","I never liked coffee when I was a student.","学生の頃はコーヒーがまったく好きじゃなかった。
-★「ずっと〜なかった」は never（forever ✕）",en-US,en-US
-"From my first coffee, my energy drink was from 20.","I didn't have my first coffee or energy drink until I was 20.","初めてコーヒーやエナジードリンクを飲んだのは20歳になってからだった。
-★not 〜 until …＝…になって初めて〜した",en-US,en-US
-"But alcohol was 17.","But I had my first drink at 17.","でもお酒は17歳で初めて飲んだ。
-★have a drink＝お酒を飲む／at 17＝17歳で",en-US,en-US
-"So, if I drink energy drink from now, I can sleep well.","Even if I drink an energy drink now, I can still sleep well.","今エナジードリンクを飲んでも、ちゃんと眠れる。
-★Even if＝たとえ〜でも／still＝それでも",en-US,en-US
-"My body don't feel much... (caffeine)","Caffeine doesn't really affect me.","カフェインはあまり効かないんです。
-★主語を Caffeine にすると簡単に言える",en-US,en-US
-"I just like the flavor of coffee. So, it's okay with the coffee.","I just like the taste of coffee, so I'm fine with it.","コーヒーの味が好きなだけなので、平気です。
-★I'm fine with 〜＝〜で問題ない",en-US,en-US
-"I never drink with sugar, milk, black. Every time.","I always drink it black — no sugar, no milk.","いつもブラックで飲みます。砂糖もミルクもなし。
-★drink it black＝ブラックで飲む",en-US,en-US
-"Today? Not busy. Not busy.","Not too busy today. Nothing I can't handle.","今日はそれほど忙しくないです。なんとかなる程度です。
-★Nothing I can't handle＝対処できないことはない（先生の表現）",en-US,en-US
+Japanese,Said,Natural,Point
+最近、十分に眠れていない10代もいる。,"These days, some teenagers don't getting enough sleep.","These days, some teenagers aren't getting enough sleep.",先生の添削：進行形は be + -ing（don't getting ✕）
+夜遅くまでそれをする理由はない。,There is no reason for doing it until late at night.,There is no reason to do it until late at night.,先生の添削：reason to do（reason for doing より自然）
+私の体はコーヒーの影響をあまり受けない。,My body don't effect much coffee.,My body isn't affected much by coffee.,先生の添削：「影響を受ける」は be affected by（effect は名詞）
+1日に2〜3杯飲みます。,"Or three cups, cups a day.",I drink two or three cups a day.,主語＋動詞から言い切る
+はい、あります。長時間働いたあとに本当に疲れたことがあります。,I have it. I have not. I have ever felt...,"Yes, I have. I've felt really tired after working for a long time.","Have you ever 〜? には Yes, I have. ／ No, I haven't. で即答"
+うん、髪を切ったよ。,I had my hair cut... (Did you cut your hair?),"Yes, I got a haircut.",get a haircut＝（美容院で）髪を切る
+日本では、中学・高校の野球部員はたいてい頭を丸めないといけない。,Japanese junior high school to high school baseball player have to shave.,"In Japan, junior high and high school baseball players usually have to shave their heads.",複数形 players／shave one's head＝頭を丸める
+野球部をやめてから、髪を伸ばしました。,"After finish baseball club, I grow, grow, grow my hair.","After I quit the baseball club, I let my hair grow out.",After I＋過去形／let my hair grow out＝髪を伸ばす
+髪を洗うのが楽だった。,It was easy and wash my hair.,It was easy to wash my hair.,It was easy to 〜＝〜するのが楽だった
+私が学生の頃は、スマホもノートパソコンもなかった。,"When I was a student, I don't have, we don't have a smartphone.","When I was a student, we didn't have smartphones or laptops.",When I was 〜 の後は過去形でそろえる
+いいえ、飲まなかった。考えたこともなかった。,"No, me. ... No, no, no.","No, I didn't. It never even crossed my mind.","Did you 〜? には No, I didn't.／cross one's mind＝頭をよぎる（先生の表現）"
+学生の頃はコーヒーがまったく好きじゃなかった。,I didn't like coffee forever when I was a student.,I never liked coffee when I was a student.,「ずっと〜なかった」は never（forever ✕）
+初めてコーヒーやエナジードリンクを飲んだのは20歳になってからだった。,"From my first coffee, my energy drink was from 20.",I didn't have my first coffee or energy drink until I was 20.,not 〜 until …＝…になって初めて〜した
+でもお酒は17歳で初めて飲んだ。,But alcohol was 17.,But I had my first drink at 17.,have a drink＝お酒を飲む／at 17＝17歳で
+今エナジードリンクを飲んでも、ちゃんと眠れる。,"So, if I drink energy drink from now, I can sleep well.","Even if I drink an energy drink now, I can still sleep well.",Even if＝たとえ〜でも／still＝それでも
+カフェインはあまり効かないんです。,My body don't feel much... (caffeine),Caffeine doesn't really affect me.,主語を Caffeine にすると簡単に言える
+コーヒーの味が好きなだけなので、平気です。,"I just like the flavor of coffee. So, it's okay with the coffee.","I just like the taste of coffee, so I'm fine with it.",I'm fine with 〜＝〜で問題ない
+いつもブラックで飲みます。砂糖もミルクもなし。,"I never drink with sugar, milk, black. Every time.","I always drink it black — no sugar, no milk.",drink it black＝ブラックで飲む
+今日はそれほど忙しくないです。なんとかなる程度です。,Today? Not busy. Not busy.,Not too busy today. Nothing I can't handle.,Nothing I can't handle＝対処できないことはない（先生の表現）

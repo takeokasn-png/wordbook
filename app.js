@@ -27,7 +27,20 @@ const opt = Object.assign({
   q: 'ja',       // 単語帳タブで問題として出す言語
   // 英語↔英語の教材用（ja=表「言った文」、en=裏「言い直し」）
   ee_first: 'ja', ee_ja: 1, ee_en: 2, ee_q: 'ja',
+  think: 3,      // 言い直し：日本語のあと答える時間(秒)
 }, load('wb:opt', {}));
+const isRedo = () => !!(deck && deck.mode === 'redo');
+const REDO_GROUP = 'レアジョブ/言い直し';
+
+/* ---------- 覚えた／まだ（端末に保存） ---------- */
+// marks = { <deckId>: { <cardId>: 1(覚えた) | 0(まだ) } }
+let marks = load('wb:marks', {});
+function markOf(src, id) { return marks[src] ? marks[src][id] : undefined; }
+function setMark(i, v) {
+  const c = deck.cards[i], src = c.src || deck.id;
+  (marks[src] || (marks[src] = {}))[c.id] = v;
+  save('wb:marks', marks);
+}
 const isEE = () => !!(deck && deck.mode === 'ee');
 // 英語↔英語の教材では別の設定を使う
 function okey(k) { return isEE() && ['first', 'ja', 'en', 'q'].includes(k) ? 'ee_' + k : k; }
@@ -52,21 +65,24 @@ function langOf(text, fallback) {
 // 編集を反映したカード
 function card(i) {
   const c = deck.cards[i];
-  const e = (edits[deck.id] && edits[deck.id].cards[c.id]) || null;
+  const src = c.src || deck.id;   // 復習モードでは元の教材
+  const e = (edits[src] && edits[src].cards[c.id]) || null;
   const front = e ? e.front : c.front;
   const back = e ? e.back : c.back;
   return {
     id: c.id, front, back,
     comment: e ? e.comment : c.comment,
+    said: e && e.said !== undefined ? e.said : (c.said || ''),
+    src, from: c.from || '', mark: markOf(src, c.id),
     edited: !!e,
     frontAudio: front === c.front ? c.frontAudio : null,  // 文を変えた面は端末の読み上げ
     backAudio: back === c.back ? c.backAudio : null,
     frontLang: langOf(front), backLang: langOf(back),
   };
 }
-function sideText(c, s) { return s === 'f' ? c.front : c.back; }
+function sideText(c, s) { return s === 'f' ? c.front : s === 'b' ? c.back : ''; }
 function sideLang(c, s) { return s === 'f' ? c.frontLang : c.backLang; }
-function sideAudio(c, s) { return s === 'f' ? c.frontAudio : c.backAudio; }
+function sideAudio(c, s) { return s === 'f' ? c.frontAudio : s === 'b' ? c.backAudio : `decks/silence/${opt.think}s.m4a`; }
 // 日本語の面・英語の面を決める（両面が同じ言語なら表を先として扱う）
 function sidesByLang(c) {
   if (isEE()) return { ja: 'f', en: 'b' };
@@ -139,14 +155,35 @@ function renderDecks() {
       </div>`;
     }).join('') + decks.filter(d => inGroup(d, grp)).map(deckRow).join('');
   }
+  if (grp === REDO_GROUP) rows = reviewRow() + rows;
   $('deckList').innerHTML = rows || `<div class="loading">${grp === 'TOEIC' ? 'TOEIC練習問題は準備中です' : '教材がありません'}</div>`;
   $('homeLabel').textContent = grp ? groupTitle(grp) : 'フォルダ';
   document.querySelectorAll('.deck').forEach(el =>
-    el.addEventListener('click', () => el.dataset.g ? openGroup(el.dataset.g) : openDeck(el.dataset.id)));
+    el.addEventListener('click', () => el.dataset.rev ? openReview() : el.dataset.g ? openGroup(el.dataset.g) : openDeck(el.dataset.id)));
   document.querySelectorAll('.ren').forEach(el =>
     el.addEventListener('click', (ev) => { ev.stopPropagation(); el.dataset.g ? renameGroup(el.dataset.g) : renameDeck(el.dataset.id); }));
   renderExportBtn();
 }
+/* ③ 復習：全レッスンの「覚えた」以外をまとめて */
+function reviewRow() {
+  const ds = decks.filter(d => under(d, REDO_GROUP));
+  if (!ds.length) return '';
+  const done = ds.reduce((n, d) => n + Object.values(marks[d.id] || {}).filter(v => v === 1).length, 0);
+  const total = ds.reduce((n, d) => n + d.count, 0);
+  return `<div class="deck rev" data-rev="1">
+      <div class="ic">🔁</div>
+      <div class="dt"><div class="t">復習（まだのカード）</div><div class="s">残り ${total - done}枚 ／ 覚えた ${done}枚</div></div>
+    </div>`;
+}
+async function openReview() {
+  const ds = decks.filter(d => under(d, REDO_GROUP));
+  const all = await Promise.all(ds.map(d => fetch(`decks/${d.id}/deck.json`, { cache: 'no-store' }).then(r => r.json())));
+  const cards = [];
+  all.forEach(dk => dk.cards.forEach(c => { if (markOf(dk.id, c.id) !== 1) cards.push(Object.assign({}, c, { src: dk.id, from: dk.title })); }));
+  if (!cards.length) { alert('全部「覚えた」になっています 🎉'); return; }
+  showDeck({ id: '__review', title: '復習（まだのカード）', mode: 'redo', group: REDO_GROUP, cards });
+}
+
 function deckRow(d) {
   return `<div class="deck" data-id="${d.id}">
       <div class="ic">📘</div>
@@ -208,7 +245,10 @@ function renameDeck(id) {
 /* ---------- deckを開く ---------- */
 async function openDeck(id) {
   const res = await fetch(`decks/${id}/deck.json`, { cache: 'no-store' });
-  deck = await res.json();
+  showDeck(await res.json());
+}
+function showDeck(d) {
+  deck = d;
   ci = 0; cur = 0; revealed = false;
   buildTracks();
   $('home').style.display = 'none';
@@ -251,9 +291,12 @@ function buildTracks() {
   deck.cards.forEach((_, idx) => {
     const c = card(idx);
     const sides = sidesByLang(c);
-    order.forEach(lang => {
+    order.forEach((lang, k) => {
       const s = sides[lang];
       if (!sideText(c, s)) return;
+      // ④ 言い直し：日本語を聞いたあと、英語の前に答える時間（無音）を入れる
+      if (k === 1 && isRedo() && lang === 'en' && opt.think && O('ja') > 0 && O('en') > 0)
+        tracks.push({ cardIdx: idx, side: 's' });
       for (let r = 0; r < O(lang); r++) tracks.push({ cardIdx: idx, side: s });
     });
   });
@@ -271,6 +314,7 @@ function showCard() {
   $('cBack').textContent = c.back;
   $('cBack').className = 'back' + (opt.hide ? ' hidden' : '');
   $('cCmt').textContent = c.comment || '';
+  setSaid($('cSaid'), c);
   $('cEd').style.display = c.edited ? 'inline' : 'none';
   $('pos').textContent = `${ci + 1} / ${n}`;
   // 単語帳タブ
@@ -282,11 +326,19 @@ function showCard() {
   $('sA').dataset.side = as; $('sQ').dataset.side = qs;
   $('sAwrap').style.display = revealed ? 'block' : 'none';
   $('reveal').style.display = revealed ? 'none' : 'block';
-  $('sCmt').textContent = c.comment || '';
+  $('sCmt').textContent = (c.from ? `［${c.from}］` : '') + (c.comment || '');
+  setSaid($('sSaid'), c);
+  $('mNo').classList.toggle('on', c.mark === 0);
+  $('mYes').classList.toggle('on', c.mark === 1);
+  if ($('micOut').dataset.ci !== String(ci)) { $('micOut').innerHTML = ''; $('micOut').dataset.ci = ci; }
   $('sEd').style.display = c.edited ? 'inline' : 'none';
   $('sPos').textContent = `${ci + 1} / ${n}`;
   highlightList(ci, false);
   updateMediaSession(c);
+}
+
+function setSaid(el, c) {
+  el.innerHTML = c.said ? `<b>あなたの言い方：</b>${esc(c.said)}` : '';
 }
 
 function renderList() {
@@ -295,7 +347,7 @@ function renderList() {
     return `<div class="item" data-i="${i}">
       <div class="n">${i + 1}</div>
       <div class="tx"><div class="f">${esc(c.front)}</div><div class="b">${esc(c.back)}</div></div>
-      ${c.edited ? '<span class="tag">編集済</span>' : ''}
+      ${c.edited ? '<span class="tag">編集済</span>' : ''}${c.mark === 1 ? '<span class="tag ok">覚えた</span>' : ''}
       <button class="edb" data-i="${i}" aria-label="編集">✏️</button>
     </div>`;
   }).join('');
@@ -342,6 +394,7 @@ function editCard(i) {
     <h3>カード ${i + 1} を編集</h3>
     <label>表</label><textarea id="eF" rows="3">${esc(c.front)}</textarea>
     <label>裏</label><textarea id="eB" rows="3">${esc(c.back)}</textarea>
+    ${isRedo() ? `<label>あなたの言い方</label><textarea id="eS" rows="2">${esc(c.said)}</textarea>` : ''}
     <label>メモ</label><textarea id="eC" rows="2">${esc(c.comment)}</textarea>
     <p class="note">文を変えた面は、スマホの読み上げ声で再生されます（このスマホにだけ保存）。</p>
     <div class="sbtns">
@@ -351,12 +404,14 @@ function editCard(i) {
     </div>`);
   $('sSave').onclick = () => {
     const v = { front: $('eF').value.trim(), back: $('eB').value.trim(), comment: $('eC').value.trim() };
-    const e = deckEdits(deck.id);
-    if (v.front === orig.front && v.back === orig.back && v.comment === (orig.comment || '')) delete e.cards[orig.id];
+    if ($('eS')) v.said = $('eS').value.trim();
+    const e = deckEdits(c.src);
+    if (v.front === orig.front && v.back === orig.back && v.comment === (orig.comment || '') &&
+        (v.said === undefined || v.said === (orig.said || ''))) delete e.cards[orig.id];
     else e.cards[orig.id] = v;
     afterEdit();
   };
-  if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(deck.id).cards[orig.id]; afterEdit(); };
+  if ($('sReset')) $('sReset').onclick = () => { delete deckEdits(c.src).cards[orig.id]; afterEdit(); };
   $('sCancel').onclick = closeSheet;
 }
 function afterEdit() {
@@ -528,6 +583,7 @@ bindSeg('firstSeg', 'first', rebuild);
 bindSeg('jaSeg', 'ja', rebuild);
 bindSeg('enSeg', 'en', rebuild);
 bindSeg('loopSeg', 'loop');
+bindSeg('thinkSeg', 'think', rebuild);
 bindSeg('hideSeg', 'hide', () => showCard());
 bindSeg('qSeg', 'q', () => { revealed = false; showCard(); });
 $('gap').value = opt.gap;
@@ -538,6 +594,10 @@ function syncSettingsUI() {
   const L = ee ? { ja: '言った文', en: '言い直し' } : { ja: '日本語', en: '英語' };
   ['firstSeg', 'qSeg'].forEach(id => $(id).querySelectorAll('button').forEach(b => b.textContent = L[b.dataset.v]));
   $('qLabel').textContent = ee ? '問題に出す文' : '問題に出す言語';
+  const rd = isRedo();
+  $('thinkRow').style.display = rd ? '' : 'none';
+  $('micRow').style.display = rd && SR ? 'block' : 'none';
+  $('markRow').style.display = rd ? 'flex' : 'none';
   $('jaLabel').textContent = L.ja + 'の回数';
   $('enLabel').textContent = L.en + 'の回数';
   Object.keys(segKeys).forEach(id => $(id).querySelectorAll('button').forEach(b =>
@@ -561,6 +621,55 @@ $('sSayA').addEventListener('click', () => sayOnce($('sA').dataset.side));
 $('sEdit').addEventListener('click', () => editCard(ci));
 $('cEdit').addEventListener('click', () => editCard(ci));
 $('exportBtn').addEventListener('click', exportEdits);
+$('mNo').addEventListener('click', () => { setMark(ci, 0); renderList(); jumpToCard(ci + 1); });
+$('mYes').addEventListener('click', () => { setMark(ci, 1); renderList(); jumpToCard(ci + 1); });
+$('micBtn').addEventListener('click', (e) => { e.stopPropagation(); listen(); });
+
+/* ---------- ② マイクで発話チェック ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec = null;
+function words(s) { return (s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').trim().split(/\s+/).filter(Boolean); }
+function listen() {
+  if (!SR) return;
+  if (rec) { rec.stop(); return; }
+  const c = card(ci);
+  const target = sideText(c, sidesByLang(c).en);
+  rec = new SR();
+  rec.lang = 'en-US'; rec.interimResults = false; rec.maxAlternatives = 3;
+  $('micBtn').classList.add('on'); $('micBtn').textContent = '● 聞いています…（タップで終了）';
+  $('micOut').innerHTML = '';
+  rec.onresult = (ev) => {
+    // 候補の中から一番近いものを採用
+    const alts = [...ev.results[0]].map(a => a.transcript);
+    const best = alts.map(h => ({ h, r: compare(target, h) })).sort((a, b) => b.r.score - a.r.score)[0];
+    $('micOut').innerHTML = best.r.html +
+      `<div class="heard">一致 ${Math.round(best.r.score * 100)}%　聞き取り：「${esc(best.h)}」</div>`;
+    $('micOut').dataset.ci = ci;
+    revealed = true; showCard();
+  };
+  rec.onerror = (ev) => { $('micOut').innerHTML = `<div class="heard">${ev.error === 'not-allowed' ? 'マイクの使用が許可されていません（設定で許可してください）' : '聞き取れませんでした。もう一度どうぞ'}</div>`; };
+  rec.onend = () => { rec = null; $('micBtn').classList.remove('on'); $('micBtn').textContent = '🎤 英語で言ってみる'; };
+  pause();
+  rec.start();
+}
+// 正解文の単語ごとに、言えた(緑)・抜けた/違った(赤)を付ける（最長共通部分列）
+function compare(target, heard) {
+  const tw = target.split(/\s+/).filter(Boolean), tn = tw.map(w => words(w).join(' ')), hn = words(heard);
+  const m = tn.length, n = hn.length, L = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--)
+    L[i][j] = tn[i] && tn[i] === hn[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const ok = new Array(m).fill(false);
+  let i = 0, j = 0;
+  while (i < m && j < n) {
+    if (tn[i] && tn[i] === hn[j]) { ok[i] = true; i++; j++; }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+  }
+  const valid = tn.filter(Boolean).length || 1;
+  return {
+    score: ok.filter(Boolean).length / valid,
+    html: tw.map((w, k) => `<span class="${ok[k] || !tn[k] ? 'ok' : 'ng'}">${esc(w)}</span>`).join(' '),
+  };
+}
 $('sheet').addEventListener('click', (e) => { if (e.target.id === 'sheet') closeSheet(); });
 
 /* ---------- util ---------- */

@@ -54,6 +54,24 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .card .back.hidden{filter:blur(8px)}
 .card .cmt{font-size:13px;color:var(--sub)}
 .cmt{white-space:pre-wrap}
+/* 言い直し */
+.said{display:none;font-size:13px;color:#f87171;margin-top:8px;white-space:pre-wrap}
+.said:not(:empty){display:block}
+.said b{font-weight:400;color:var(--sub)}
+#micRow{display:none;margin-top:14px}
+.mic{background:var(--panel2);color:var(--text,#e2e8f0);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;cursor:pointer}
+.mic.on{background:#dc2626;border-color:#dc2626;color:#fff}
+#micOut{font-size:15px;line-height:1.6;margin-top:10px}
+#micOut .ok{color:#4ade80}
+#micOut .ng{color:#f87171;text-decoration:underline}
+#micOut .heard{font-size:12px;color:var(--sub);margin-top:4px}
+.marks{display:none;gap:10px;padding:0 12px;margin-top:10px}
+.marks button{flex:1;padding:13px 0;border-radius:12px;font-size:16px;font-weight:700;border:1px solid var(--line);background:var(--panel);color:var(--sub);cursor:pointer}
+.marks button.on{color:#fff}
+#mNo.on{background:#b45309;border-color:#b45309}
+#mYes.on{background:#15803d;border-color:#15803d}
+.item .tag.ok{background:#15803d;color:#fff}
+.deck.rev .ic{background:linear-gradient(135deg,#f59e0b,#ef4444)}
 .pos{text-align:center;color:var(--sub);font-size:13px}
 
 .controls{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px}
@@ -162,14 +180,17 @@ details summary::-webkit-details-marker{display:none}
       <div class="scard" id="sCardBox">
         <div class="row2"><button class="say" id="sSayQ">🔊</button><span class="ed" id="sEd">編集済</span><span style="flex:1"></span><button class="lnk" id="sEdit">✏️ 編集</button></div>
         <div class="q" id="sQ"></div>
+        <div id="micRow"><button class="mic" id="micBtn">🎤 英語で言ってみる</button><div id="micOut"></div></div>
         <div class="reveal" id="reveal">タップして答えを見る</div>
         <div id="sAwrap">
           <div class="div" style="height:1px;background:var(--line);margin-bottom:14px"></div>
           <div class="row2" style="align-items:flex-start"><div class="a" id="sA" style="flex:1"></div><button class="say" id="sSayA">🔊</button></div>
+          <div class="said" id="sSaid"></div>
           <div class="cmt" id="sCmt" style="font-size:13px;color:var(--sub);margin-top:8px"></div>
         </div>
       </div>
       <div class="pos" id="sPos"></div>
+      <div class="marks" id="markRow"><button id="mNo">まだ</button><button id="mYes">覚えた ✓</button></div>
       <div class="snav"><button id="sPrev">← 前へ</button><button id="sNext">次へ →</button></div>
     </div>
 
@@ -180,6 +201,7 @@ details summary::-webkit-details-marker{display:none}
         <div class="front" id="cFront"></div>
         <div class="div"></div>
         <div class="back" id="cBack"></div>
+        <div class="said" id="cSaid"></div>
         <div class="cmt" id="cCmt"></div>
       </div>
       <div class="pos" id="pos"></div>
@@ -196,6 +218,8 @@ details summary::-webkit-details-marker{display:none}
           <div class="seg" id="jaSeg"><button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button></div></div>
         <div class="row"><span id="enLabel">英語の回数</span>
           <div class="seg" id="enSeg"><button data-v="0">0</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="5">5</button></div></div>
+        <div class="row" id="thinkRow"><span>答える時間</span>
+          <div class="seg" id="thinkSeg"><button data-v="0">なし</button><button data-v="2">2秒</button><button data-v="3">3秒</button><button data-v="5">5秒</button><button data-v="8">8秒</button></div></div>
         <div class="row"><span>カード間の間隔</span>
           <span><input type="number" id="gap" value="0.8" min="0" max="10" step="0.1" style="width:64px"> 秒</span></div>
         <div class="row"><span>全体ループ</span>
@@ -216,6 +240,6 @@ details summary::-webkit-details-marker{display:none}
 <div id="sheet"><div id="sheetBody"></div></div>
 <audio id="au" playsinline></audio>
 <audio id="au2" playsinline></audio>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
