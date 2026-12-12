@@ -4,3 +4,6 @@ decks/*/audio/*.aiff
 # 市販問題集のデータは公開しない
 toeic*.json
 _test_pack.json
+# お話のデータ（市販の本）は公開しない
+story*.json
+_test_story.json

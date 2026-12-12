@@ -114,17 +114,23 @@ const SECTIONS = [
   { path: '単語帳', icon: '📚', title: '単語帳', sub: 'フレーズ・文法・イディオム' },
   { path: 'レアジョブ/言い直し', icon: '🗣️', title: 'レアジョブ 言い直し', sub: 'レッスンで言えなかった表現' },
   { path: 'TOEIC', icon: '📝', title: 'TOEIC 練習問題', sub: '' },
+  { path: 'お話', icon: '📖', title: '英語で読むお話', sub: '' },
 ];
+// 専用画面を持つ入口（データは端末に読み込んで使う）
+const APPS = {
+  'TOEIC': { mod: TOEIC, empty: '問題ファイルを読み込んで使います' },
+  'お話': { mod: STORY, empty: 'お話ファイルを読み込んで使います' },
+};
 const isSection = g => SECTIONS.some(x => x.path === g);
 function sectionOf(g) { return SECTIONS.find(x => x.path === g); }
 
 function renderHome() {
   $('deckList').innerHTML = SECTIONS.map(x => {
     const n = decks.filter(d => under(d, x.path)).length;
-    if (x.path === 'TOEIC') {
-      const s = typeof TOEIC !== 'undefined' ? TOEIC.summary() : '';
-      return `<div class="deck sec" data-g="TOEIC"><div class="ic">${x.icon}</div>
-        <div class="dt"><div class="t">${x.title}</div><div class="s">${s || '問題ファイルを読み込んで使います'}</div></div><div class="chev">›</div></div>`;
+    const a = APPS[x.path];
+    if (a) {
+      return `<div class="deck sec" data-g="${x.path}"><div class="ic">${x.icon}</div>
+        <div class="dt"><div class="t">${x.title}</div><div class="s">${a.mod.summary() || a.empty}</div></div><div class="chev">›</div></div>`;
     }
     return `<div class="deck sec" data-g="${esc(x.path)}">
       <div class="ic">${x.icon}</div>
@@ -161,7 +167,7 @@ function renderDecks() {
     }).join('') + decks.filter(d => inGroup(d, grp)).map(deckRow).join('');
   }
   if (grp === REDO_GROUP) rows = reviewRow() + rows;
-  $('deckList').innerHTML = rows || `<div class="loading">${grp === 'TOEIC' ? 'TOEIC練習問題は準備中です' : '教材がありません'}</div>`;
+  $('deckList').innerHTML = rows || '<div class="loading">教材がありません</div>';
   $('homeLabel').textContent = grp ? groupTitle(grp) : 'フォルダ';
   document.querySelectorAll('.deck').forEach(el =>
     el.addEventListener('click', () => el.dataset.rev ? openReview() : el.dataset.g ? openGroup(el.dataset.g) : openDeck(el.dataset.id)));
@@ -197,7 +203,7 @@ function deckRow(d) {
     </div>`;
 }
 function openGroup(g) {
-  if (g === 'TOEIC') { TOEIC.open(); return; }
+  if (APPS[g]) { APPS[g].mod.open(); return; }
   grp = g;
   $('backBtn').style.display = 'block';
   $('title').textContent = groupTitle(g);
@@ -269,8 +275,9 @@ function showDeck(d) {
 
 // 戻る：教材 → フォルダ → 上のフォルダ → … → ホーム
 function backHome() {
-  if (TOEIC.isOpen()) {
-    if (TOEIC.back()) return;
+  const a = Object.values(APPS).find(x => x.mod.isOpen());
+  if (a) {
+    if (a.mod.back()) return;
     grp = '';
     $('title').textContent = '英語学習';
     renderDecks();
