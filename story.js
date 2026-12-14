@@ -159,7 +159,9 @@ const STORY = (() => {
         <div class="j">${esc(v.ja)}</div><div class="n">${esc(v.note)}</div><div class="e">例）${esc(v.ex)}</div></div>`).join('');
       b.querySelectorAll('[data-s]').forEach(x => x.onclick = () => {
         au.pause(); speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(s.vocab[+x.dataset.s].ex); u.lang = 'en-US'; u.rate = 0.9 * st.rate; speechSynthesis.speak(u);
+        const u = new SpeechSynthesisUtterance(s.vocab[+x.dataset.s].ex); u.lang = 'en-AU';   // 本文の音声（Karen）に合わせる
+        const kv = speechSynthesis.getVoices().find(v => /^Karen/.test(v.name)); if (kv) u.voice = kv;
+        u.rate = 0.9 * st.rate; speechSynthesis.speak(u);
       });
     } else if (t === 'quiz') quiz(s, b);
     else b.innerHTML = `<img class="st-page" src="data:image/jpeg;base64,${s.page}" alt="原本のページ">`;
